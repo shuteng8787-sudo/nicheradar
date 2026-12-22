@@ -1,0 +1,8 @@
+{
+  "name": "nicheradar-orphan-plugins",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/main.js",
+  "description": "HTTP-only Apify Actor returning stale/abandoned high-install WordPress plugins.",
+  "dependencies": { "apify": "^3.2.0" }
+}

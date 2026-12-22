@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "nicheradar-orphan-plugins",
+  "title": "NicheRadar Abandoned Plugin Opportunity Feed",
+  "description": "Surfaces high-install WordPress.org plugins unmaintained for 180-730+ days with deterministic salvage scores.",
+  "version": "0.1",
+  "input": "./input_schema.json"
+}

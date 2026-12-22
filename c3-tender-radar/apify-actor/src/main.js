@@ -1,0 +1,10 @@
+import { Actor } from "apify";
+await Actor.init();
+const input = (await Actor.getInput()) ?? {};
+const res = await fetch(input.snapshotUrl || "https://shuteng8787-sudo.github.io/nicheradar/c3/data/tenders_latest.json");
+if (!res.ok) throw new Error(`HTTP ${res.status}`);
+const data = await res.json();
+const kw = String(input.keyword || "").trim().toLowerCase();
+const out = (data.tech_matches || []).filter((t) => !kw || `${t.title} ${(t.tech_keywords || []).join(" ")}`.toLowerCase().includes(kw));
+await Actor.pushData(out);
+await Actor.exit();

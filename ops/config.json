@@ -1,0 +1,25 @@
+{
+  "project_name": "NicheRadar",
+  "project_root": ".",
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "start_time": "02:30",
+    "hard_stop_time": "02:55",
+    "enforce_window_range": ["02:15", "03:00"],
+    "max_total_runtime_seconds": 1500
+  },
+  "limits": {
+    "max_retries": 2,
+    "step_timeouts_seconds": {
+      "c1_collect": 240,
+      "c1_test": 90,
+      "c2_scan": 240,
+      "c2_test": 90,
+      "c3_collect": 240,
+      "c3_test": 90,
+      "edge_worker_test": 90,
+      "build_site": 90,
+      "publish_if_enabled": 180
+    }
+  }
+}

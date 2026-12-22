@@ -1,0 +1,10 @@
+{
+  "title": "Orphan Plugin Filter",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "status": { "title": "Status (abandoned_gold/aging_opportunity/active)", "type": "string", "default": "", "editor": "textfield" },
+    "minInstalls": { "title": "Min Active Installs", "type": "integer", "default": 10000, "editor": "number" },
+    "snapshotUrl": { "title": "Snapshot URL", "type": "string", "default": "https://shuteng8787-sudo.github.io/nicheradar/c2/data/orphans_latest.json", "editor": "textfield" }
+  }
+}

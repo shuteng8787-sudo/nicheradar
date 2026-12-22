@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "nicheradar-smb-tech-tenders",
+  "title": "NicheRadar UK SMB Tech & AI Tenders Feed",
+  "description": "Filters UK Contracts Finder OCDS notices for SMB software, cloud, data, and AI procurement opportunities.",
+  "version": "0.1",
+  "input": "./input_schema.json"
+}

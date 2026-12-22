@@ -1,0 +1,11 @@
+import { Actor } from "apify";
+await Actor.init();
+const input = (await Actor.getInput()) ?? {};
+const res = await fetch(input.snapshotUrl || "https://shuteng8787-sudo.github.io/nicheradar/c2/data/orphans_latest.json");
+if (!res.ok) throw new Error(`HTTP ${res.status}`);
+const data = await res.json();
+const status = String(input.status || "").trim();
+const minInstalls = Number(input.minInstalls || 0);
+const out = (data.plugins || []).filter((p) => (!status || p.status === status) && (p.active_installs || 0) >= minInstalls);
+await Actor.pushData(out);
+await Actor.exit();

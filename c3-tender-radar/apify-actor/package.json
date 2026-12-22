@@ -1,0 +1,8 @@
+{
+  "name": "nicheradar-smb-tech-tenders",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/main.js",
+  "description": "HTTP-only Apify Actor returning SMB-sized UK OCDS software/AI/cloud public procurement tenders.",
+  "dependencies": { "apify": "^3.2.0" }
+}

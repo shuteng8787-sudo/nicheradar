@@ -1,0 +1,11 @@
+import { Actor } from "apify";
+await Actor.init();
+const input = (await Actor.getInput()) ?? {};
+const res = await fetch(input.snapshotUrl || "https://shuteng8787-sudo.github.io/nicheradar/c1/data/recalls_latest.json");
+if (!res.ok) throw new Error(`HTTP ${res.status}`);
+const data = await res.json();
+const agency = String(input.agency || "").trim().toUpperCase();
+const severity = String(input.severity || "").trim().toLowerCase();
+const out = (data.recalls || []).filter((r) => (!agency || r.agency === agency) && (!severity || r.severity === severity));
+await Actor.pushData(out);
+await Actor.exit();

@@ -1,0 +1,35 @@
+name: NicheRadar CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test C1 (RecallRadar)
+        run: python -m unittest discover -s c1-recall-radar/tests -v
+
+      - name: Test C2 (OrphanRadar)
+        run: python -m unittest discover -s c2-orphan-radar/tests -v
+
+      - name: Test C3 (TenderRadar)
+        run: python -m unittest discover -s c3-tender-radar/tests -v
+
+      - name: Test Unified Edge Worker
+        run: node --test edge-worker/test/worker.test.js
