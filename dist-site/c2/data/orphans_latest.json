@@ -1,6 +1,6 @@
 {
   "schema_version": "nicheradar-c2-v1",
-  "generated_at": "2026-12-23T11:42:50Z",
+  "generated_at": "2026-12-23T17:02:59Z",
   "total_scanned": 150,
   "abandoned_gold_count": 13,
   "aging_count": 13,
@@ -481,7 +481,7 @@
       "last_updated": "2026-09-09",
       "tested_wp": "7.1.5",
       "rating_pct": 96,
-      "unresolved_ratio": 1.0,
+      "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
       "url": "https://wordpress.org/plugins/3d-flipbook-dflip-lite/"
@@ -602,19 +602,6 @@
       "salvage_score": 35,
       "status": "active",
       "url": "https://wordpress.org/plugins/custom-post-type-permalinks/"
-    },
-    {
-      "slug": "ultimate-member",
-      "name": "Ultimate Member – User Profile, Registration, Login, Member Directory, Content R",
-      "active_installs": 100000,
-      "days_since_update": 28,
-      "last_updated": "2026-11-25",
-      "tested_wp": "7.1.5",
-      "rating_pct": 88,
-      "unresolved_ratio": 0.19,
-      "salvage_score": 35,
-      "status": "active",
-      "url": "https://wordpress.org/plugins/ultimate-member/"
     },
     {
       "slug": "post-views-counter",
@@ -806,7 +793,7 @@
       "last_updated": "2026-12-11",
       "tested_wp": "7.2",
       "rating_pct": 96,
-      "unresolved_ratio": 0.0,
+      "unresolved_ratio": 0.17,
       "salvage_score": 35,
       "status": "active",
       "url": "https://wordpress.org/plugins/file-manager-advanced/"
@@ -836,19 +823,6 @@
       "salvage_score": 35,
       "status": "active",
       "url": "https://wordpress.org/plugins/vk-all-in-one-expansion-unit/"
-    },
-    {
-      "slug": "custom-facebook-feed",
-      "name": "Smash Balloon Social Post Feed – Simple Social Feeds for WordPress",
-      "active_installs": 100000,
-      "days_since_update": 8,
-      "last_updated": "2026-12-15",
-      "tested_wp": "7.2",
-      "rating_pct": 94,
-      "unresolved_ratio": 0.5,
-      "salvage_score": 35,
-      "status": "active",
-      "url": "https://wordpress.org/plugins/custom-facebook-feed/"
     },
     {
       "slug": "ajax-search-for-woocommerce",
@@ -955,6 +929,32 @@
       "url": "https://wordpress.org/plugins/cartflows/"
     },
     {
+      "slug": "ultimate-member",
+      "name": "Ultimate Member – User Profile, Registration, Login, Member Directory, Content R",
+      "active_installs": 100000,
+      "days_since_update": 0,
+      "last_updated": "2026-12-23",
+      "tested_wp": "7.2",
+      "rating_pct": 88,
+      "unresolved_ratio": 0.19,
+      "salvage_score": 35,
+      "status": "active",
+      "url": "https://wordpress.org/plugins/ultimate-member/"
+    },
+    {
+      "slug": "custom-facebook-feed",
+      "name": "Smash Balloon Social Post Feed – Simple Social Feeds for WordPress",
+      "active_installs": 100000,
+      "days_since_update": 0,
+      "last_updated": "2026-12-23",
+      "tested_wp": "7.2",
+      "rating_pct": 94,
+      "unresolved_ratio": 0.5,
+      "salvage_score": 35,
+      "status": "active",
+      "url": "https://wordpress.org/plugins/custom-facebook-feed/"
+    },
+    {
       "slug": "email-subscribers",
       "name": "Email Subscribers & Newsletters by Icegram Express – Email Marketing, Post Notif",
       "active_installs": 50000,
@@ -1057,19 +1057,6 @@
       "salvage_score": 28,
       "status": "active",
       "url": "https://wordpress.org/plugins/advanced-popups/"
-    },
-    {
-      "slug": "persian-elementor",
-      "name": "المنتور فارسی",
-      "active_installs": 50000,
-      "days_since_update": 104,
-      "last_updated": "2026-09-10",
-      "tested_wp": "7.1.5",
-      "rating_pct": 98,
-      "unresolved_ratio": 0.0,
-      "salvage_score": 28,
-      "status": "active",
-      "url": "https://wordpress.org/plugins/persian-elementor/"
     },
     {
       "slug": "icon-block",
@@ -1499,6 +1486,19 @@
       "salvage_score": 28,
       "status": "active",
       "url": "https://wordpress.org/plugins/csv-xml-import-for-acf/"
+    },
+    {
+      "slug": "persian-elementor",
+      "name": "المنتور فارسی",
+      "active_installs": 50000,
+      "days_since_update": 0,
+      "last_updated": "2026-12-23",
+      "tested_wp": "7.2",
+      "rating_pct": 98,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 28,
+      "status": "active",
+      "url": "https://wordpress.org/plugins/persian-elementor/"
     },
     {
       "slug": "top-bar",
