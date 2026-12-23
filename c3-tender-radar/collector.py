@@ -74,10 +74,13 @@ def parse_ocds_release(release: dict[str, Any], today_str: str | None = None) ->
     score = min(100, score)
     if deadline and deadline >= ref_today:
         tender_status = "open"
+        days_remaining: int | None = (datetime.strptime(deadline, "%Y-%m-%d").date() - datetime.strptime(ref_today, "%Y-%m-%d").date()).days
     elif deadline and deadline < ref_today:
         tender_status = "expired"
+        days_remaining = (datetime.strptime(deadline, "%Y-%m-%d").date() - datetime.strptime(ref_today, "%Y-%m-%d").date()).days
     else:
         tender_status = "unspecified"
+        days_remaining = None
 
     return {
         "ocid": ocid,
@@ -85,6 +88,7 @@ def parse_ocds_release(release: dict[str, Any], today_str: str | None = None) ->
         "buyer": buyer[:90],
         "published_date": pub,
         "deadline": deadline,
+        "days_remaining": days_remaining,
         "tender_status": tender_status,
         "value_amount": amount_num,
         "currency": currency,
@@ -95,17 +99,23 @@ def parse_ocds_release(release: dict[str, Any], today_str: str | None = None) ->
     }
 
 
-def fetch_uk_ocds(size: int = 80) -> list[dict[str, Any]]:
-    url = f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?size={size}"
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                return data.get("releases", []) if isinstance(data, dict) else []
-        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+def fetch_uk_ocds(size: int = 100) -> list[dict[str, Any]]:
+    urls = [
+        f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?stages=tender&size={size}",
+        f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?size={size}",
+    ]
+    for url in urls:
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                    rels = data.get("releases", []) if isinstance(data, dict) else []
+                    if rels:
+                        return rels
+            except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
+                if attempt < 1:
+                    time.sleep(1.5)
     raise RuntimeError("Failed to fetch UK Contracts Finder OCDS API")
 
 
