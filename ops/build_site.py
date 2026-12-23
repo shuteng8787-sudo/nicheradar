@@ -34,6 +34,11 @@ def _render_home(c1: dict[str, Any], c2: dict[str, Any], c3: dict[str, Any], bui
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>NicheRadar — Unsexy Public-Data Intelligence Feeds</title>
+<meta name="description" content="Official public-API niche intelligence feeds: openFDA &amp; US CPSC product recalls, abandoned high-install WordPress plugins, and UK OCDS tech tenders." />
+<meta property="og:title" content="NicheRadar — Recall, Orphan Plugin &amp; Tender Intelligence" />
+<meta property="og:description" content="Daily-updated public JSON feeds for e-commerce compliance, Micro-SaaS plugin acquisition, and SMB tech tenders." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://shuteng8787-sudo.github.io/nicheradar/" />
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 1060px; margin: 2.5rem auto; padding: 0 1.25rem; color: #111827; background: #f9fafb; line-height: 1.55; }}
   h1 {{ font-size: 1.9rem; margin-bottom: .3rem; }}
@@ -98,6 +103,54 @@ def build_all() -> dict[str, Any]:
     ]:
         _copy(src / "site" / "index.html", DIST_DIR / sub / "index.html")
         _copy(src / "data" / fname, DIST_DIR / sub / "data" / fname)
+
+    # SEO & GEO (AI-search discoverability) bundle
+    base_url = "https://shuteng8787-sudo.github.io/nicheradar"
+    today = built_at[:10]
+    (DIST_DIR / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        f"Sitemap: {base_url}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (DIST_DIR / "llms.txt").write_text(
+        "# NicheRadar\n\n"
+        "> High-signal open-data niche intelligence built directly on official public JSON APIs.\n\n"
+        "## Live Pages & Data\n"
+        f"- [C1 RecallRadar]({base_url}/c1/): {c1.get('total_recalls', 0)} openFDA & US CPSC recalls (`{base_url}/c1/data/recalls_latest.json`)\n"
+        f"- [C2 OrphanRadar]({base_url}/c2/): {c2.get('abandoned_gold_count', 0)} abandoned high-install WP plugins (`{base_url}/c2/data/orphans_latest.json`)\n"
+        f"- [C3 TenderRadar]({base_url}/c3/): {c3.get('tech_match_count', 0)} UK OCDS tech tenders (`{base_url}/c3/data/tenders_latest.json`)\n\n"
+        "## Edge API\n"
+        "- Base URL: `https://nicheradar-api.veritylab.workers.dev`\n"
+        "- Routes: `/v1/health`, `/v1/c1/recalls`, `/v1/c2/orphans`, `/v1/c3/tenders`\n",
+        encoding="utf-8",
+    )
+    urls = ["/", "/c1/", "/c2/", "/c3/"]
+    sm_items = "\n".join(f"  <url><loc>{base_url}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    (DIST_DIR / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{sm_items}\n</urlset>\n",
+        encoding="utf-8",
+    )
+    pub_date = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    (DIST_DIR / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0"><channel>'
+        "<title>NicheRadar Open-Data Feed</title>"
+        f"<link>{base_url}/</link>"
+        "<description>Daily FDA/CPSC recalls, abandoned WordPress plugins, and UK OCDS tech tenders.</description>"
+        f"<lastBuildDate>{pub_date}</lastBuildDate>"
+        "<item>"
+        f"<title>Snapshot {today}: {c1.get('total_recalls', 0)} recalls, {c2.get('abandoned_gold_count', 0)} gold plugins, {c3.get('tech_match_count', 0)} UK tech tenders</title>"
+        f"<link>{base_url}/</link><guid>{base_url}/#{today}</guid><pubDate>{pub_date}</pubDate>"
+        f"<description>High-severity recalls: {c1.get('high_severity_count', 0)}, WP scanned: {c2.get('total_scanned', 0)}</description>"
+        "</item></channel></rss>\n",
+        encoding="utf-8",
+    )
 
     return {
         "ok": True,
