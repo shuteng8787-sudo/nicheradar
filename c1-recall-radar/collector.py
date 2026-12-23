@@ -42,11 +42,14 @@ def _fda_severity(classification: str) -> str:
 
 def _cpsc_severity(hazards: str) -> str:
     h = str(hazards or "").lower()
-    if any(k in h for k in ("death", "fire", "burn", "chok", "strangul", "poison", "lacerat", "shock", "explosion")):
+    if any(k in h for k in (
+        "death", "fire", "burn", "chok", "strangul", "poison", "lacerat", "shock", "explosion",
+        "drown", "lead", "suffocat", "ingest", "entangl", "asphyx", "crush", "battery", "amputat",
+    )):
         return "high"
     if any(k in h for k in ("injur", "fall", "tip-over", "entrap")):
         return "medium"
-    return "low"
+    return "unclassified"
 
 
 def normalize_fda_results(results: list[dict[str, Any]], agency: str) -> list[dict[str, Any]]:
@@ -85,8 +88,12 @@ def normalize_cpsc_results(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         rdate = str(it.get("RecallDate") or "")[:10]
         prods = it.get("Products") or []
         prod_name = str(prods[0].get("Name", "")).strip() if prods and isinstance(prods[0], dict) else ""
-        mans = it.get("Manufacturers") or []
-        company = str(mans[0].get("Name", "")).strip() if mans and isinstance(mans[0], dict) else ""
+        company = ""
+        for field in ("Manufacturers", "Importers", "Distributors", "Retailers"):
+            arr = it.get(field) or []
+            if arr and isinstance(arr[0], dict) and str(arr[0].get("Name", "")).strip():
+                company = str(arr[0].get("Name", "")).strip()
+                break
         hazs = it.get("Hazards") or []
         hazard_text = "; ".join(str(h.get("Name", "")).strip() for h in hazs if isinstance(h, dict) and h.get("Name"))
         url = str(it.get("URL") or "https://www.cpsc.gov/Recalls").strip()
@@ -151,6 +158,7 @@ def render_html(snapshot: dict[str, Any]) -> str:
 <p><a href="../">&larr; Back to NicheRadar</a></p>
 <h1>C1 — RecallRadar (openFDA Food/Device + US CPSC)</h1>
 <p class="meta">Updated: <code>{html.escape(snapshot['generated_at'])}</code> · Recalls tracked: <strong>{snapshot['total_recalls']}</strong> · High severity: <strong>{snapshot['high_severity_count']}</strong> · JSON: <code>data/recalls_latest.json</code></p>
+<p style="background:#ecfeff;border:1px solid #a5f3fc;padding:.65rem .9rem;border-radius:8px;font-size:.88rem;margin-bottom:1rem;"><strong>Run via API / MCP (Free Open-Data Tier):</strong> Filter by <code>FDA_FOOD</code>, <code>FDA_DEVICE</code>, or <code>US_CPSC</code> inside n8n/Make/AI agents &rarr; <a href="https://apify.com/veritydata/fda-cpsc-recall-feed" target="_blank" rel="noopener"><strong>Open RecallRadar on Apify Store</strong></a></p>
 <input id="q" type="search" placeholder="Filter by agency, product, company, hazard..." oninput="f()" />
 <table id="t"><thead><tr><th>Agency</th><th>Severity</th><th>Product</th><th>Firm</th><th>Hazard / Reason</th><th>Date</th></tr></thead><tbody>{rows}</tbody></table>
 <script>function f(){{const v=document.getElementById('q').value.toLowerCase();for(const tr of document.querySelectorAll('#t tbody tr'))tr.style.display=tr.textContent.toLowerCase().includes(v)?'':'none';}}</script>

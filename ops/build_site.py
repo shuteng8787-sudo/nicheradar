@@ -61,12 +61,14 @@ def _render_home(c1: dict[str, Any], c2: dict[str, Any], c3: dict[str, Any], bui
     <div class="stat">{c1.get('total_recalls', 0)} Recalls</div>
     <p class="meta">openFDA + US CPSC · High severity: <strong>{c1.get('high_severity_count', 0)}</strong></p>
     <a class="btn" href="./c1/">Open C1</a>
+    <a class="btn" style="background:#0f766e;margin-left:.35rem;" href="https://apify.com/veritydata/fda-cpsc-recall-feed" target="_blank" rel="noopener">Apify API</a>
   </section>
   <section class="card">
     <h2>C2. OrphanRadar</h2>
     <div class="stat">{c2.get('abandoned_gold_count', 0)} Gold Gems</div>
     <p class="meta">Scanned: <strong>{c2.get('total_scanned', 0)}</strong> WP plugins · Aging: {c2.get('aging_count', 0)}</p>
     <a class="btn" href="./c2/">Open C2</a>
+    <a class="btn" style="background:#0f766e;margin-left:.35rem;" href="https://apify.com/veritydata/wp-abandoned-plugin-finder" target="_blank" rel="noopener">Apify API</a>
   </section>
   <section class="card">
     <h2>C3. TenderRadar</h2>
@@ -120,8 +122,8 @@ def build_all() -> dict[str, Any]:
         "# NicheRadar\n\n"
         "> High-signal open-data niche intelligence built directly on official public JSON APIs.\n\n"
         "## Live Pages & Data\n"
-        f"- [C1 RecallRadar]({base_url}/c1/): {c1.get('total_recalls', 0)} openFDA & US CPSC recalls (`{base_url}/c1/data/recalls_latest.json`)\n"
-        f"- [C2 OrphanRadar]({base_url}/c2/): {c2.get('abandoned_gold_count', 0)} abandoned high-install WP plugins (`{base_url}/c2/data/orphans_latest.json`)\n"
+        f"- [C1 RecallRadar]({base_url}/c1/): {c1.get('total_recalls', 0)} openFDA & US CPSC recalls (`{base_url}/c1/data/recalls_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/fda-cpsc-recall-feed)\n"
+        f"- [C2 OrphanRadar]({base_url}/c2/): {c2.get('abandoned_gold_count', 0)} abandoned high-install WP plugins (`{base_url}/c2/data/orphans_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/wp-abandoned-plugin-finder)\n"
         f"- [C3 TenderRadar]({base_url}/c3/): {c3.get('tech_match_count', 0)} UK OCDS tech tenders (`{base_url}/c3/data/tenders_latest.json`)\n\n"
         "## Edge API\n"
         "- Base URL: `https://nicheradar-api.veritylab.workers.dev`\n"

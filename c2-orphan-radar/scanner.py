@@ -160,6 +160,7 @@ def render_html(snapshot: dict[str, Any]) -> str:
 <p><a href="../">&larr; Back to NicheRadar</a></p>
 <h1>C2 — OrphanRadar (Stale High-Install WordPress Plugins)</h1>
 <p class="meta">Updated: <code>{html.escape(snapshot['generated_at'])}</code> · Scanned: <strong>{snapshot['total_scanned']}</strong> · Abandoned Gold (&ge;365d, &ge;10k installs): <strong>{snapshot['abandoned_gold_count']}</strong> · Aging (&ge;180d): <strong>{snapshot['aging_count']}</strong> · JSON: <code>data/orphans_latest.json</code></p>
+<p style="background:#ecfeff;border:1px solid #a5f3fc;padding:.65rem .9rem;border-radius:8px;font-size:.88rem;margin-bottom:1rem;"><strong>Run via API / MCP (Free Open-Data Tier):</strong> Note: stale update dates do not guarantee a plugin is abandoned or for sale. Filter programmatically &rarr; <a href="https://apify.com/veritydata/wp-abandoned-plugin-finder" target="_blank" rel="noopener"><strong>Open OrphanRadar on Apify Store</strong></a></p>
 <table><thead><tr><th>Plugin</th><th class="num">Active Installs</th><th class="num">Stale Days</th><th class="num">Rating</th><th class="num">Salvage Score</th><th>Status</th></tr></thead><tbody>{rows}</tbody></table>
 </body>
 </html>

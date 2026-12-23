@@ -40,7 +40,8 @@ NOISE_RE = re.compile(
 )
 
 
-def parse_ocds_release(release: dict[str, Any]) -> dict[str, Any]:
+def parse_ocds_release(release: dict[str, Any], today_str: str | None = None) -> dict[str, Any]:
+    ref_today = today_str or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     ocid = str(release.get("ocid") or "").strip()
     tender = release.get("tender") or {}
     buyer_obj = release.get("buyer") or {}
@@ -71,6 +72,12 @@ def parse_ocds_release(release: dict[str, Any]) -> dict[str, Any]:
         if deadline:
             score += 10
     score = min(100, score)
+    if deadline and deadline >= ref_today:
+        tender_status = "open"
+    elif deadline and deadline < ref_today:
+        tender_status = "expired"
+    else:
+        tender_status = "unspecified"
 
     return {
         "ocid": ocid,
@@ -78,6 +85,7 @@ def parse_ocds_release(release: dict[str, Any]) -> dict[str, Any]:
         "buyer": buyer[:90],
         "published_date": pub,
         "deadline": deadline,
+        "tender_status": tender_status,
         "value_amount": amount_num,
         "currency": currency,
         "tech_keywords": hits[:6],
@@ -106,8 +114,10 @@ def render_html(snapshot: dict[str, Any]) -> str:
     for t in snapshot["tech_matches"][:60]:
         val_str = f"{t['currency']} {t['value_amount']:,.0f}" if t["value_amount"] is not None else "-"
         kws = ", ".join(t["tech_keywords"][:3]) or "-"
+        st_label = t.get("tender_status") or "unspecified"
+        badge = " <span style='color:#b91c1c;font-size:.75rem;font-weight:700;'>[EXPIRED]</span>" if st_label == "expired" else (" <span style='color:#0f766e;font-size:.75rem;font-weight:700;'>[OPEN]</span>" if st_label == "open" else "")
         row_list.append(
-            f"<tr><td><a href='{html.escape(t['url'])}' target='_blank' rel='noopener'>{html.escape(t['title'][:90])}</a></td>"
+            f"<tr><td><a href='{html.escape(t['url'])}' target='_blank' rel='noopener'>{html.escape(t['title'][:90])}</a>{badge}</td>"
             f"<td>{html.escape(t['buyer'][:45])}</td>"
             f"<td class='num'>{html.escape(val_str)}</td>"
             f"<td><code>{html.escape(kws)}</code></td>"
@@ -135,7 +145,7 @@ def render_html(snapshot: dict[str, Any]) -> str:
 <body>
 <p><a href="../">&larr; Back to NicheRadar</a></p>
 <h1>C3 — TenderRadar (UK OCDS SMB Tech / AI Tenders)</h1>
-<p class="meta">Updated: <code>{html.escape(snapshot['generated_at'])}</code> · Notices scanned: <strong>{snapshot['total_scanned']}</strong> · Tech matches: <strong>{snapshot['tech_match_count']}</strong> · JSON: <code>data/tenders_latest.json</code></p>
+<p class="meta">Updated: <code>{html.escape(snapshot['generated_at'])}</code> · Notices scanned: <strong>{snapshot['total_scanned']}</strong> · Tech matches: <strong>{snapshot['tech_match_count']}</strong> (Open: <strong>{snapshot.get('open_tech_match_count', 0)}</strong> · Expired: <strong>{snapshot.get('expired_tech_match_count', 0)}</strong>) · JSON: <code>data/tenders_latest.json</code></p>
 <table><thead><tr><th>Title</th><th>Buyer</th><th class="num">Value</th><th>Keywords</th><th class="num">Score</th><th>Deadline/Pub</th></tr></thead><tbody>{rows}</tbody></table>
 </body>
 </html>
@@ -146,21 +156,30 @@ def run_collector() -> dict[str, Any]:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     SITE_DIR.mkdir(parents=True, exist_ok=True)
 
+    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     releases = fetch_uk_ocds(size=80)
-    parsed = [parse_ocds_release(r) for r in releases]
-    matches = sorted([p for p in parsed if p["is_tech_match"]], key=lambda x: (-x["smb_tech_score"], x["deadline"] or "9999"))
+    parsed = [parse_ocds_release(r, today_str=today_str) for r in releases]
+    status_rank = {"open": 0, "unspecified": 1, "expired": 2}
+    matches = sorted(
+        [p for p in parsed if p["is_tech_match"]],
+        key=lambda x: (status_rank.get(x["tender_status"], 2), -x["smb_tech_score"], x["deadline"] or "9999"),
+    )
+    open_count = sum(1 for m in matches if m["tender_status"] == "open")
+    expired_count = sum(1 for m in matches if m["tender_status"] == "expired")
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     snapshot = {
-        "schema_version": "nicheradar-c3-v1",
+        "schema_version": "nicheradar-c3-v2",
         "generated_at": now_iso,
         "total_scanned": len(parsed),
         "tech_match_count": len(matches),
+        "open_tech_match_count": open_count,
+        "expired_tech_match_count": expired_count,
         "tech_matches": matches,
     }
     (DATA_DIR / "tenders_latest.json").write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
     (SITE_DIR / "index.html").write_text(render_html(snapshot), encoding="utf-8")
 
-    return {"ok": True, "total_scanned": len(parsed), "tech_match_count": len(matches)}
+    return {"ok": True, "total_scanned": len(parsed), "tech_match_count": len(matches), "open_tech_match_count": open_count, "expired_tech_match_count": expired_count}
 
 
 if __name__ == "__main__":

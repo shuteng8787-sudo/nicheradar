@@ -35,9 +35,21 @@ class TestTenderRadar(unittest.TestCase):
                 "value": {"amount": 90000, "currency": "GBP"},
             },
         }
-        out = collector.parse_ocds_release(rel)
+        out = collector.parse_ocds_release(rel, today_str="2026-12-23")
         self.assertFalse(out["is_tech_match"])
         self.assertEqual(out["smb_tech_score"], 0)
+
+    def test_expired_vs_open_tender_status(self):
+        expired = {
+            "ocid": "ocds-exp",
+            "tender": {"title": "Cloud API Tool", "tenderPeriod": {"endDate": "2026-12-01T00:00:00Z"}},
+        }
+        open_t = {
+            "ocid": "ocds-open",
+            "tender": {"title": "Cloud API Tool", "tenderPeriod": {"endDate": "2027-01-15T00:00:00Z"}},
+        }
+        self.assertEqual(collector.parse_ocds_release(expired, today_str="2026-12-23")["tender_status"], "expired")
+        self.assertEqual(collector.parse_ocds_release(open_t, today_str="2026-12-23")["tender_status"], "open")
 
 
 if __name__ == "__main__":

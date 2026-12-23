@@ -1,6 +1,6 @@
 {
   "schema_version": "nicheradar-c2-v1",
-  "generated_at": "2026-12-23T08:44:51Z",
+  "generated_at": "2026-12-23T09:18:39Z",
   "total_scanned": 150,
   "abandoned_gold_count": 13,
   "aging_count": 13,
@@ -1352,7 +1352,7 @@
       "last_updated": "2026-12-14",
       "tested_wp": "7.2",
       "rating_pct": 96,
-      "unresolved_ratio": 0.14,
+      "unresolved_ratio": 0.25,
       "salvage_score": 28,
       "status": "active",
       "url": "https://wordpress.org/plugins/user-registration/"
