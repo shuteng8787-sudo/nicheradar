@@ -1,4 +1,4 @@
-"""NicheRadar Plan C Weekly Audit."""
+"""NicheRadar (03 · #08–#10) Weekly Audit."""
 
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ def main() -> int:
     week_id = f"{y}-W{w:02d}"
 
     lines = [
-        f"# NicheRadar（Plan C）周度复盘（{week_id}）",
+        f"# NicheRadar（03 · #08–#10）周度复盘（{week_id}）",
         "",
         f"- **近 7 次运行**：正常完成 **{ok_runs} / {len(recent)}**｜累计记录 `{len(rows)}` 次",
         f"- **C1 召回避雷**：`{latest.get('c1_recalls', 0)}` 条（高风险 `{latest.get('c1_high', 0)}`）",
