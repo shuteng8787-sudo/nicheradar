@@ -4,7 +4,7 @@
 
 ## Live Pages & Data
 - [C1 RecallRadar](https://shuteng8787-sudo.github.io/nicheradar/c1/): 100 openFDA & US CPSC recalls (`https://shuteng8787-sudo.github.io/nicheradar/c1/data/recalls_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/fda-cpsc-recall-feed)
-- [C2 OrphanRadar](https://shuteng8787-sudo.github.io/nicheradar/c2/): 13 abandoned high-install WP plugins (`https://shuteng8787-sudo.github.io/nicheradar/c2/data/orphans_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/wp-abandoned-plugin-finder)
+- [C2 OrphanRadar](https://shuteng8787-sudo.github.io/nicheradar/c2/): 12 abandoned high-install WP plugins (`https://shuteng8787-sudo.github.io/nicheradar/c2/data/orphans_latest.json`) | [Apify Free Tier](https://apify.com/veritydata/wp-abandoned-plugin-finder)
 - [C3 TenderRadar](https://shuteng8787-sudo.github.io/nicheradar/c3/): 9 UK OCDS tech tenders (`https://shuteng8787-sudo.github.io/nicheradar/c3/data/tenders_latest.json`)
 
 ## Edge API

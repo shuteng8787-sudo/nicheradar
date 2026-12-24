@@ -1,1958 +1,4263 @@
 {
   "schema_version": "nicheradar-c2-v1",
-  "generated_at": "2026-12-23T17:02:59Z",
+  "generated_at": "2026-12-24T09:36:40Z",
   "total_scanned": 150,
-  "abandoned_gold_count": 13,
+  "abandoned_gold_count": 12,
   "aging_count": 13,
   "plugins": [
     {
       "slug": "blogger-importer",
       "name": "Blogger Importer",
+      "version": "0.9.3",
+      "requires_wp": "3.0",
+      "requires_php": "",
+      "short_description": "Imports posts, images, comments, and categories (blogger tags) from a Blogger blog then migrates authors to WordPress users.",
       "active_installs": 50000,
-      "days_since_update": 793,
+      "days_since_update": 794,
       "last_updated": "2024-10-21",
       "tested_wp": "6.6.12",
       "rating_pct": 62,
+      "num_ratings": 57,
       "unresolved_ratio": 0.0,
       "salvage_score": 83,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "user_satisfaction_gap",
+          "cat:blogger",
+          "cat:importer"
+        ],
+        "alternative_seo_slug": "alternatives-to-blogger-importer",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/blogger-importer/"
     },
     {
       "slug": "fast-indexing-api",
       "name": "Instant Indexing for Google",
+      "version": "1.1.22",
+      "requires_wp": "5.6",
+      "requires_php": "7.2.5",
+      "short_description": "A very efficient yet simple plugin to take care of your indexing woos and helps get your content crawled by search bots instantly.",
       "active_installs": 100000,
-      "days_since_update": 397,
+      "days_since_update": 398,
       "last_updated": "2025-11-21",
       "tested_wp": "6.6.12",
       "rating_pct": 72,
+      "num_ratings": 36,
       "unresolved_ratio": 0.0,
       "salvage_score": 74,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "user_satisfaction_gap",
+          "cat:crawling",
+          "cat:fast-indexing",
+          "cat:indexing-api"
+        ],
+        "alternative_seo_slug": "alternatives-to-fast-indexing-api",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/fast-indexing-api/"
     },
     {
       "slug": "contact-form-7-add-confirm",
       "name": "Contact Form 7 add confirm",
+      "version": "5.1",
+      "requires_wp": "3.8",
+      "requires_php": "",
+      "short_description": "\"Contact Form 7 add confirm\" can add confirm step to \"Contact Form 7\".",
       "active_installs": 50000,
-      "days_since_update": 3221,
+      "days_since_update": 3222,
       "last_updated": "2018-02-27",
       "tested_wp": "4.9.36",
       "rating_pct": 100,
+      "num_ratings": 4,
       "unresolved_ratio": 0.0,
       "salvage_score": 68,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:contact",
+          "cat:contact-form",
+          "cat:form"
+        ],
+        "alternative_seo_slug": "alternatives-to-contact-form-7-add-confirm",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/contact-form-7-add-confirm/"
     },
     {
       "slug": "sakura-rs-wp-ssl",
       "name": "Easy SSL Plugin for SAKURA Rental Server",
+      "version": "1.4.0",
+      "requires_wp": "4.7.0",
+      "requires_php": "5.6",
+      "short_description": "このプラグインはさくらのレンタルサーバ上のWordPressで、常時SSL化を簡単に行えるプラグインです。さくらのレンタルサーバ以外では動作しません。",
       "active_installs": 50000,
-      "days_since_update": 2585,
+      "days_since_update": 2586,
       "last_updated": "2019-11-25",
       "tested_wp": "5.3.28",
       "rating_pct": 0,
+      "num_ratings": 0,
       "unresolved_ratio": 0.0,
       "salvage_score": 68,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:ssl"
+        ],
+        "alternative_seo_slug": "alternatives-to-sakura-rs-wp-ssl",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/sakura-rs-wp-ssl/"
     },
     {
       "slug": "granular-controls-for-elementor",
       "name": "Granular Controls For Elementor",
+      "version": "1.0.5",
+      "requires_wp": "4.6",
+      "requires_php": "",
+      "short_description": "Custom controls for Elementor Page Builder.",
       "active_installs": 10000,
-      "days_since_update": 3191,
+      "days_since_update": 3192,
       "last_updated": "2018-03-29",
       "tested_wp": "4.9.36",
       "rating_pct": 84,
+      "num_ratings": 25,
       "unresolved_ratio": 0.0,
       "salvage_score": 63,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:accordion-off",
+          "cat:custom-controls",
+          "cat:delayed-content"
+        ],
+        "alternative_seo_slug": "alternatives-to-granular-controls-for-elementor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/granular-controls-for-elementor/"
     },
     {
       "slug": "social-warfare",
       "name": "Social Sharing Plugin – Social Warfare",
+      "version": "4.5.6",
+      "requires_wp": "4.5.0",
+      "requires_php": "5.6",
+      "short_description": "The most beautiful, responsive, lightning fast social share buttons built to boost shares and drive more traffic without slowing down your site.",
       "active_installs": 10000,
-      "days_since_update": 645,
+      "days_since_update": 646,
       "last_updated": "2025-03-18",
       "tested_wp": "6.7.12",
       "rating_pct": 66,
+      "num_ratings": 186,
       "unresolved_ratio": 0.0,
       "salvage_score": 62,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "user_satisfaction_gap",
+          "cat:floating-share-buttons",
+          "cat:share-buttons",
+          "cat:sharing-buttons"
+        ],
+        "alternative_seo_slug": "alternatives-to-social-warfare",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/social-warfare/"
     },
     {
       "slug": "printful-shipping-for-woocommerce",
       "name": "Printful Integration for WooCommerce",
+      "version": "2.2.12",
+      "requires_wp": "5.3",
+      "requires_php": "5.6",
+      "short_description": "Grow your store with the top print-on-demand dropshipping plugin",
       "active_installs": 50000,
-      "days_since_update": 343,
+      "days_since_update": 344,
       "last_updated": "2026-01-14",
       "tested_wp": "6.9.12",
       "rating_pct": 52,
+      "num_ratings": 98,
       "unresolved_ratio": 1.0,
       "salvage_score": 57,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "support_backlog_gap",
+          "cat:drop-shipping",
+          "cat:printful",
+          "cat:shipping"
+        ],
+        "alternative_seo_slug": "alternatives-to-printful-shipping-for-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/printful-shipping-for-woocommerce/"
     },
     {
       "slug": "disable-xml-rpc",
       "name": "Disable XML-RPC",
+      "version": "1.0.1",
+      "requires_wp": "3.5",
+      "requires_php": "",
+      "short_description": "Disables the XML-RPC API in WordPress 3.5+, which is enabled by default.",
       "active_installs": 200000,
-      "days_since_update": 210,
+      "days_since_update": 211,
       "last_updated": "2026-05-27",
       "tested_wp": "7.0.9",
       "rating_pct": 82,
+      "num_ratings": 34,
       "unresolved_ratio": 0.0,
       "salvage_score": 57,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:xmlrpc"
+        ],
+        "alternative_seo_slug": "alternatives-to-disable-xml-rpc",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/disable-xml-rpc/"
     },
     {
       "slug": "bulk-page-creator",
       "name": "Bulk Page Creator",
+      "version": "1.1.4",
+      "requires_wp": "3.1",
+      "requires_php": "",
+      "short_description": "Allows you to create multiple pages in a batch/bulk manner saving time when initially setting up your WordPress site",
       "active_installs": 10000,
-      "days_since_update": 1691,
+      "days_since_update": 1692,
       "last_updated": "2022-05-07",
       "tested_wp": "5.9.21",
       "rating_pct": 96,
+      "num_ratings": 45,
       "unresolved_ratio": 0.0,
       "salvage_score": 55,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:add-pages",
+          "cat:batch-action",
+          "cat:bulk-page-creator"
+        ],
+        "alternative_seo_slug": "alternatives-to-bulk-page-creator",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/bulk-page-creator/"
     },
     {
       "slug": "disable-right-click-for-wp",
       "name": "Disable Right Click For WP",
+      "version": "1.1.6",
+      "requires_wp": "3.1",
+      "requires_php": "",
+      "short_description": "This plugin is used to disable right click on website to prevent cut, copy, paste, save image, view source, inspect element etc.",
       "active_installs": 10000,
-      "days_since_update": 1123,
+      "days_since_update": 1124,
       "last_updated": "2023-11-26",
       "tested_wp": "6.4.15",
       "rating_pct": 86,
+      "num_ratings": 42,
       "unresolved_ratio": 0.0,
       "salvage_score": 55,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "cat:copyright-protection",
+          "cat:disable-right-click",
+          "cat:prevent-right-click"
+        ],
+        "alternative_seo_slug": "alternatives-to-disable-right-click-for-wp",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/disable-right-click-for-wp/"
-    },
-    {
-      "slug": "spiderblocker",
-      "name": "Spider Blocker",
-      "active_installs": 10000,
-      "days_since_update": 960,
-      "last_updated": "2024-05-07",
-      "tested_wp": "6.5.15",
-      "rating_pct": 80,
-      "unresolved_ratio": 0.0,
-      "salvage_score": 55,
-      "status": "abandoned_gold",
-      "url": "https://wordpress.org/plugins/spiderblocker/"
     },
     {
       "slug": "gravity-forms-google-analytics-event-tracking",
       "name": "Event Tracking for Gravity Forms",
+      "version": "2.5.0",
+      "requires_wp": "5.5",
+      "requires_php": "5.6",
+      "short_description": "Easily add event tracking using Gravity Forms and your Google Analytics or Google Tag Manager account. Supports Google Analytics v3 and Gravity Forms  …",
       "active_installs": 10000,
-      "days_since_update": 780,
+      "days_since_update": 781,
       "last_updated": "2024-11-03",
       "tested_wp": "6.7.12",
       "rating_pct": 100,
+      "num_ratings": 37,
       "unresolved_ratio": 0.0,
       "salvage_score": 55,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "cat:google-analytics",
+          "cat:google-tag-manager",
+          "cat:gravity-forms"
+        ],
+        "alternative_seo_slug": "alternatives-to-gravity-forms-google-analytics-event-tracking",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/gravity-forms-google-analytics-event-tracking/"
     },
     {
       "slug": "shareaholic",
       "name": "Professional Social Sharing Buttons, Icons & Related Posts – Shareaholic",
+      "version": "9.7.13",
+      "requires_wp": "3.7",
+      "requires_php": "5.3",
+      "short_description": "Boost Audience Engagement with Award Winning Speed Optimized Social Tools: Share Buttons, Related Posts, Monetization & Google Analytics.",
       "active_installs": 10000,
-      "days_since_update": 778,
+      "days_since_update": 779,
       "last_updated": "2024-11-05",
       "tested_wp": "6.7.12",
       "rating_pct": 88,
+      "num_ratings": 1054,
       "unresolved_ratio": 1.0,
       "salvage_score": 55,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "support_backlog_gap",
+          "cat:google-analytics",
+          "cat:pinterest",
+          "cat:social"
+        ],
+        "alternative_seo_slug": "alternatives-to-shareaholic",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/shareaholic/"
     },
     {
       "slug": "re-add-underline-justify",
       "name": "Re-add text underline and justify",
+      "version": "0.4.2",
+      "requires_wp": "4.7",
+      "requires_php": "5.5.12",
+      "short_description": "This tiny plugin re-adds the Editor text underline & text justify buttons in the WYSIWYG removed in WordPress 4.7.0",
       "active_installs": 50000,
-      "days_since_update": 388,
+      "days_since_update": 389,
       "last_updated": "2025-11-30",
       "tested_wp": "6.9.12",
       "rating_pct": 94,
+      "num_ratings": 25,
       "unresolved_ratio": 0.0,
       "salvage_score": 52,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "cat:editor",
+          "cat:gutenberg",
+          "cat:justify"
+        ],
+        "alternative_seo_slug": "alternatives-to-re-add-underline-justify",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/re-add-underline-justify/"
     },
     {
       "slug": "wp-add-mime-types",
       "name": "Add MIME Types",
+      "version": "3.2.0",
+      "requires_wp": "6.2",
+      "requires_php": "7.4",
+      "short_description": "The plugin additionally allows the mime types and file extensions to WordPress.",
       "active_installs": 50000,
-      "days_since_update": 220,
+      "days_since_update": 221,
       "last_updated": "2026-05-17",
       "tested_wp": "7.0.9",
       "rating_pct": 84,
+      "num_ratings": 25,
       "unresolved_ratio": 0.0,
       "salvage_score": 50,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:file-extention",
+          "cat:mime"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-add-mime-types",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-add-mime-types/"
     },
     {
       "slug": "php-compatibility-checker",
       "name": "PHP Compatibility Checker",
+      "version": "1.6.3",
+      "requires_wp": "5.6",
+      "requires_php": "5.6",
+      "short_description": "Make sure your plugins and themes are compatible with newer PHP versions.",
       "active_installs": 200000,
-      "days_since_update": 156,
+      "days_since_update": 157,
       "last_updated": "2026-07-20",
       "tested_wp": "6.4.15",
       "rating_pct": 54,
+      "num_ratings": 131,
       "unresolved_ratio": 0.0,
       "salvage_score": 50,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:compat",
+          "cat:php",
+          "cat:php-7"
+        ],
+        "alternative_seo_slug": "alternatives-to-php-compatibility-checker",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/php-compatibility-checker/"
     },
     {
       "slug": "angie",
       "name": "Angie – Agentic AI",
+      "version": "1.1.20",
+      "requires_wp": "6.9",
+      "requires_php": "7.4",
+      "short_description": "Build anything your site needs. Manage it through an agentic AI conversation inside WordPress. No setup, configuration, or code required.",
       "active_installs": 200000,
-      "days_since_update": 15,
+      "days_since_update": 16,
       "last_updated": "2026-12-08",
       "tested_wp": "7.1.5",
       "rating_pct": 68,
+      "num_ratings": 21,
       "unresolved_ratio": 1.0,
       "salvage_score": 50,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "support_backlog_gap",
+          "cat:agent",
+          "cat:ai",
+          "cat:assistant"
+        ],
+        "alternative_seo_slug": "alternatives-to-angie",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/angie/"
     },
     {
       "slug": "polldaddy",
       "name": "Crowdsignal Dashboard – Polls, Surveys & more",
+      "version": "3.1.8",
+      "requires_wp": "5.5",
+      "requires_php": "5.6",
+      "short_description": "Manage your Crowdsignal polls, surveys, quizzes, and ratings directly from the WordPress dashboard.",
       "active_installs": 100000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 54,
+      "num_ratings": 34,
       "unresolved_ratio": 0.0,
       "salvage_score": 50,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:polling",
+          "cat:polls",
+          "cat:rating"
+        ],
+        "alternative_seo_slug": "alternatives-to-polldaddy",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/polldaddy/"
     },
     {
       "slug": "tiktok-for-business",
       "name": "TikTok",
+      "version": "1.4.5",
+      "requires_wp": "5.7.0",
+      "requires_php": "7.4",
+      "short_description": "Create TikTok ads to showcase your products, and measure results at scale! Install the TikTok Pixel and Events API to maximize performance.",
       "active_installs": 200000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.1.5",
       "rating_pct": 36,
+      "num_ratings": 40,
       "unresolved_ratio": 1.0,
       "salvage_score": 50,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "support_backlog_gap",
+          "cat:tiktok"
+        ],
+        "alternative_seo_slug": "alternatives-to-tiktok-for-business",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/tiktok-for-business/"
     },
     {
       "slug": "seo-simple-pack",
       "name": "SEO SIMPLE PACK",
+      "version": "3.7.0",
+      "requires_wp": "4.9",
+      "requires_php": "7.0",
+      "short_description": "This is a very simple SEO plugin. You can easily set and customize meta tags and OGP tags for each page.",
       "active_installs": 100000,
-      "days_since_update": 215,
+      "days_since_update": 216,
       "last_updated": "2026-05-22",
       "tested_wp": "7.0.9",
       "rating_pct": 92,
+      "num_ratings": 14,
       "unresolved_ratio": 1.0,
       "salvage_score": 49,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:analytics",
+          "cat:meta",
+          "cat:meta-tag"
+        ],
+        "alternative_seo_slug": "alternatives-to-seo-simple-pack",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/seo-simple-pack/"
     },
     {
       "slug": "adminimize",
       "name": "Adminimize",
+      "version": "1.11.14",
+      "requires_wp": "4.0",
+      "requires_php": "",
+      "short_description": "Adminimize that lets you hide 'unnecessary' items from the WordPress backend",
       "active_installs": 100000,
-      "days_since_update": 196,
+      "days_since_update": 197,
       "last_updated": "2026-06-10",
       "tested_wp": "7.0.9",
       "rating_pct": 94,
+      "num_ratings": 254,
       "unresolved_ratio": 1.0,
       "salvage_score": 49,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:administration",
+          "cat:customization"
+        ],
+        "alternative_seo_slug": "alternatives-to-adminimize",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/adminimize/"
     },
     {
       "slug": "printify-for-woocommerce",
       "name": "Printify for WooCommerce",
+      "version": "3.2",
+      "requires_wp": "3.8",
+      "requires_php": "",
+      "short_description": "Printify is a print on demand drop shipping platform for WordPress users.",
       "active_installs": 10000,
-      "days_since_update": 210,
+      "days_since_update": 211,
       "last_updated": "2026-05-27",
       "tested_wp": "7.0.9",
       "rating_pct": 56,
+      "num_ratings": 38,
       "unresolved_ratio": 0.0,
       "salvage_score": 44,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:drop-shipping",
+          "cat:print-on-demand",
+          "cat:printify"
+        ],
+        "alternative_seo_slug": "alternatives-to-printify-for-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/printify-for-woocommerce/"
     },
     {
       "slug": "theme-my-login",
       "name": "Theme My Login",
+      "version": "7.3.1",
+      "requires_wp": "5.7",
+      "requires_php": "",
+      "short_description": "Frontend login, registration and password reset pages that match your theme, at your own URLs, instead of the default wp-login.php screen.",
       "active_installs": 50000,
-      "days_since_update": 71,
+      "days_since_update": 72,
       "last_updated": "2026-10-13",
       "tested_wp": "7.1.5",
       "rating_pct": 74,
+      "num_ratings": 459,
       "unresolved_ratio": 0.0,
       "salvage_score": 43,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:custom-login",
+          "cat:frontend-login",
+          "cat:login"
+        ],
+        "alternative_seo_slug": "alternatives-to-theme-my-login",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/theme-my-login/"
     },
     {
       "slug": "wp-ultimate-review",
       "name": "WP Ultimate Review",
+      "version": "2.4.5",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "WP Ultimate Review is the perfect plugin to collect & display customers' feedback effortlessly on products, services, & content in WordPress.",
       "active_installs": 50000,
-      "days_since_update": 66,
+      "days_since_update": 67,
       "last_updated": "2026-10-18",
       "tested_wp": "7.1.5",
       "rating_pct": 68,
+      "num_ratings": 17,
       "unresolved_ratio": 0.0,
       "salvage_score": 43,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:customer-review",
+          "cat:rating-plugin",
+          "cat:service-review"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-ultimate-review",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-ultimate-review/"
     },
     {
       "slug": "all-404-redirect-to-homepage",
       "name": "All 404 Redirect to Homepage",
+      "version": "5.8",
+      "requires_wp": "4.5",
+      "requires_php": "",
+      "short_description": "Using this plugin, you can fix all 404 error links by redirecting them to homepage using the SEO 301 redirection. Improve your SEO rank & pages speed",
       "active_installs": 200000,
-      "days_since_update": 60,
+      "days_since_update": 61,
       "last_updated": "2026-10-24",
       "tested_wp": "6.9.12",
       "rating_pct": 82,
+      "num_ratings": 96,
       "unresolved_ratio": 0.0,
       "salvage_score": 43,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:404-error",
+          "cat:broken-images",
+          "cat:redirection"
+        ],
+        "alternative_seo_slug": "alternatives-to-all-404-redirect-to-homepage",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/all-404-redirect-to-homepage/"
     },
     {
       "slug": "acf-content-analysis-for-yoast-seo",
       "name": "ACF Content Analysis for Yoast SEO",
+      "version": "3.2",
+      "requires_wp": "7.0",
+      "requires_php": "7.2.5",
+      "short_description": "WordPress plugin that adds the content of all ACF fields to the Yoast SEO score analysis.",
       "active_installs": 100000,
-      "days_since_update": 16,
+      "days_since_update": 17,
       "last_updated": "2026-12-07",
       "tested_wp": "7.2",
       "rating_pct": 82,
+      "num_ratings": 35,
       "unresolved_ratio": 1.0,
       "salvage_score": 43,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:acf",
+          "cat:advanced-custom-fields",
+          "cat:analysis"
+        ],
+        "alternative_seo_slug": "alternatives-to-acf-content-analysis-for-yoast-seo",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/acf-content-analysis-for-yoast-seo/"
     },
     {
       "slug": "astra-widgets",
       "name": "Astra Widgets",
+      "version": "1.2.18",
+      "requires_wp": "4.7",
+      "requires_php": "5.2",
+      "short_description": "Quickest solution to add widgets like Address, Social Profiles and List icons on a website built with Astra.",
       "active_installs": 100000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 78,
+      "num_ratings": 17,
       "unresolved_ratio": 0.0,
       "salvage_score": 43,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:add-widget",
+          "cat:address-widget",
+          "cat:list-icon-widget"
+        ],
+        "alternative_seo_slug": "alternatives-to-astra-widgets",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/astra-widgets/"
     },
     {
       "slug": "mw-wp-form",
       "name": "MW WP Form",
+      "version": "5.2.1",
+      "requires_wp": "6.0",
+      "requires_php": "8.0",
+      "short_description": "MW WP Form is shortcode base contact form plugin. This plugin have many features. For example you can use many validation rules, inquiry data saving,  …",
       "active_installs": 200000,
-      "days_since_update": 10,
+      "days_since_update": 11,
       "last_updated": "2026-12-13",
       "tested_wp": "6.4.15",
       "rating_pct": 84,
+      "num_ratings": 23,
       "unresolved_ratio": 0.0,
       "salvage_score": 43,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:confirm",
+          "cat:form",
+          "cat:mail"
+        ],
+        "alternative_seo_slug": "alternatives-to-mw-wp-form",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/mw-wp-form/"
     },
     {
       "slug": "page-or-post-clone",
       "name": "Fast Page & Post Duplicator",
+      "version": "9.3",
+      "requires_wp": "4.5",
+      "requires_php": "5.6",
+      "short_description": "Make a copy of posts and pages with just one click.",
       "active_installs": 50000,
-      "days_since_update": 292,
+      "days_since_update": 293,
       "last_updated": "2026-03-06",
       "tested_wp": "6.7.12",
       "rating_pct": 94,
+      "num_ratings": 13,
       "unresolved_ratio": 0.0,
       "salvage_score": 42,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:clone-page",
+          "cat:clone-post",
+          "cat:duplicate-post"
+        ],
+        "alternative_seo_slug": "alternatives-to-page-or-post-clone",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/page-or-post-clone/"
     },
     {
       "slug": "theme-editor",
       "name": "Theme Editor",
+      "version": "3.2",
+      "requires_wp": "3.4",
+      "requires_php": "5.2.4",
+      "short_description": "Theme Editor allows you to edit theme files, create folder, upload files and remove any file and folder in themes and plugins.",
       "active_installs": 50000,
-      "days_since_update": 279,
+      "days_since_update": 280,
       "last_updated": "2026-03-19",
       "tested_wp": "6.9.12",
       "rating_pct": 92,
+      "num_ratings": 128,
       "unresolved_ratio": 1.0,
       "salvage_score": 42,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:editor",
+          "cat:file",
+          "cat:theme"
+        ],
+        "alternative_seo_slug": "alternatives-to-theme-editor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/theme-editor/"
     },
     {
       "slug": "login-recaptcha",
       "name": "Login No Captcha reCAPTCHA",
+      "version": "1.8.1",
+      "requires_wp": "4.6",
+      "requires_php": "7.4",
+      "short_description": "Adds a Google No Captcha ReCaptcha checkbox to your Wordpress and Woocommerce login, forgot password, and user registration pages.",
       "active_installs": 50000,
-      "days_since_update": 211,
+      "days_since_update": 212,
       "last_updated": "2026-05-26",
       "tested_wp": "7.0.9",
       "rating_pct": 90,
+      "num_ratings": 63,
       "unresolved_ratio": 0.0,
       "salvage_score": 42,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:bots",
+          "cat:google",
+          "cat:nocaptcha"
+        ],
+        "alternative_seo_slug": "alternatives-to-login-recaptcha",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/login-recaptcha/"
     },
     {
       "slug": "zoho-salesiq",
       "name": "Zoho SalesIQ – Live chat, chatbots, and visitor tracking",
+      "version": "2.0.5",
+      "requires_wp": "2.8",
+      "requires_php": "",
+      "short_description": "Identify, engage and convert website visitors with live chat and visitor analytics.",
       "active_installs": 10000,
-      "days_since_update": 383,
+      "days_since_update": 384,
       "last_updated": "2025-12-05",
       "tested_wp": "6.8.13",
       "rating_pct": 82,
+      "num_ratings": 7,
       "unresolved_ratio": 0.0,
       "salvage_score": 39,
       "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "cat:chatbot",
+          "cat:live-chat",
+          "cat:livechat"
+        ],
+        "alternative_seo_slug": "alternatives-to-zoho-salesiq",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/zoho-salesiq/"
     },
     {
       "slug": "woo-product-filter",
       "name": "Product Filter for WooCommerce by WBW",
+      "version": "4.1.3",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "The highest-rated WooCommerce product filter: one click setup, AJAX filters, swatches, a phone drawer, and ready for AI shoppers.",
       "active_installs": 50000,
-      "days_since_update": 3,
+      "days_since_update": 4,
       "last_updated": "2026-12-20",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 327,
       "unresolved_ratio": 0.78,
       "salvage_score": 38,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:ajax-filter",
+          "cat:product-filter",
+          "cat:swatches"
+        ],
+        "alternative_seo_slug": "alternatives-to-woo-product-filter",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/woo-product-filter/"
     },
     {
       "slug": "contact-form-7-multi-step-module",
       "name": "Webheadcoder Multi-Step Forms for Contact Form 7",
+      "version": "4.9",
+      "requires_wp": "6.7",
+      "requires_php": "7.3",
+      "short_description": "Create multi-step and multi-page forms with Contact Form 7. Retain form data between pages, add confirmation pages, and send emails at any step.",
       "active_installs": 50000,
-      "days_since_update": 13,
+      "days_since_update": 14,
       "last_updated": "2026-12-10",
       "tested_wp": "7.2",
       "rating_pct": 84,
+      "num_ratings": 49,
       "unresolved_ratio": 0.5,
       "salvage_score": 36,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:cf7",
+          "cat:contact-form-7",
+          "cat:multi-page-form"
+        ],
+        "alternative_seo_slug": "alternatives-to-contact-form-7-multi-step-module",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/contact-form-7-multi-step-module/"
     },
     {
       "slug": "google-calendar-events",
       "name": "Simple Calendar – Google Calendar, Events, & ICS Feeds",
+      "version": "4.3.5",
+      "requires_wp": "5.3",
+      "requires_php": "8.1",
+      "short_description": "Display Google Calendar events on your WordPress site in real-time synchronization. Fully customizable and 100% mobile responsive.",
       "active_installs": 50000,
-      "days_since_update": 13,
+      "days_since_update": 14,
       "last_updated": "2026-12-10",
       "tested_wp": "7.1.5",
       "rating_pct": 76,
+      "num_ratings": 397,
       "unresolved_ratio": 0.67,
       "salvage_score": 36,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "support_backlog_gap",
+          "cat:add-to-calendar",
+          "cat:events",
+          "cat:google-calendar"
+        ],
+        "alternative_seo_slug": "alternatives-to-google-calendar-events",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/google-calendar-events/"
     },
     {
       "slug": "iwp-client",
       "name": "InfiniteWP Client",
+      "version": "1.13.10",
+      "requires_wp": "3.1",
+      "requires_php": "",
+      "short_description": "Install this plugin on unlimited sites and manage them all from a central dashboard. This plugin communicates with your InfiniteWP Admin Panel.",
       "active_installs": 200000,
-      "days_since_update": 126,
+      "days_since_update": 127,
       "last_updated": "2026-08-19",
       "tested_wp": "7.0.9",
       "rating_pct": 88,
+      "num_ratings": 178,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:backup",
+          "cat:multi-site",
+          "cat:multiple-admin"
+        ],
+        "alternative_seo_slug": "alternatives-to-iwp-client",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/iwp-client/"
     },
     {
       "slug": "3d-flipbook-dflip-lite",
       "name": "DearFlip – PDF Flipbook, 3D Flipbook, PDF embed, PDF viewer",
+      "version": "2.4.37",
+      "requires_wp": "4.6",
+      "requires_php": "5.3",
+      "short_description": "DearFlip creates a PDF Flipbook, 3D Flipbook, PDF viewer, PDF embed for WordPress sites. Create impressive and realistic 3D flipbooks with PDFs.",
       "active_installs": 200000,
-      "days_since_update": 105,
+      "days_since_update": 106,
       "last_updated": "2026-09-09",
       "tested_wp": "7.1.5",
       "rating_pct": 96,
+      "num_ratings": 199,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:3d-flipbook",
+          "cat:flip-book",
+          "cat:flipbook"
+        ],
+        "alternative_seo_slug": "alternatives-to-3d-flipbook-dflip-lite",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/3d-flipbook-dflip-lite/"
     },
     {
       "slug": "table-of-contents-plus",
       "name": "Table of Contents Plus – Automatic Table of Contents for Posts & Pages",
+      "version": "202609.1",
+      "requires_wp": "5.7",
+      "requires_php": "7.4",
+      "short_description": "Automatically add a table of contents to your posts and pages, with smooth scrolling, anchor links, and simple styling options.",
       "active_installs": 200000,
-      "days_since_update": 97,
+      "days_since_update": 98,
       "last_updated": "2026-09-17",
       "tested_wp": "7.1.5",
       "rating_pct": 90,
+      "num_ratings": 196,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:anchor-links",
+          "cat:index",
+          "cat:table-of-contents"
+        ],
+        "alternative_seo_slug": "alternatives-to-table-of-contents-plus",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/table-of-contents-plus/"
     },
     {
       "slug": "two-factor",
       "name": "Two Factor",
+      "version": "0.17.0",
+      "requires_wp": "7.0",
+      "requires_php": "7.4",
+      "short_description": "Enable Two-Factor Authentication (2FA) using time-based one-time passwords (TOTP), email, and backup verification codes.",
       "active_installs": 200000,
-      "days_since_update": 86,
+      "days_since_update": 87,
       "last_updated": "2026-09-28",
       "tested_wp": "7.1.5",
       "rating_pct": 96,
+      "num_ratings": 209,
       "unresolved_ratio": 0.33,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:2fa",
+          "cat:authentication",
+          "cat:mfa"
+        ],
+        "alternative_seo_slug": "alternatives-to-two-factor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/two-factor/"
     },
     {
       "slug": "search-regex",
       "name": "Search Regex",
+      "version": "3.5.1",
+      "requires_wp": "6.6",
+      "requires_php": "7.4",
+      "short_description": "Search Regex adds a powerful set of search and replace functions to WordPress posts, pages, custom post types, and other data.",
       "active_installs": 100000,
-      "days_since_update": 78,
+      "days_since_update": 79,
       "last_updated": "2026-10-06",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 101,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:database",
+          "cat:regex",
+          "cat:regular-expression"
+        ],
+        "alternative_seo_slug": "alternatives-to-search-regex",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/search-regex/"
     },
     {
       "slug": "widget-importer-exporter",
       "name": "Widget Importer & Exporter",
+      "version": "1.6.2",
+      "requires_wp": "4.4",
+      "requires_php": "5.2.4",
+      "short_description": "Import and export your widgets.",
       "active_installs": 200000,
-      "days_since_update": 69,
+      "days_since_update": 70,
       "last_updated": "2026-10-15",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 117,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:backup",
+          "cat:export",
+          "cat:import"
+        ],
+        "alternative_seo_slug": "alternatives-to-widget-importer-exporter",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/widget-importer-exporter/"
     },
     {
       "slug": "olympus-google-fonts",
       "name": "Fonts Plugin | Google Fonts, Adobe Fonts & Upload Fonts",
+      "version": "4.2.3",
+      "requires_wp": "4.0",
+      "requires_php": "",
+      "short_description": "The #1 fonts plugin for WordPress. 1,900+ Google Fonts, Adobe Fonts and your own font files. Live preview, no code required.",
       "active_installs": 200000,
-      "days_since_update": 56,
+      "days_since_update": 57,
       "last_updated": "2026-10-28",
       "tested_wp": "7.1.5",
       "rating_pct": 100,
+      "num_ratings": 1223,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:adobe-fonts",
+          "cat:custom-fonts",
+          "cat:fonts"
+        ],
+        "alternative_seo_slug": "alternatives-to-olympus-google-fonts",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/olympus-google-fonts/"
     },
     {
       "slug": "gravatar-enhanced",
       "name": "Gravatar Enhanced – Avatars, Profiles, and Privacy",
+      "version": "0.15.0",
+      "requires_wp": "7.1",
+      "requires_php": "7.4",
+      "short_description": "The official Gravatar plugin, featuring privacy-focused settings, easy profile updates, and customizable Gravatar Profile blocks.",
       "active_installs": 200000,
-      "days_since_update": 54,
+      "days_since_update": 55,
       "last_updated": "2026-10-30",
       "tested_wp": "7.1.5",
       "rating_pct": 100,
+      "num_ratings": 3,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:avatar",
+          "cat:comments",
+          "cat:privacy"
+        ],
+        "alternative_seo_slug": "alternatives-to-gravatar-enhanced",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/gravatar-enhanced/"
     },
     {
       "slug": "nextend-facebook-connect",
       "name": "Nextend Social Login and Register",
+      "version": "3.1.27",
+      "requires_wp": "4.9",
+      "requires_php": "7.4",
+      "short_description": "One click registration & login plugin for Facebook, Google, X (formerly Twitter) and more. Quick setup and easy configuration.",
       "active_installs": 200000,
-      "days_since_update": 40,
+      "days_since_update": 41,
       "last_updated": "2026-11-13",
       "tested_wp": "7.1.5",
       "rating_pct": 98,
+      "num_ratings": 447,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:facebook",
+          "cat:google",
+          "cat:social-login"
+        ],
+        "alternative_seo_slug": "alternatives-to-nextend-facebook-connect",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/nextend-facebook-connect/"
     },
     {
       "slug": "patchstack",
       "name": "Patchstack – WordPress & Plugins Security",
+      "version": "2.3.8",
+      "requires_wp": "5.2",
+      "requires_php": "5.6",
+      "short_description": "Patchstack automatically identifies and mitigates security vulnerabilities in WordPress plugins, themes, and core.",
       "active_installs": 200000,
-      "days_since_update": 37,
+      "days_since_update": 38,
       "last_updated": "2026-11-16",
       "tested_wp": "7.0.9",
       "rating_pct": 96,
+      "num_ratings": 62,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:firewall",
+          "cat:security",
+          "cat:virtual-patching"
+        ],
+        "alternative_seo_slug": "alternatives-to-patchstack",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/patchstack/"
     },
     {
       "slug": "custom-post-type-permalinks",
       "name": "Custom Post Type Permalinks",
+      "version": "3.6.0",
+      "requires_wp": "6.9",
+      "requires_php": "8.2",
+      "short_description": "Edit the permalink of custom post type.",
       "active_installs": 200000,
-      "days_since_update": 29,
+      "days_since_update": 30,
       "last_updated": "2026-11-24",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 71,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:address",
+          "cat:custom-post-type",
+          "cat:link"
+        ],
+        "alternative_seo_slug": "alternatives-to-custom-post-type-permalinks",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/custom-post-type-permalinks/"
     },
     {
       "slug": "post-views-counter",
       "name": "Post Views Counter",
+      "version": "1.8.3",
+      "requires_wp": "6.4",
+      "requires_php": "7.4",
+      "short_description": "Count and display post views, track site-wide visits, and see what content works – inside WordPress. Fast, easy to use and privacy-first.",
       "active_installs": 100000,
-      "days_since_update": 28,
+      "days_since_update": 29,
       "last_updated": "2026-11-25",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 1247,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:analytics",
+          "cat:counter",
+          "cat:pageviews"
+        ],
+        "alternative_seo_slug": "alternatives-to-post-views-counter",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/post-views-counter/"
     },
     {
       "slug": "suremails",
       "name": "SureMail – SMTP and Email Logs Plugin with Amazon SES, Postmark, and Other Provi",
+      "version": "2.0.5",
+      "requires_wp": "5.4",
+      "requires_php": "7.4",
+      "short_description": "SureMail – SMTP and Email Logs Plugin with Amazon SES, Postmark, and Other Providers",
       "active_installs": 200000,
-      "days_since_update": 27,
+      "days_since_update": 28,
       "last_updated": "2026-11-26",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 25,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:email",
+          "cat:email-logs",
+          "cat:gmail-smtp"
+        ],
+        "alternative_seo_slug": "alternatives-to-suremails",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/suremails/"
     },
     {
       "slug": "connect-polylang-elementor",
       "name": "Connect Polylang for Elementor",
+      "version": "2.6.0",
+      "requires_wp": "5.4",
+      "requires_php": "5.6",
+      "short_description": "Connect Polylang with Elementor: translated templates, language switcher widget, language visibility conditions and more",
       "active_installs": 100000,
-      "days_since_update": 25,
+      "days_since_update": 26,
       "last_updated": "2026-11-28",
       "tested_wp": "7.1.5",
       "rating_pct": 96,
+      "num_ratings": 52,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:dynamic-tags",
+          "cat:elementor",
+          "cat:language-switcher"
+        ],
+        "alternative_seo_slug": "alternatives-to-connect-polylang-elementor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/connect-polylang-elementor/"
     },
     {
       "slug": "wpfront-scroll-top",
       "name": "WPFront Scroll Top",
+      "version": "3.1.0",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "Adds a lightweight, accessible \"Scroll to Top\" button with customizable appearance, position and smooth-scroll behavior to improve navigation and UX.",
       "active_installs": 100000,
-      "days_since_update": 24,
+      "days_since_update": 25,
       "last_updated": "2026-11-29",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 141,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:back-to-top",
+          "cat:back-to-top-button",
+          "cat:scroll-to-top"
+        ],
+        "alternative_seo_slug": "alternatives-to-wpfront-scroll-top",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wpfront-scroll-top/"
     },
     {
       "slug": "variation-swatches-woo",
       "name": "Variation Swatches for WooCommerce – Color, Image & Size Swatches",
+      "version": "1.0.15",
+      "requires_wp": "5.4",
+      "requires_php": "7.4",
+      "short_description": "Variation Swatches for WooCommerce replaces dropdowns with color, image & size swatches, helping shoppers decide faster and buy with confidence.",
       "active_installs": 200000,
-      "days_since_update": 22,
+      "days_since_update": 23,
       "last_updated": "2026-12-01",
       "tested_wp": "7.2",
       "rating_pct": 92,
+      "num_ratings": 51,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:variation-swatches",
+          "cat:variation-swatches-for-woocommerce",
+          "cat:woocommerce-attribute-swatches"
+        ],
+        "alternative_seo_slug": "alternatives-to-variation-swatches-woo",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/variation-swatches-woo/"
     },
     {
       "slug": "qi-addons-for-elementor",
       "name": "Qi Addons For Elementor",
+      "version": "1.11.5",
+      "requires_wp": "5.0",
+      "requires_php": "5.6",
+      "short_description": "Qi Addons for Elementor is a comprehensive library of 60+ custom, flexible & easily styled Elementor widgets developed by Qode Interactive.",
       "active_installs": 200000,
-      "days_since_update": 20,
+      "days_since_update": 21,
       "last_updated": "2026-12-03",
       "tested_wp": "7.0.9",
       "rating_pct": 96,
+      "num_ratings": 205,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:addons",
+          "cat:elementor",
+          "cat:elementor-addons"
+        ],
+        "alternative_seo_slug": "alternatives-to-qi-addons-for-elementor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/qi-addons-for-elementor/"
     },
     {
       "slug": "foogallery",
       "name": "FooGallery Photo Gallery : Image, Video & Masonry Galleries",
+      "version": "3.3.48",
+      "requires_wp": "6.9",
+      "requires_php": "7.2",
+      "short_description": "Create responsive photo, image and masonry galleries in WordPress with FooGallery, plus carousel, lightbox, albums, SEO and video gallery support.",
       "active_installs": 100000,
-      "days_since_update": 20,
+      "days_since_update": 21,
       "last_updated": "2026-12-03",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 1002,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:gallery-plugin",
+          "cat:image-gallery",
+          "cat:masonry-gallery"
+        ],
+        "alternative_seo_slug": "alternatives-to-foogallery",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/foogallery/"
     },
     {
       "slug": "post-type-switcher",
       "name": "Post Type Switcher",
+      "version": "4.1.2",
+      "requires_wp": "6.6",
+      "requires_php": "8.0",
+      "short_description": "A simple way to change a post's type in WordPress",
       "active_installs": 200000,
-      "days_since_update": 19,
+      "days_since_update": 20,
       "last_updated": "2026-12-04",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 255,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:page",
+          "cat:post",
+          "cat:post-type"
+        ],
+        "alternative_seo_slug": "alternatives-to-post-type-switcher",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/post-type-switcher/"
     },
     {
       "slug": "popup-builder",
       "name": "Popup Builder – Create highly converting, mobile friendly marketing popups.",
+      "version": "4.4.9",
+      "requires_wp": "5.3",
+      "requires_php": "7.4",
+      "short_description": "Increase Sales, Lead Generation, Conversion rates and receive good Call to Action rates with smart WordPress popup plugin.",
       "active_installs": 100000,
-      "days_since_update": 15,
+      "days_since_update": 16,
       "last_updated": "2026-12-08",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 2217,
       "unresolved_ratio": 0.33,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:pop-up",
+          "cat:popup",
+          "cat:popup-builder"
+        ],
+        "alternative_seo_slug": "alternatives-to-popup-builder",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/popup-builder/"
     },
     {
       "slug": "cloudsecure-wp-security",
       "name": "CloudSecure WP Security",
+      "version": "1.4.21",
+      "requires_wp": "5.3.15",
+      "requires_php": "7.1",
+      "short_description": "CloudSecure WP Securityは、管理画面とログインURLをサイバー攻撃から守る、国産・日本語対応のセキュリティ対策プラグインです。 簡単な設定だけで、不正アクセスや不正ログインからWordPressを保護し、サイトのセキュリティを高めます。",
       "active_installs": 200000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 2,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:anti-spam",
+          "cat:brute-force",
+          "cat:login-lock"
+        ],
+        "alternative_seo_slug": "alternatives-to-cloudsecure-wp-security",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/cloudsecure-wp-security/"
     },
     {
       "slug": "optimole-wp",
       "name": "Optimole – Optimize Images | Convert WebP & AVIF | CDN & Lazy Load | Image Optim",
+      "version": "4.2.21",
+      "requires_wp": "5.5",
+      "requires_php": "7.4",
+      "short_description": "Automatically optimize images with bulk compression, lazy loading, WebP/AVIF conversion & CloudFront image CDN. Boost Core Web Vitals & conversions.",
       "active_installs": 200000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 642,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:avif",
+          "cat:compress-images",
+          "cat:image-optimization"
+        ],
+        "alternative_seo_slug": "alternatives-to-optimole-wp",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/optimole-wp/"
     },
     {
       "slug": "crowdsignal-forms",
       "name": "Crowdsignal Forms",
+      "version": "1.8.3",
+      "requires_wp": "6.0",
+      "requires_php": "5.6.20",
+      "short_description": "The Crowdsignal Forms plugin allows you to create and manage polls right from within the block editor.",
       "active_installs": 200000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 3,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:block",
+          "cat:forms",
+          "cat:gutenberg"
+        ],
+        "alternative_seo_slug": "alternatives-to-crowdsignal-forms",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/crowdsignal-forms/"
     },
     {
       "slug": "wp-staging",
       "name": "WP STAGING – Backups & Restore, Migration & Clone Plugin – Cloud Backups, Schedu",
+      "version": "4.25.0",
+      "requires_wp": "3.6",
+      "requires_php": "7.0",
+      "short_description": "WordPress backup plugin: backups, restore & migration in minutes. Clone or duplicate your site, test updates on a staging copy. 100% unit-tested.",
       "active_installs": 100000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 96,
-      "unresolved_ratio": 0.03,
+      "num_ratings": 2472,
+      "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:backup",
+          "cat:move",
+          "cat:restore"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-staging",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-staging/"
     },
     {
       "slug": "instant-images",
       "name": "Instant Images – One-click Image Uploads from Unsplash, Openverse, Pixabay, Pexe",
+      "version": "7.2.1",
+      "requires_wp": "6.0",
+      "requires_php": "",
+      "short_description": "One-click uploads from Unsplash, Openverse, Pixabay, Pexels, and Giphy directly to your WordPress media library.",
       "active_installs": 100000,
-      "days_since_update": 13,
+      "days_since_update": 14,
       "last_updated": "2026-12-10",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 59,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:free-images",
+          "cat:media-library",
+          "cat:pixabay"
+        ],
+        "alternative_seo_slug": "alternatives-to-instant-images",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/instant-images/"
     },
     {
       "slug": "file-manager-advanced",
       "name": "Advanced File Manager – Ultimate File Manager for WordPress And Document Library",
+      "version": "6.0.1",
+      "requires_wp": "6.6",
+      "requires_php": "7.4",
+      "short_description": "Use Advanced File Manager to manage WordPress files, create archives, monitor storage limits, and build document libraries all directly from your Word …",
       "active_installs": 100000,
-      "days_since_update": 12,
+      "days_since_update": 13,
       "last_updated": "2026-12-11",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 447,
       "unresolved_ratio": 0.17,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:advance-file-manager",
+          "cat:document-management",
+          "cat:file-manager"
+        ],
+        "alternative_seo_slug": "alternatives-to-file-manager-advanced",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/file-manager-advanced/"
     },
     {
       "slug": "malcare-security",
       "name": "MalCare WordPress Security Plugin – Malware Scanner, Cleaner, Security Firewall",
+      "version": "6.86",
+      "requires_wp": "4.0",
+      "requires_php": "7.0",
+      "short_description": "Get Bulletproof Security for your WordPress site. WordPress security plugin packed with comprehensive Firewall, malware scanner, cleaner & more.",
       "active_installs": 100000,
-      "days_since_update": 9,
+      "days_since_update": 10,
       "last_updated": "2026-12-14",
       "tested_wp": "7.2",
       "rating_pct": 88,
+      "num_ratings": 564,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:firewall",
+          "cat:malware-removal",
+          "cat:malware-scanner"
+        ],
+        "alternative_seo_slug": "alternatives-to-malcare-security",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/malcare-security/"
     },
     {
       "slug": "vk-all-in-one-expansion-unit",
       "name": "VK All in One Expansion Unit",
+      "version": "9.126.5",
+      "requires_wp": "6.5",
+      "requires_php": "7.4",
+      "short_description": "This plug-in is an integrated plug-in with a variety of features that make it powerful your web site.",
       "active_installs": 100000,
-      "days_since_update": 9,
+      "days_since_update": 10,
       "last_updated": "2026-12-14",
       "tested_wp": "7.2",
       "rating_pct": 80,
+      "num_ratings": 7,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:facebook-page-plugin",
+          "cat:google-analytics",
+          "cat:og-tags"
+        ],
+        "alternative_seo_slug": "alternatives-to-vk-all-in-one-expansion-unit",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/vk-all-in-one-expansion-unit/"
     },
     {
       "slug": "ajax-search-for-woocommerce",
       "name": "FiboSearch – Ajax Search for WooCommerce",
+      "version": "1.35.0",
+      "requires_wp": "6.5",
+      "requires_php": "7.4",
+      "short_description": "AJAX product search plugin for WooCommerce. A search bar with live search suggestions and product images. Shoppers can also search by SKU.",
       "active_installs": 100000,
-      "days_since_update": 8,
+      "days_since_update": 9,
       "last_updated": "2026-12-15",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 1815,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:ajax-search",
+          "cat:product-search",
+          "cat:search-by-sku"
+        ],
+        "alternative_seo_slug": "alternatives-to-ajax-search-for-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/ajax-search-for-woocommerce/"
     },
     {
       "slug": "migrate-guru",
       "name": "Migrate Guru – Site Migration & Cloning",
+      "version": "6.86",
+      "requires_wp": "4.0",
+      "requires_php": "7.0",
+      "short_description": "Effortlessly migrate, clone, or transfer your WordPress site to over 5,000 web hosts with Migrate Guru, trusted by Cloudways, Pantheon, and Dreamhost.",
       "active_installs": 200000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 1651,
       "unresolved_ratio": 0.33,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:clone",
+          "cat:copy",
+          "cat:migrate"
+        ],
+        "alternative_seo_slug": "alternatives-to-migrate-guru",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/migrate-guru/"
     },
     {
       "slug": "supreme-modules-for-divi",
       "name": "Supreme Modules Lite – Divi Theme, Extra Theme and Divi Builder",
+      "version": "2.5.66",
+      "requires_wp": "7.2",
+      "requires_php": "7.4",
+      "short_description": "Divi Supreme lite plugin enhances the experience and features found on Divi and extend with custom creative modules to help you build amazing websites …",
       "active_installs": 100000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 109,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:divi",
+          "cat:divi-builder",
+          "cat:divi-module"
+        ],
+        "alternative_seo_slug": "alternatives-to-supreme-modules-for-divi",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/supreme-modules-for-divi/"
     },
     {
       "slug": "userfeedback-lite",
       "name": "UserFeedback – Create Interactive Feedback Form, User Surveys, and Polls in Seco",
+      "version": "1.13.0",
+      "requires_wp": "5.9.0",
+      "requires_php": "7.4",
+      "short_description": "Ultimate user feedback plugin to ask questions, surveys, polls, from your website in seconds",
       "active_installs": 200000,
-      "days_since_update": 5,
+      "days_since_update": 6,
       "last_updated": "2026-12-18",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 312,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:analytics",
+          "cat:feedback",
+          "cat:surveys"
+        ],
+        "alternative_seo_slug": "alternatives-to-userfeedback-lite",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/userfeedback-lite/"
     },
     {
       "slug": "easy-fancybox",
       "name": "Firelight Lightbox",
+      "version": "2.3.27",
+      "requires_wp": "5.0",
+      "requires_php": "7.0",
+      "short_description": "Formerly Easy Fancybox. The most popular WordPress lightbox plugin. Simple, fast, and responsive. Opens images, videos, PDFs, and custom popups.",
       "active_installs": 200000,
-      "days_since_update": 4,
+      "days_since_update": 5,
       "last_updated": "2026-12-19",
       "tested_wp": "7.1.5",
       "rating_pct": 96,
+      "num_ratings": 369,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:gallery",
+          "cat:image",
+          "cat:lightbox"
+        ],
+        "alternative_seo_slug": "alternatives-to-easy-fancybox",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/easy-fancybox/"
     },
     {
       "slug": "microsoft-clarity",
       "name": "Microsoft Clarity",
+      "version": "0.10.44",
+      "requires_wp": "4.0",
+      "requires_php": "",
+      "short_description": "How do you make your website great? Clarity can help you quickly see what's working on your site and where people get stuck.",
       "active_installs": 200000,
-      "days_since_update": 2,
+      "days_since_update": 3,
       "last_updated": "2026-12-21",
       "tested_wp": "7.2",
       "rating_pct": 90,
+      "num_ratings": 14,
       "unresolved_ratio": 1.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:behavioral-analytics",
+          "cat:clarity",
+          "cat:microsoft"
+        ],
+        "alternative_seo_slug": "alternatives-to-microsoft-clarity",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/microsoft-clarity/"
     },
     {
       "slug": "essential-blocks",
       "name": "Gutenberg Essential Blocks – Page Builder for Gutenberg Blocks & Patterns",
+      "version": "6.6.1",
+      "requires_wp": "5.8",
+      "requires_php": "7.4",
+      "short_description": "Gutenberg block editor with AI. 70+ Gutenberg blocks, patterns, WooCommerce blocks, post grid, gallery, menu with Gutenberg block library.",
       "active_installs": 100000,
-      "days_since_update": 1,
+      "days_since_update": 2,
       "last_updated": "2026-12-22",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 217,
       "unresolved_ratio": 0.0,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:block-editor",
+          "cat:generate-with-ai",
+          "cat:gutenberg"
+        ],
+        "alternative_seo_slug": "alternatives-to-essential-blocks",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/essential-blocks/"
     },
     {
       "slug": "cartflows",
       "name": "CartFlows – Funnel Builder & Checkout Plugin for WooCommerce",
+      "version": "3.4.1",
+      "requires_wp": "5.8",
+      "requires_php": "7.2",
+      "short_description": "1 WordPress funnel builder & WooCommerce checkout plugin. Boost AOV with one-click upsells, order bumps & high-converting checkout pages.",
       "active_installs": 200000,
-      "days_since_update": 0,
+      "days_since_update": 1,
       "last_updated": "2026-12-23",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 522,
       "unresolved_ratio": 0.33,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:lead-generation",
+          "cat:order-bump",
+          "cat:sales-funnels"
+        ],
+        "alternative_seo_slug": "alternatives-to-cartflows",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/cartflows/"
     },
     {
       "slug": "ultimate-member",
       "name": "Ultimate Member – User Profile, Registration, Login, Member Directory, Content R",
+      "version": "2.14.4",
+      "requires_wp": "6.2",
+      "requires_php": "7.0",
+      "short_description": "Membership & community plugin with user profiles, registration & login, member directories, content restriction, user roles and much more.",
       "active_installs": 100000,
-      "days_since_update": 0,
+      "days_since_update": 1,
       "last_updated": "2026-12-23",
       "tested_wp": "7.2",
       "rating_pct": 88,
+      "num_ratings": 1444,
       "unresolved_ratio": 0.19,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:community",
+          "cat:member",
+          "cat:membership"
+        ],
+        "alternative_seo_slug": "alternatives-to-ultimate-member",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/ultimate-member/"
     },
     {
       "slug": "custom-facebook-feed",
       "name": "Smash Balloon Social Post Feed – Simple Social Feeds for WordPress",
+      "version": "4.19.0",
+      "requires_wp": "4.1",
+      "requires_php": "7.4",
+      "short_description": "Show your Facebook Page posts on your site in a feed that matches your theme. Free to set up in minutes, with photos, videos and events in Pro.",
       "active_installs": 100000,
-      "days_since_update": 0,
+      "days_since_update": 1,
       "last_updated": "2026-12-23",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 1511,
       "unresolved_ratio": 0.5,
       "salvage_score": 35,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:facebook",
+          "cat:facebook-account",
+          "cat:facebook-feed"
+        ],
+        "alternative_seo_slug": "alternatives-to-custom-facebook-feed",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/custom-facebook-feed/"
     },
     {
       "slug": "email-subscribers",
       "name": "Email Subscribers & Newsletters by Icegram Express – Email Marketing, Post Notif",
+      "version": "5.9.48",
+      "requires_wp": "3.9",
+      "requires_php": "7.0",
+      "short_description": "Free WordPress newsletter & email marketing plugin: send post notifications & WooCommerce emails. Unlimited subscribers, forms & campaigns.",
       "active_installs": 50000,
-      "days_since_update": 1,
+      "days_since_update": 2,
       "last_updated": "2026-12-22",
       "tested_wp": "7.1.5",
       "rating_pct": 92,
+      "num_ratings": 1172,
       "unresolved_ratio": 0.43,
       "salvage_score": 33,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:email-automation",
+          "cat:email-marketing",
+          "cat:newsletter"
+        ],
+        "alternative_seo_slug": "alternatives-to-email-subscribers",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/email-subscribers/"
     },
     {
       "slug": "woocommerce-gateway-amazon-payments-advanced",
       "name": "Amazon Pay for WooCommerce",
+      "version": "2.7.0",
+      "requires_wp": "5.5",
+      "requires_php": "7.4",
+      "short_description": "Install the Amazon Pay plugin for your WooCommerce store and take advantage of a seamless checkout experience",
       "active_installs": 10000,
-      "days_since_update": 20,
+      "days_since_update": 21,
       "last_updated": "2026-12-03",
       "tested_wp": "7.1.5",
       "rating_pct": 50,
+      "num_ratings": 27,
       "unresolved_ratio": 0.5,
       "salvage_score": 30,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:amazon",
+          "cat:checkout",
+          "cat:e-commerce"
+        ],
+        "alternative_seo_slug": "alternatives-to-woocommerce-gateway-amazon-payments-advanced",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/woocommerce-gateway-amazon-payments-advanced/"
     },
     {
       "slug": "custom-login",
       "name": "Custom Login",
+      "version": "6.3.0",
+      "requires_wp": "6.7",
+      "requires_php": "7.4",
+      "short_description": "Custom Login allows you to easily customize your admin login page, works great for client sites!",
       "active_installs": 10000,
       "days_since_update": 1,
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "tested_wp": "7.2.0",
       "rating_pct": 72,
+      "num_ratings": 97,
       "unresolved_ratio": 0.0,
       "salvage_score": 30,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:admin",
+          "cat:branding",
+          "cat:custom-login"
+        ],
+        "alternative_seo_slug": "alternatives-to-custom-login",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/custom-login/"
     },
     {
       "slug": "attachment-pages-redirect",
       "name": "Attachment Pages Redirect",
+      "version": "1.1.2",
+      "requires_wp": "4.8",
+      "requires_php": "5.6",
+      "short_description": "Redirect attachment pages or return a 404 error for them based on the parent post status.",
       "active_installs": 10000,
-      "days_since_update": 341,
+      "days_since_update": 342,
       "last_updated": "2026-01-16",
       "tested_wp": "6.9.12",
       "rating_pct": 98,
+      "num_ratings": 47,
       "unresolved_ratio": 0.0,
       "salvage_score": 29,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:301",
+          "cat:302",
+          "cat:attachment"
+        ],
+        "alternative_seo_slug": "alternatives-to-attachment-pages-redirect",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/attachment-pages-redirect/"
     },
     {
       "slug": "callrail-phone-call-tracking",
       "name": "CallRail Phone Call Tracking",
+      "version": "0.5.3",
+      "requires_wp": "3.0",
+      "requires_php": "",
+      "short_description": "Dynamically swap CallRail tracking phone numbers based on the visitor's referring source.",
       "active_installs": 10000,
-      "days_since_update": 315,
+      "days_since_update": 316,
       "last_updated": "2026-02-11",
       "tested_wp": "6.9.12",
       "rating_pct": 74,
+      "num_ratings": 6,
       "unresolved_ratio": 0.0,
       "salvage_score": 29,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:adwords",
+          "cat:analytics",
+          "cat:call-tracking"
+        ],
+        "alternative_seo_slug": "alternatives-to-callrail-phone-call-tracking",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/callrail-phone-call-tracking/"
     },
     {
       "slug": "unique-headers",
       "name": "Unique Headers",
+      "version": "2.1.3",
+      "requires_wp": "4.3",
+      "requires_php": "",
+      "short_description": "Add unique custom header images to individual pages, posts, categories, or tags.",
       "active_installs": 10000,
-      "days_since_update": 227,
+      "days_since_update": 228,
       "last_updated": "2026-05-10",
       "tested_wp": "7.0.9",
       "rating_pct": 98,
+      "num_ratings": 160,
       "unresolved_ratio": 0.0,
       "salvage_score": 29,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:attachments",
+          "cat:custom-header",
+          "cat:header-images"
+        ],
+        "alternative_seo_slug": "alternatives-to-unique-headers",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/unique-headers/"
     },
     {
       "slug": "custom-post-type-widgets",
       "name": "Custom Post Type Widgets",
+      "version": "1.5.3",
+      "requires_wp": "5.9",
+      "requires_php": "7.4",
+      "short_description": "Custom Post Type Widgets plugin adds default custom post type widgets.",
       "active_installs": 10000,
-      "days_since_update": 204,
+      "days_since_update": 205,
       "last_updated": "2026-06-02",
       "tested_wp": "7.0.9",
       "rating_pct": 96,
+      "num_ratings": 14,
       "unresolved_ratio": 0.0,
       "salvage_score": 29,
       "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:custom-post-type",
+          "cat:taxonomy",
+          "cat:widget"
+        ],
+        "alternative_seo_slug": "alternatives-to-custom-post-type-widgets",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/custom-post-type-widgets/"
     },
     {
       "slug": "advanced-popups",
       "name": "Advanced Popups",
+      "version": "1.2.4",
+      "requires_wp": "4.0",
+      "requires_php": "5.4",
+      "short_description": "Display high-converting newsletter popups, a cookie notice, or a notification with the light-weight yet feature-rich plugin.",
       "active_installs": 50000,
-      "days_since_update": 165,
+      "days_since_update": 166,
       "last_updated": "2026-07-11",
       "tested_wp": "7.0.9",
       "rating_pct": 80,
+      "num_ratings": 9,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:advertising",
+          "cat:marketing",
+          "cat:optin"
+        ],
+        "alternative_seo_slug": "alternatives-to-advanced-popups",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/advanced-popups/"
     },
     {
       "slug": "icon-block",
       "name": "The Icon Block",
+      "version": "2.1.0",
+      "requires_wp": "6.6",
+      "requires_php": "7.4",
+      "short_description": "Easily add SVG icons and graphics to the WordPress block editor.",
       "active_installs": 50000,
-      "days_since_update": 100,
+      "days_since_update": 101,
       "last_updated": "2026-09-14",
       "tested_wp": "7.1.5",
       "rating_pct": 100,
+      "num_ratings": 30,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:block",
+          "cat:icon",
+          "cat:icon-block"
+        ],
+        "alternative_seo_slug": "alternatives-to-icon-block",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/icon-block/"
     },
     {
       "slug": "when-last-login",
       "name": "When Last Login",
+      "version": "1.2.4",
+      "requires_wp": "5.0",
+      "requires_php": "7.4",
+      "short_description": "Show a users last login date by creating a sortable column in your WordPress users list.",
       "active_installs": 50000,
-      "days_since_update": 85,
+      "days_since_update": 86,
       "last_updated": "2026-09-29",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 37,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:last-logged-in",
+          "cat:last-login",
+          "cat:last-seen"
+        ],
+        "alternative_seo_slug": "alternatives-to-when-last-login",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/when-last-login/"
     },
     {
       "slug": "export-all-urls",
       "name": "Export All URLs",
+      "version": "6.0",
+      "requires_wp": "3.6",
+      "requires_php": "5.4",
+      "short_description": "Export post, page and custom post type data to CSV or JSON, and snapshot your site to detect added, removed or changed content.",
       "active_installs": 50000,
-      "days_since_update": 70,
+      "days_since_update": 71,
       "last_updated": "2026-10-14",
       "tested_wp": "7.1.5",
       "rating_pct": 92,
+      "num_ratings": 94,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:csv",
+          "cat:export",
+          "cat:json"
+        ],
+        "alternative_seo_slug": "alternatives-to-export-all-urls",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/export-all-urls/"
     },
     {
       "slug": "jwt-authentication-for-wp-rest-api",
       "name": "JWT Authentication for WP REST API",
+      "version": "1.5.1",
+      "requires_wp": "4.2",
+      "requires_php": "7.4.0",
+      "short_description": "Extends the WP REST API using JSON Web Tokens Authentication as an authentication method.",
       "active_installs": 50000,
-      "days_since_update": 35,
+      "days_since_update": 36,
       "last_updated": "2026-11-18",
       "tested_wp": "7.1.5",
       "rating_pct": 88,
+      "num_ratings": 53,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:json-web-authentication",
+          "cat:jwt",
+          "cat:oauth"
+        ],
+        "alternative_seo_slug": "alternatives-to-jwt-authentication-for-wp-rest-api",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/jwt-authentication-for-wp-rest-api/"
     },
     {
       "slug": "phoenix-media-rename",
       "name": "Phoenix Media Rename",
+      "version": "3.13.7",
+      "requires_wp": "5.0",
+      "requires_php": "8.0",
+      "short_description": "The Phoenix Media Rename plugin allows you to easily rename (and retitle) your media files, once uploaded.",
       "active_installs": 50000,
-      "days_since_update": 33,
+      "days_since_update": 34,
       "last_updated": "2026-11-20",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 76,
       "unresolved_ratio": 0.5,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:file",
+          "cat:image",
+          "cat:media"
+        ],
+        "alternative_seo_slug": "alternatives-to-phoenix-media-rename",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/phoenix-media-rename/"
     },
     {
       "slug": "print-invoices-packing-slip-labels-for-woocommerce",
       "name": "WebToffee WooCommerce PDF Invoices, Packing Slips, Delivery Notes & Shipping Lab",
+      "version": "5.0.5",
+      "requires_wp": "6.0",
+      "requires_php": "5.6",
+      "short_description": "Auto-generate and attach WooCommerce PDF invoices and packing slips to order emails with customizable templates & bulk print options.",
       "active_installs": 50000,
-      "days_since_update": 30,
+      "days_since_update": 31,
       "last_updated": "2026-11-23",
       "tested_wp": "7.2",
       "rating_pct": 98,
-      "unresolved_ratio": 0.75,
+      "num_ratings": 285,
+      "unresolved_ratio": 0.5,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:packing-slips",
+          "cat:shipping-label",
+          "cat:woocommerce-invoice"
+        ],
+        "alternative_seo_slug": "alternatives-to-print-invoices-packing-slip-labels-for-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/print-invoices-packing-slip-labels-for-woocommerce/"
     },
     {
       "slug": "search-exclude",
       "name": "Search Exclude",
+      "version": "2.6.10",
+      "requires_wp": "4.7",
+      "requires_php": "5.6",
+      "short_description": "Hide any post or page from the search results.",
       "active_installs": 50000,
-      "days_since_update": 29,
+      "days_since_update": 30,
       "last_updated": "2026-11-24",
       "tested_wp": "7.1.5",
       "rating_pct": 96,
+      "num_ratings": 218,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:exclude-page",
+          "cat:exclude-post",
+          "cat:search"
+        ],
+        "alternative_seo_slug": "alternatives-to-search-exclude",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/search-exclude/"
     },
     {
       "slug": "pages-with-category-and-tag",
       "name": "Pages with category and tag",
+      "version": "0.9.0",
+      "requires_wp": "3.0",
+      "requires_php": "",
+      "short_description": "Add Categories and Tags to Pages.",
       "active_installs": 50000,
-      "days_since_update": 25,
+      "days_since_update": 26,
       "last_updated": "2026-11-28",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 28,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:add",
+          "cat:category",
+          "cat:page"
+        ],
+        "alternative_seo_slug": "alternatives-to-pages-with-category-and-tag",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/pages-with-category-and-tag/"
     },
     {
       "slug": "default-featured-image",
       "name": "Default Featured Image",
+      "version": "1.8.2",
+      "requires_wp": "6.2",
+      "requires_php": "7.4",
+      "short_description": "Add a Default Featured Image for all posts & pages.",
       "active_installs": 50000,
-      "days_since_update": 25,
+      "days_since_update": 26,
       "last_updated": "2026-11-28",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 69,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:image",
+          "cat:media"
+        ],
+        "alternative_seo_slug": "alternatives-to-default-featured-image",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/default-featured-image/"
     },
     {
       "slug": "website-llms-txt",
       "name": "Website LLMs.txt",
+      "version": "8.6.5",
+      "requires_wp": "5.8",
+      "requires_php": "7.2",
+      "short_description": "Automatically generate and manage LLMS.txt files for LLM/AI content understanding, with full Yoast SEO, Rank Math, SEOPress, and AIOSEO integration.",
       "active_installs": 50000,
-      "days_since_update": 22,
+      "days_since_update": 23,
       "last_updated": "2026-12-01",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 12,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:ai",
+          "cat:llm",
+          "cat:rankmath"
+        ],
+        "alternative_seo_slug": "alternatives-to-website-llms-txt",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/website-llms-txt/"
     },
     {
       "slug": "media-sync",
       "name": "Media Sync",
+      "version": "1.5.6",
+      "requires_wp": "5.3",
+      "requires_php": "7.4",
+      "short_description": "Simple plugin to scan \"uploads\" directory and bring those files into Media Library.",
       "active_installs": 50000,
-      "days_since_update": 20,
+      "days_since_update": 21,
       "last_updated": "2026-12-03",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 86,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:ftp",
+          "cat:import",
+          "cat:media"
+        ],
+        "alternative_seo_slug": "alternatives-to-media-sync",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/media-sync/"
     },
     {
       "slug": "wt-woocommerce-sequential-order-numbers",
       "name": "Sequential Order Number for WooCommerce",
+      "version": "1.8.4",
+      "requires_wp": "6.0",
+      "requires_php": "7.0",
+      "short_description": "Sequential order number for WooCommerce is the best plugin to generate sequential or custom order numbers for existing and new WooCommerce orders.",
       "active_installs": 50000,
-      "days_since_update": 19,
+      "days_since_update": 20,
       "last_updated": "2026-12-04",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 146,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:custom-order-number",
+          "cat:sequential-number",
+          "cat:sequential-order-numbers-for-woocommerce"
+        ],
+        "alternative_seo_slug": "alternatives-to-wt-woocommerce-sequential-order-numbers",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wt-woocommerce-sequential-order-numbers/"
     },
     {
       "slug": "quick-featured-images",
       "name": "Quick Featured Images",
+      "version": "13.7.5",
+      "requires_wp": "5.6",
+      "requires_php": "5.2",
+      "short_description": "The time-saving solution for managing tons of featured images within minutes: Set, replace and delete in bulk and set default images for future posts.",
       "active_installs": 50000,
-      "days_since_update": 15,
+      "days_since_update": 16,
       "last_updated": "2026-12-08",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 235,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:bulk-edit",
+          "cat:featured-image",
+          "cat:featured-images"
+        ],
+        "alternative_seo_slug": "alternatives-to-quick-featured-images",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/quick-featured-images/"
     },
     {
       "slug": "insert-php",
       "name": "Woody Code Snippets – Insert PHP, CSS, JS, and Header/Footer Scripts",
+      "version": "2.8.1",
+      "requires_wp": "5.6",
+      "requires_php": "7.4",
+      "short_description": "Insert PHP, JavaScript, CSS, HTML, ads & tracking code into WordPress headers, footers, pages & content with conditional logic — no theme editing.",
       "active_installs": 50000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 90,
+      "num_ratings": 221,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:code-snippets",
+          "cat:custom-css",
+          "cat:header-footer"
+        ],
+        "alternative_seo_slug": "alternatives-to-insert-php",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/insert-php/"
     },
     {
       "slug": "astra-import-export",
       "name": "Import / Export Customizer Settings",
+      "version": "1.1.1",
+      "requires_wp": "4.4",
+      "requires_php": "5.4",
+      "short_description": "Astra theme customizer offers several settings for header/footer layout, sidebar and blog designs, colors, backgrounds, typography and much more.",
       "active_installs": 50000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 6,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:astra-addons-export",
+          "cat:customizer-settings",
+          "cat:import"
+        ],
+        "alternative_seo_slug": "alternatives-to-astra-import-export",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/astra-import-export/"
     },
     {
       "slug": "erecht24",
       "name": "eRecht24 Legal Texts",
+      "version": "4.1.3",
+      "requires_wp": "6.3",
+      "requires_php": "7.4",
+      "short_description": "Outputs legal texts via shortcode and Gutenberg block — manually entered or synchronised from the eRecht24 API.",
       "active_installs": 50000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 1,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:gutenberg",
+          "cat:imprint",
+          "cat:legal"
+        ],
+        "alternative_seo_slug": "alternatives-to-erecht24",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/erecht24/"
     },
     {
       "slug": "anti-spam",
       "name": "Titan Anti-spam & Security – Brute Force Protection, 2FA & Spam Filter",
+      "version": "7.5.7",
+      "requires_wp": "5.6",
+      "requires_php": "7.4",
+      "short_description": "Block spam comments, defend against login attacks, strengthen site security. Anti-spam, brute-force protection & two-factor authentication built in.",
       "active_installs": 50000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 90,
+      "num_ratings": 370,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:antispam",
+          "cat:brute-force-protection",
+          "cat:security"
+        ],
+        "alternative_seo_slug": "alternatives-to-anti-spam",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/anti-spam/"
     },
     {
       "slug": "varnish-http-purge",
       "name": "Proxy Cache Purge",
+      "version": "5.13.0",
+      "requires_wp": "5.0",
+      "requires_php": "7.4",
+      "short_description": "Automatically empty proxy cached content when your site is modified.",
       "active_installs": 50000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 88,
+      "num_ratings": 26,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:cache",
+          "cat:nginx",
+          "cat:proxy"
+        ],
+        "alternative_seo_slug": "alternatives-to-varnish-http-purge",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/varnish-http-purge/"
     },
     {
       "slug": "wp-dbmanager",
       "name": "WP-DBManager",
+      "version": "4.0.1",
+      "requires_wp": "6.8",
+      "requires_php": "8.2",
+      "short_description": "Manages your WordPress database.",
       "active_installs": 50000,
-      "days_since_update": 13,
+      "days_since_update": 14,
       "last_updated": "2026-12-10",
       "tested_wp": "7.2",
       "rating_pct": 88,
+      "num_ratings": 95,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:backup",
+          "cat:database",
+          "cat:optimize"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-dbmanager",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-dbmanager/"
     },
     {
       "slug": "advanced-custom-fields-table-field",
       "name": "Table Field Add-on for ACF and SCF",
+      "version": "1.5.5",
+      "requires_wp": "5.3",
+      "requires_php": "7.4",
+      "short_description": "A Table Field Add-on for the Advanced Custom Fields and Secure Custom Fields Plugin.",
       "active_installs": 50000,
-      "days_since_update": 12,
+      "days_since_update": 13,
       "last_updated": "2026-12-11",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 60,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:acf",
+          "cat:advanced-custom-fields",
+          "cat:scf"
+        ],
+        "alternative_seo_slug": "alternatives-to-advanced-custom-fields-table-field",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/advanced-custom-fields-table-field/"
     },
     {
       "slug": "instagram-widget-by-wpzoom",
       "name": "WPZOOM Social Feed Widget & Block",
+      "version": "2.6.4",
+      "requires_wp": "6.5",
+      "requires_php": "7.4",
+      "short_description": "Instagram feed plugin for WordPress: Display your Instagram photos, videos & reels. Easy setup with Gutenberg block, widget, shortcode & Elementor",
       "active_installs": 50000,
-      "days_since_update": 10,
+      "days_since_update": 11,
       "last_updated": "2026-12-13",
       "tested_wp": "7.2",
       "rating_pct": 86,
+      "num_ratings": 52,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:instagram",
+          "cat:instagram-feed",
+          "cat:instagram-gallery"
+        ],
+        "alternative_seo_slug": "alternatives-to-instagram-widget-by-wpzoom",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/instagram-widget-by-wpzoom/"
     },
     {
       "slug": "user-registration",
       "name": "User Registration & Membership – Custom Registration Form, Login Form, Paid Memb",
+      "version": "5.3.5",
+      "requires_wp": "5.5",
+      "requires_php": "7.4",
+      "short_description": "Drag-and-drop registration form and login form with user profiles. Add free or paid memberships, payments and content restriction when you need them.",
       "active_installs": 50000,
-      "days_since_update": 9,
+      "days_since_update": 10,
       "last_updated": "2026-12-14",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 833,
       "unresolved_ratio": 0.25,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:content-restriction",
+          "cat:login-form",
+          "cat:membership"
+        ],
+        "alternative_seo_slug": "alternatives-to-user-registration",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/user-registration/"
     },
     {
       "slug": "cloudways-site-manager",
       "name": "Cloudways Site Manager",
+      "version": "6.86",
+      "requires_wp": "4.0",
+      "requires_php": "7.0",
+      "short_description": "Easily manage and update all your WordPress sites hosted on Cloudways.",
       "active_installs": 50000,
-      "days_since_update": 8,
+      "days_since_update": 9,
       "last_updated": "2026-12-15",
       "tested_wp": "7.2",
       "rating_pct": 0,
+      "num_ratings": 0,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:cloudways"
+        ],
+        "alternative_seo_slug": "alternatives-to-cloudways-site-manager",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/cloudways-site-manager/"
     },
     {
-      "slug": "wp-members",
-      "name": "WP-Members Membership Plugin",
+      "slug": "wp-table-builder",
+      "name": "WP Table Builder – Drag & Drop Table Builder",
+      "version": "2.3.2",
+      "requires_wp": "4.9",
+      "requires_php": "7.4",
+      "short_description": "Drag and Drop Table Builder Plugin. Build Responsive Tables Easily.",
       "active_installs": 50000,
-      "days_since_update": 7,
+      "days_since_update": 8,
       "last_updated": "2026-12-16",
-      "tested_wp": "7.2",
-      "rating_pct": 92,
-      "unresolved_ratio": 0.75,
+      "tested_wp": "7.1.5",
+      "rating_pct": 96,
+      "num_ratings": 681,
+      "unresolved_ratio": 0.67,
       "salvage_score": 28,
       "status": "active",
-      "url": "https://wordpress.org/plugins/wp-members/"
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:drag-and-drop",
+          "cat:table",
+          "cat:table-builder"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-table-builder",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/wp-table-builder/"
     },
     {
       "slug": "simply-schedule-appointments",
       "name": "Appointment Booking Calendar — Simply Schedule Appointments Booking Plugin",
+      "version": "1.6.13.17",
+      "requires_wp": "5.1",
+      "requires_php": "7.4",
+      "short_description": "Unlimited appointments, booking calendars, and notifications. Powerful appointment booking plugin and booking system. Start scheduling for free today!",
       "active_installs": 50000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 156,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:appointment-booking",
+          "cat:appointments",
+          "cat:booking"
+        ],
+        "alternative_seo_slug": "alternatives-to-simply-schedule-appointments",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/simply-schedule-appointments/"
     },
     {
       "slug": "colorlib-login-customizer",
       "name": "Custom Login Page Customizer",
+      "version": "2.3.3",
+      "requires_wp": "6.0",
+      "requires_php": "8.0",
+      "short_description": "Customize your WordPress login page with live preview. Change logo, background, colors, and form styling without coding.",
       "active_installs": 50000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 482,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:custom-login-page",
+          "cat:login-customizer",
+          "cat:login-form"
+        ],
+        "alternative_seo_slug": "alternatives-to-colorlib-login-customizer",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/colorlib-login-customizer/"
     },
     {
       "slug": "weglot",
       "name": "Translate WordPress with Weglot 2.0 – Multilingual AI Translation",
+      "version": "6.5.3",
+      "requires_wp": "5.9",
+      "requires_php": "7.4",
+      "short_description": "Translate your WordPress site into 110+ languages with AI translations true to your brand. Multilingual SEO, WooCommerce ready, 110k+ sites.",
       "active_installs": 50000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 1945,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:ai-translation",
+          "cat:automatic-translation",
+          "cat:multilingual"
+        ],
+        "alternative_seo_slug": "alternatives-to-weglot",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/weglot/"
     },
     {
       "slug": "contextual-related-posts",
       "name": "Contextual Related Posts",
+      "version": "4.7.1",
+      "requires_wp": "6.9",
+      "requires_php": "7.4",
+      "short_description": "Keep visitors on your site longer with intelligent, fast-loading, contextually related posts. Block, shortcode, custom post type and widget ready.",
       "active_installs": 50000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 201,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:contextual-related-posts",
+          "cat:related",
+          "cat:related-posts"
+        ],
+        "alternative_seo_slug": "alternatives-to-contextual-related-posts",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/contextual-related-posts/"
     },
     {
       "slug": "yaymail",
       "name": "YayMail – WooCommerce Email Customizer",
+      "version": "4.4.9",
+      "requires_wp": "4.7",
+      "requires_php": "7.2",
+      "short_description": "Customize WooCommerce email templates with an advanced drag-and-drop email builder. Works great with 80+ WooCommerce Email Customizer Addons.",
       "active_installs": 50000,
-      "days_since_update": 5,
+      "days_since_update": 6,
       "last_updated": "2026-12-18",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 292,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:drag-and-drop",
+          "cat:email-builder",
+          "cat:email-templates"
+        ],
+        "alternative_seo_slug": "alternatives-to-yaymail",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/yaymail/"
     },
     {
       "slug": "wp-recipe-maker",
       "name": "WP Recipe Maker",
+      "version": "20.0.2",
+      "requires_wp": "6.6",
+      "requires_php": "7.2",
+      "short_description": "Customizable recipe cards for food bloggers, with a no-code Template Editor and automatic Recipe schema for Google. Free to use.",
       "active_installs": 50000,
-      "days_since_update": 3,
+      "days_since_update": 4,
       "last_updated": "2026-12-20",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 363,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:cooking",
+          "cat:food",
+          "cat:recipe"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-recipe-maker",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-recipe-maker/"
     },
     {
       "slug": "users-customers-import-export-for-wp-woocommerce",
       "name": "Export and Import Users and Customers",
+      "version": "2.7.9",
+      "requires_wp": "3.0.1",
+      "requires_php": "7.4",
+      "short_description": "Import and export WordPress users and WooCommerce customers using CSV. Migrate to your new site without any data loss.",
       "active_installs": 50000,
-      "days_since_update": 2,
+      "days_since_update": 3,
       "last_updated": "2026-12-21",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 443,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:export-customers",
+          "cat:export-users-to-csv",
+          "cat:import-customers"
+        ],
+        "alternative_seo_slug": "alternatives-to-users-customers-import-export-for-wp-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/users-customers-import-export-for-wp-woocommerce/"
     },
     {
       "slug": "addons-for-divi",
       "name": "Divi Torque Lite",
+      "version": "4.17.3",
+      "requires_wp": "7.0",
+      "requires_php": "7.4",
+      "short_description": "41 free Divi 5 modules and Divi extensions: image carousel, logo carousel, accordion, tabs, modal popup, video popup, FAQ, and more.",
       "active_installs": 50000,
-      "days_since_update": 1,
+      "days_since_update": 2,
       "last_updated": "2026-12-22",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 116,
       "unresolved_ratio": 1.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:divi",
+          "cat:divi-5",
+          "cat:divi-builder"
+        ],
+        "alternative_seo_slug": "alternatives-to-addons-for-divi",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/addons-for-divi/"
     },
     {
       "slug": "csv-xml-import-for-acf",
       "name": "WP All Import – Import Add-On for ACF",
+      "version": "1.0.10",
+      "requires_wp": "5.0",
+      "requires_php": "7.4",
+      "short_description": "Drag & drop to import any CSV, Excel, XML, or Google Sheets file into Advanced Custom Fields. Supports repeaters, flexible content, galleries, and …",
       "active_installs": 50000,
-      "days_since_update": 1,
+      "days_since_update": 2,
       "last_updated": "2026-12-22",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 6,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:acf-import",
+          "cat:csv-import",
+          "cat:import-acf"
+        ],
+        "alternative_seo_slug": "alternatives-to-csv-xml-import-for-acf",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/csv-xml-import-for-acf/"
     },
     {
       "slug": "persian-elementor",
       "name": "المنتور فارسی",
+      "version": "2.8.5",
+      "requires_wp": "5.0",
+      "requires_php": "7.4",
+      "short_description": "بسته کامل فارسی‌ساز المنتور با 13 فونت ایرانی، ترجمه المنتور و المنتور پرو، آیکون‌های ایرانی، تقویم شمسی، ویجت‌های نقشه نشان و آپارات.",
       "active_installs": 50000,
-      "days_since_update": 0,
+      "days_since_update": 1,
       "last_updated": "2026-12-23",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 32,
       "unresolved_ratio": 0.0,
       "salvage_score": 28,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:elementor",
+          "cat:persian",
+          "cat:d8a7d984d985d986d8aad988d8b1"
+        ],
+        "alternative_seo_slug": "alternatives-to-persian-elementor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/persian-elementor/"
+    },
+    {
+      "slug": "sumome",
+      "name": "Website Pop-up Builder by BDOW! (formerly Sumo): Pop-ups + forms for email opt-i",
+      "version": "1.45",
+      "requires_wp": "4.7",
+      "requires_php": "7.0",
+      "short_description": "Sumo is trusted by over 600,000 businesses — small and large — in growing their email lists, customer base, and revenue online.",
+      "active_installs": 10000,
+      "days_since_update": 66,
+      "last_updated": "2026-10-19",
+      "tested_wp": "7.1.5",
+      "rating_pct": 84,
+      "num_ratings": 519,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 23,
+      "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:analytics",
+          "cat:ecommerce",
+          "cat:email"
+        ],
+        "alternative_seo_slug": "alternatives-to-sumome",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/sumome/"
     },
     {
       "slug": "top-bar",
       "name": "Top Bar",
+      "version": "3.0.6",
+      "requires_wp": "3.6",
+      "requires_php": "",
+      "short_description": "Simply the easiest way to add a topbar to your website. Create a notification bar in no-time and show a message and a button to your visitors.",
       "active_installs": 10000,
-      "days_since_update": 15,
+      "days_since_update": 16,
       "last_updated": "2026-12-08",
       "tested_wp": "7.2",
       "rating_pct": 80,
+      "num_ratings": 43,
       "unresolved_ratio": 0.0,
       "salvage_score": 23,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:banner",
+          "cat:info-bar",
+          "cat:notification"
+        ],
+        "alternative_seo_slug": "alternatives-to-top-bar",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/top-bar/"
     },
     {
       "slug": "instagram-slider-widget",
       "name": "Social Slider Feed – Social Media Feed & Gallery Widgets",
+      "version": "2.3.11",
+      "requires_wp": "",
+      "requires_php": "7.4",
+      "short_description": "Display Instagram, Facebook and YouTube feeds in widgets, posts, pages, or anywhere else on your website.",
       "active_installs": 10000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 78,
+      "num_ratings": 127,
       "unresolved_ratio": 0.0,
       "salvage_score": 23,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:facebook-feed",
+          "cat:instagram-feed",
+          "cat:slider"
+        ],
+        "alternative_seo_slug": "alternatives-to-instagram-slider-widget",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/instagram-slider-widget/"
     },
     {
       "slug": "login-with-ajax",
       "name": "AJAX Auth – Fast Logins, 2FA, Redirects",
+      "version": "4.6.3",
+      "requires_wp": "5.3",
+      "requires_php": "5.2",
+      "short_description": "Add beautiful login forms with smooth AJAX login/registration effects, 2FA support, custom redrection options and many more login-related features!",
       "active_installs": 10000,
-      "days_since_update": 5,
+      "days_since_update": 6,
       "last_updated": "2026-12-18",
       "tested_wp": "7.2",
       "rating_pct": 92,
+      "num_ratings": 167,
       "unresolved_ratio": 0.4,
       "salvage_score": 20,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:2fa",
+          "cat:login",
+          "cat:passkeys"
+        ],
+        "alternative_seo_slug": "alternatives-to-login-with-ajax",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/login-with-ajax/"
     },
     {
       "slug": "wps-cleaner",
       "name": "WPS Cleaner",
+      "version": "1.6.11",
+      "requires_wp": "4.2",
+      "requires_php": "",
+      "short_description": "WPS Cleaner cleans your WordPress site as well as your database.",
       "active_installs": 10000,
-      "days_since_update": 131,
+      "days_since_update": 132,
       "last_updated": "2026-08-14",
       "tested_wp": "7.1.5",
       "rating_pct": 86,
+      "num_ratings": 99,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:database",
+          "cat:nettoyage",
+          "cat:security"
+        ],
+        "alternative_seo_slug": "alternatives-to-wps-cleaner",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wps-cleaner/"
     },
     {
       "slug": "advanced-wp-reset",
       "name": "Advanced WordPress Reset – Debug, Recover & Reset WP",
+      "version": "2.0.7",
+      "requires_wp": "4.0",
+      "requires_php": "7.0",
+      "short_description": "The ultimate solution for resetting your WordPress database or specific components to their default settings using the advanced reset features.",
       "active_installs": 10000,
-      "days_since_update": 125,
+      "days_since_update": 126,
       "last_updated": "2026-08-20",
       "tested_wp": "7.1.5",
       "rating_pct": 98,
+      "num_ratings": 1233,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:clean",
+          "cat:database",
+          "cat:reset"
+        ],
+        "alternative_seo_slug": "alternatives-to-advanced-wp-reset",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/advanced-wp-reset/"
     },
     {
       "slug": "post-grid-elementor-addon",
       "name": "Post Grid Addon for Elementor",
+      "version": "2.0.24",
+      "requires_wp": "5.0",
+      "requires_php": "5.6",
+      "short_description": "Addon for the Elementor page builder to display posts in a grid. Useful for generating post grid from your blog posts with multiple options.",
       "active_installs": 10000,
-      "days_since_update": 120,
+      "days_since_update": 121,
       "last_updated": "2026-08-25",
       "tested_wp": "7.1.5",
       "rating_pct": 98,
+      "num_ratings": 76,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:blog-post-grid",
+          "cat:elementor",
+          "cat:elementor-addons"
+        ],
+        "alternative_seo_slug": "alternatives-to-post-grid-elementor-addon",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/post-grid-elementor-addon/"
     },
     {
       "slug": "jet-style-manager",
       "name": "JetStyleManager for Gutenberg",
+      "version": "1.3.9",
+      "requires_wp": "5.6",
+      "requires_php": "7.2",
+      "short_description": "A plugin that extends Gutenberg functionality. Integrated to a Gutenberg plugin, JetStyleManager allows adding styles to it.",
       "active_installs": 10000,
-      "days_since_update": 118,
+      "days_since_update": 119,
       "last_updated": "2026-08-27",
       "tested_wp": "6.6.12",
       "rating_pct": 52,
+      "num_ratings": 9,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:blocks",
+          "cat:gutenberg",
+          "cat:style"
+        ],
+        "alternative_seo_slug": "alternatives-to-jet-style-manager",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/jet-style-manager/"
     },
     {
       "slug": "simple-revisions-delete",
       "name": "Simple Revisions Delete",
+      "version": "2.0.2",
+      "requires_wp": "6.4",
+      "requires_php": "7.4",
+      "short_description": "Delete the revisions of a post one by one or all at once, from the block editor, the classic editor or a bulk action.",
       "active_installs": 10000,
-      "days_since_update": 81,
+      "days_since_update": 82,
       "last_updated": "2026-10-03",
       "tested_wp": "6.9.12",
       "rating_pct": 98,
+      "num_ratings": 50,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:cleanup",
+          "cat:delete",
+          "cat:gutenberg"
+        ],
+        "alternative_seo_slug": "alternatives-to-simple-revisions-delete",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/simple-revisions-delete/"
     },
     {
       "slug": "slider-wd",
       "name": "Slider by 10Web – Responsive Image Slider",
+      "version": "1.2.63",
+      "requires_wp": "3.4",
+      "requires_php": "5.2",
+      "short_description": "Slider by 10Web plugin is the perfect slider solution for Wordpress. Create a great responsive slideshow, image slider, layer slider, video slider and …",
       "active_installs": 10000,
-      "days_since_update": 78,
+      "days_since_update": 79,
       "last_updated": "2026-10-06",
       "tested_wp": "5.8.20",
       "rating_pct": 90,
+      "num_ratings": 289,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "legacy_wp_compat_gap",
+          "support_backlog_gap",
+          "cat:image-slider",
+          "cat:responsive-slider",
+          "cat:slider"
+        ],
+        "alternative_seo_slug": "alternatives-to-slider-wd",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/slider-wd/"
     },
     {
       "slug": "ip-location-block",
       "name": "IP Location Block",
+      "version": "1.4.3",
+      "requires_wp": "6.5",
+      "requires_php": "8.1",
+      "short_description": "Block or allow WordPress visitors by country, US state or region, IP, CIDR, or ASN. Protect public pages, login, and wp-admin.",
       "active_installs": 10000,
-      "days_since_update": 64,
+      "days_since_update": 65,
       "last_updated": "2026-10-20",
       "tested_wp": "7.1.5",
       "rating_pct": 90,
+      "num_ratings": 36,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:country-block",
+          "cat:geo-blocking",
+          "cat:ip-blocker"
+        ],
+        "alternative_seo_slug": "alternatives-to-ip-location-block",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/ip-location-block/"
     },
     {
       "slug": "lenix-elementor-leads-addon",
       "name": "Lenix Leads Collector",
+      "version": "2.1.0",
+      "requires_wp": "5.0",
+      "requires_php": "7.0",
+      "short_description": "Save every Elementor, Contact Form 7 and WPForms submission in WordPress, manage leads with statuses and notes, and export to CSV.",
       "active_installs": 10000,
-      "days_since_update": 62,
+      "days_since_update": 63,
       "last_updated": "2026-10-22",
       "tested_wp": "7.1.5",
       "rating_pct": 88,
+      "num_ratings": 25,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:contact-form-db",
+          "cat:crm",
+          "cat:elementor-forms"
+        ],
+        "alternative_seo_slug": "alternatives-to-lenix-elementor-leads-addon",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/lenix-elementor-leads-addon/"
     },
     {
       "slug": "one-stop-shop-woocommerce",
       "name": "One Stop Shop for WooCommerce",
+      "version": "1.8.6",
+      "requires_wp": "5.4",
+      "requires_php": "5.6",
+      "short_description": "The One Stop Shop compliance helper allows you to easily monitor your One Stop Shop delivery threshold within WooCommerce and generate detailed tax re …",
       "active_installs": 10000,
-      "days_since_update": 56,
+      "days_since_update": 57,
       "last_updated": "2026-10-28",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 5,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:compliance",
+          "cat:eu",
+          "cat:one-stop-shop"
+        ],
+        "alternative_seo_slug": "alternatives-to-one-stop-shop-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/one-stop-shop-woocommerce/"
     },
     {
       "slug": "social-media-feather",
       "name": "Social Media Feather",
+      "version": "2.3.2",
+      "requires_wp": "5.9",
+      "requires_php": "",
+      "short_description": "Lightweight social sharing and follow buttons for WordPress. Fast, flexible, and easy to use.",
       "active_installs": 10000,
-      "days_since_update": 51,
+      "days_since_update": 52,
       "last_updated": "2026-11-02",
       "tested_wp": "7.1.5",
       "rating_pct": 92,
+      "num_ratings": 506,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:follow-buttons",
+          "cat:share-buttons",
+          "cat:social-buttons"
+        ],
+        "alternative_seo_slug": "alternatives-to-social-media-feather",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/social-media-feather/"
     },
     {
       "slug": "cookies-and-content-security-policy",
       "name": "Cookies and Content Security Policy",
+      "version": "2.42",
+      "requires_wp": "5.0",
+      "requires_php": "7.4",
+      "short_description": "Be fully GDPR and CCPA compliant through Content Security Policy. Blocks cookies and unwanted external content.",
       "active_installs": 10000,
-      "days_since_update": 49,
+      "days_since_update": 50,
       "last_updated": "2026-11-04",
       "tested_wp": "7.1.5",
       "rating_pct": 98,
+      "num_ratings": 67,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:ccpa",
+          "cat:content-security-policy",
+          "cat:cookie-bar"
+        ],
+        "alternative_seo_slug": "alternatives-to-cookies-and-content-security-policy",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/cookies-and-content-security-policy/"
     },
     {
       "slug": "learnpress-wishlist",
       "name": "LearnPress – Course Wishlist",
+      "version": "4.1.3",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "LearnPress Wishlist add wishlist feature to your LearnPress course in your site.",
       "active_installs": 10000,
-      "days_since_update": 40,
+      "days_since_update": 41,
       "last_updated": "2026-11-13",
       "tested_wp": "7.1.5",
       "rating_pct": 74,
+      "num_ratings": 3,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:e-learning",
+          "cat:education",
+          "cat:elearning"
+        ],
+        "alternative_seo_slug": "alternatives-to-learnpress-wishlist",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/learnpress-wishlist/"
     },
     {
       "slug": "audioigniter",
       "name": "AudioIgniter Music Player",
+      "version": "2.1.1",
+      "requires_wp": "6.3",
+      "requires_php": "7.4",
+      "short_description": "AudioIgniter lets you create music playlists and embed them in your WordPress posts, pages or custom post types and serve your audio content in style!",
       "active_installs": 10000,
-      "days_since_update": 35,
+      "days_since_update": 36,
       "last_updated": "2026-11-18",
       "tested_wp": "7.1.5",
       "rating_pct": 92,
+      "num_ratings": 64,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:audio",
+          "cat:audio-player",
+          "cat:html5-player"
+        ],
+        "alternative_seo_slug": "alternatives-to-audioigniter",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/audioigniter/"
     },
     {
       "slug": "simple-embed-code",
       "name": "Code Embed",
+      "version": "2.6.5",
+      "requires_wp": "6.2",
+      "requires_php": "7.4",
+      "short_description": "Code Embed provides a very easy and efficient way to embed code (JavaScript, CSS and HTML) in your posts and pages.",
       "active_installs": 10000,
-      "days_since_update": 30,
+      "days_since_update": 31,
       "last_updated": "2026-11-23",
       "tested_wp": "7.1.5",
       "rating_pct": 88,
+      "num_ratings": 45,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:code",
+          "cat:css",
+          "cat:embed"
+        ],
+        "alternative_seo_slug": "alternatives-to-simple-embed-code",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/simple-embed-code/"
     },
     {
       "slug": "xserver-migrator",
       "name": "XServer Migrator",
+      "version": "1.6.8",
+      "requires_wp": "4.2.29",
+      "requires_php": "",
+      "short_description": "エックスサーバー株式会社が提供するレンタルサーバーサービスで「WordPress簡単移行機能」をご利用いただくためのプラグインです。",
       "active_installs": 10000,
-      "days_since_update": 29,
+      "days_since_update": 30,
       "last_updated": "2026-11-24",
       "tested_wp": "7.1.5",
       "rating_pct": 0,
+      "num_ratings": 0,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:xserver"
+        ],
+        "alternative_seo_slug": "alternatives-to-xserver-migrator",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/xserver-migrator/"
     },
     {
       "slug": "cf7-widget-elementor",
       "name": "Void Contact Form 7 Widget For Elementor Page Builder",
+      "version": "2.4.4",
+      "requires_wp": "4.4",
+      "requires_php": "",
+      "short_description": "This WordPress Plugin Adds Contact Form 7 widget element to Elementor page builder for easy drag & drop the created contact forms with CF7 (contac …",
       "active_installs": 10000,
-      "days_since_update": 28,
+      "days_since_update": 29,
       "last_updated": "2026-11-25",
       "tested_wp": "7.1.5",
       "rating_pct": 98,
+      "num_ratings": 103,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:cf7",
+          "cat:contact-form",
+          "cat:contact-form-7"
+        ],
+        "alternative_seo_slug": "alternatives-to-cf7-widget-elementor",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/cf7-widget-elementor/"
     },
     {
       "slug": "legalblink-for-aruba",
       "name": "LegalBlink for Aruba",
+      "version": "1.1.8",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "LegalBlink for Aruba is a plugin that allows you to integrate the LegalBlink services from Aruba",
       "active_installs": 10000,
-      "days_since_update": 28,
+      "days_since_update": 29,
       "last_updated": "2026-11-25",
       "tested_wp": "7.1.5",
       "rating_pct": 0,
+      "num_ratings": 0,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:compliance",
+          "cat:cookie",
+          "cat:gdpr"
+        ],
+        "alternative_seo_slug": "alternatives-to-legalblink-for-aruba",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/legalblink-for-aruba/"
     },
     {
       "slug": "conditional-fields-for-elementor-form",
       "name": "Conditional Fields for Elementor Form – Apply Conditional Logic",
+      "version": "1.7.9",
+      "requires_wp": "5.0",
+      "requires_php": "7.2",
+      "short_description": "Add conditional fields to Elementor forms and apply if-else conditional logic to show or hide Elementor form widget fields via dynamic rules.",
       "active_installs": 10000,
-      "days_since_update": 28,
+      "days_since_update": 29,
       "last_updated": "2026-11-25",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 32,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:conditional-fields",
+          "cat:conditional-logic",
+          "cat:elementor"
+        ],
+        "alternative_seo_slug": "alternatives-to-conditional-fields-for-elementor-form",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/conditional-fields-for-elementor-form/"
     },
     {
       "slug": "wp-widget-disable",
       "name": "Widget Disable",
+      "version": "3.0.1",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "Disable sidebar and dashboard widgets with an easy to use interface.",
       "active_installs": 10000,
-      "days_since_update": 27,
+      "days_since_update": 28,
       "last_updated": "2026-11-26",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 24,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:admin",
+          "cat:dashboard",
+          "cat:dashboard-widgets"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-widget-disable",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-widget-disable/"
     },
     {
       "slug": "wp-rest-api-authentication",
       "name": "JWT Authentication for WP REST APIs",
+      "version": "5.0.2",
+      "requires_wp": "3.0.1",
+      "requires_php": "5.6",
+      "short_description": "Secure and protect WordPress REST API from unauthorized access using JWT token, Basic Authentication, API Key, OAuth 2, or external token.",
       "active_installs": 10000,
-      "days_since_update": 19,
+      "days_since_update": 20,
       "last_updated": "2026-12-04",
       "tested_wp": "7.1.5",
       "rating_pct": 88,
+      "num_ratings": 75,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:api-key",
+          "cat:jwt-authentication",
+          "cat:rest"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-rest-api-authentication",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wp-rest-api-authentication/"
     },
     {
       "slug": "agile-store-locator",
       "name": "Agile Store Locator",
+      "version": "1.8.12",
+      "requires_wp": "3.3.2",
+      "requires_php": "",
+      "short_description": "Agile Store Locator is a WordPress store locator and store finder for where-to-buy pages, with free no-key maps and native Google Maps.",
       "active_installs": 10000,
-      "days_since_update": 16,
+      "days_since_update": 17,
       "last_updated": "2026-12-07",
       "tested_wp": "7.2",
       "rating_pct": 98,
+      "num_ratings": 59,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:google-maps",
+          "cat:store-finder",
+          "cat:store-locator-wordpress"
+        ],
+        "alternative_seo_slug": "alternatives-to-agile-store-locator",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/agile-store-locator/"
     },
     {
       "slug": "data-tables-generator-by-supsystic",
       "name": "Data Tables Generator by Supsystic – Excel-like, WooCommerce & Pricing Tables",
+      "version": "1.18.2",
+      "requires_wp": "5.9",
+      "requires_php": "7.4",
+      "short_description": "Three table types in one plugin: Excel-like data tables with formulas, WooCommerce product tables and pricing tables. Responsive and searchable.",
       "active_installs": 10000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 498,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:datatable",
+          "cat:product-table",
+          "cat:spreadsheet"
+        ],
+        "alternative_seo_slug": "alternatives-to-data-tables-generator-by-supsystic",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/data-tables-generator-by-supsystic/"
     },
     {
       "slug": "conditional-shipping-for-woocommerce",
       "name": "Conditional Shipping for WooCommerce",
+      "version": "3.8.0",
+      "requires_wp": "4.6",
+      "requires_php": "7.0",
+      "short_description": "Restrict WooCommerce shipping methods based on conditions. Works with your existing shipping methods and zones.",
       "active_installs": 10000,
-      "days_since_update": 14,
+      "days_since_update": 15,
       "last_updated": "2026-12-09",
       "tested_wp": "7.2",
       "rating_pct": 92,
+      "num_ratings": 22,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:conditional-shipping",
+          "cat:woocommerce-shipping"
+        ],
+        "alternative_seo_slug": "alternatives-to-conditional-shipping-for-woocommerce",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/conditional-shipping-for-woocommerce/"
     },
     {
       "slug": "user-access-manager",
       "name": "User Access Manager",
+      "version": "2.3.22",
+      "requires_wp": "4.7",
+      "requires_php": "8.0",
+      "short_description": "With the \"User Access Manager\"-plugin you can manage the access to your posts, pages and files.",
       "active_installs": 10000,
-      "days_since_update": 13,
+      "days_since_update": 14,
       "last_updated": "2026-12-10",
       "tested_wp": "7.1.5",
       "rating_pct": 88,
+      "num_ratings": 112,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:access",
+          "cat:member-access",
+          "cat:user-access-manager"
+        ],
+        "alternative_seo_slug": "alternatives-to-user-access-manager",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/user-access-manager/"
     },
     {
       "slug": "surecontact",
       "name": "SureContact – CRM, Email Marketing & Automation",
+      "version": "1.6.2",
+      "requires_wp": "5.8",
+      "requires_php": "7.4",
+      "short_description": "A WordPress CRM plugin to manage contacts, capture leads, send email campaigns, and automate follow-ups with SureContact.",
       "active_installs": 10000,
-      "days_since_update": 9,
+      "days_since_update": 10,
       "last_updated": "2026-12-14",
       "tested_wp": "7.2",
       "rating_pct": 96,
+      "num_ratings": 22,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:crm",
+          "cat:email-automation",
+          "cat:email-marketing"
+        ],
+        "alternative_seo_slug": "alternatives-to-surecontact",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/surecontact/"
     },
     {
       "slug": "icegram",
       "name": "Icegram Engage – Popups, Welcome Bars, Optins, Slide-Ins & Lead Generation for W",
+      "version": "3.1.53",
+      "requires_wp": "3.9",
+      "requires_php": "7.1",
+      "short_description": "Create high-converting popups, floating hello bars, slide-ins, opt-in forms & CTAs in minutes. Unlimited campaigns, no pageview limits & no coding.",
       "active_installs": 10000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.1.5",
       "rating_pct": 94,
+      "num_ratings": 370,
       "unresolved_ratio": 1.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:lead-generation",
+          "cat:optin",
+          "cat:popup"
+        ],
+        "alternative_seo_slug": "alternatives-to-icegram",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/icegram/"
     },
     {
       "slug": "wpzoom-forms",
       "name": "WPZOOM Forms – Drag & Drop Contact Form Builder for WordPress",
+      "version": "2.0.16",
+      "requires_wp": "6.5",
+      "requires_php": "7.4",
+      "short_description": "Drag & drop contact form builder for WordPress. Create contact forms, custom forms, email forms with spam protection. Works with Elementor, shortcodes",
       "active_installs": 10000,
-      "days_since_update": 6,
+      "days_since_update": 7,
       "last_updated": "2026-12-17",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 2,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:contact",
+          "cat:contact-form",
+          "cat:email-form"
+        ],
+        "alternative_seo_slug": "alternatives-to-wpzoom-forms",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/wpzoom-forms/"
     },
     {
       "slug": "video-popup",
       "name": "Video Popup – Display YouTube, Vimeo, MP4 & WebM Videos in Popups",
+      "version": "2.5",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "Turn your videos into attention-grabbing popups. Show YouTube, Vimeo, MP4 & WebM videos on click or automatically on page load, on any page or post.",
       "active_installs": 10000,
-      "days_since_update": 5,
+      "days_since_update": 6,
       "last_updated": "2026-12-18",
       "tested_wp": "7.2",
       "rating_pct": 88,
+      "num_ratings": 43,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:marketing",
+          "cat:video",
+          "cat:video-lightbox"
+        ],
+        "alternative_seo_slug": "alternatives-to-video-popup",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/video-popup/"
     },
     {
       "slug": "website-article-monetization-by-magenet",
       "name": "Website Article Monetization By MageNet",
+      "version": "1.0.13",
+      "requires_wp": "4.9",
+      "requires_php": "5.2.4",
+      "short_description": "Get additional income from your website or blog by placing text ads automatically.",
       "active_installs": 10000,
-      "days_since_update": 4,
+      "days_since_update": 5,
       "last_updated": "2026-12-19",
       "tested_wp": "7.2",
       "rating_pct": 0,
+      "num_ratings": 0,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:advertising",
+          "cat:contextual-ads",
+          "cat:contextual-advertising"
+        ],
+        "alternative_seo_slug": "alternatives-to-website-article-monetization-by-magenet",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/website-article-monetization-by-magenet/"
     },
     {
       "slug": "daggerhart-openid-connect-generic",
       "name": "OpenID Connect Generic Client",
+      "version": "3.12.1",
+      "requires_wp": "6.7",
+      "requires_php": "8.2",
+      "short_description": "A simple client that provides SSO or opt-in authentication against a generic OAuth2 Server implementation.",
       "active_installs": 10000,
-      "days_since_update": 3,
+      "days_since_update": 4,
       "last_updated": "2026-12-20",
       "tested_wp": "7.2",
       "rating_pct": 100,
+      "num_ratings": 21,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:authentication",
+          "cat:oauth2",
+          "cat:oidc"
+        ],
+        "alternative_seo_slug": "alternatives-to-daggerhart-openid-connect-generic",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/daggerhart-openid-connect-generic/"
     },
     {
       "slug": "paid-member-subscriptions",
       "name": "Paid Membership Subscriptions – Effortless Memberships, Recurring Payments & Con",
+      "version": "3.1.8",
+      "requires_wp": "3.1",
+      "requires_php": "7.4",
+      "short_description": "Feature-packed membership plugin for creating subscription plans, adding recurring payments & content restriction on your membership site.",
       "active_installs": 10000,
-      "days_since_update": 0,
+      "days_since_update": 1,
       "last_updated": "2026-12-23",
       "tested_wp": "7.2",
       "rating_pct": 94,
+      "num_ratings": 272,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:content-restriction",
+          "cat:membership",
+          "cat:memberships"
+        ],
+        "alternative_seo_slug": "alternatives-to-paid-member-subscriptions",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/paid-member-subscriptions/"
     },
     {
       "slug": "usc-e-shop",
       "name": "Welcart e-Commerce",
+      "version": "2.12.12",
+      "requires_wp": "5.6",
+      "requires_php": "7.4",
+      "short_description": "Welcart is a free WordPress e-commerce plugin with the top market share in Japan.",
       "active_installs": 10000,
-      "days_since_update": 0,
+      "days_since_update": 1,
       "last_updated": "2026-12-23",
       "tested_wp": "7.2",
       "rating_pct": 90,
+      "num_ratings": 6,
       "unresolved_ratio": 0.0,
       "salvage_score": 15,
       "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:cart",
+          "cat:e-commerce",
+          "cat:shopping"
+        ],
+        "alternative_seo_slug": "alternatives-to-usc-e-shop",
+        "telemetry_only": true
+      },
       "url": "https://wordpress.org/plugins/usc-e-shop/"
     }
   ]

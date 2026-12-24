@@ -1,0 +1,727 @@
+{
+  "schema_version": "nicheradar-c2-viability-v1",
+  "generated_at": "2026-12-24T09:36:40Z",
+  "disclaimer": "Objective technical telemetry from public WordPress.org API only; zero author personal data; not commercial acquisition, investment, or legal advice.",
+  "cards": [
+    {
+      "slug": "blogger-importer",
+      "name": "Blogger Importer",
+      "version": "0.9.3",
+      "requires_wp": "3.0",
+      "requires_php": "",
+      "short_description": "Imports posts, images, comments, and categories (blogger tags) from a Blogger blog then migrates authors to WordPress users.",
+      "active_installs": 50000,
+      "days_since_update": 794,
+      "last_updated": "2024-10-21",
+      "tested_wp": "6.6.12",
+      "rating_pct": 62,
+      "num_ratings": 57,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 83,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "user_satisfaction_gap",
+          "cat:blogger",
+          "cat:importer"
+        ],
+        "alternative_seo_slug": "alternatives-to-blogger-importer",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/blogger-importer/"
+    },
+    {
+      "slug": "fast-indexing-api",
+      "name": "Instant Indexing for Google",
+      "version": "1.1.22",
+      "requires_wp": "5.6",
+      "requires_php": "7.2.5",
+      "short_description": "A very efficient yet simple plugin to take care of your indexing woos and helps get your content crawled by search bots instantly.",
+      "active_installs": 100000,
+      "days_since_update": 398,
+      "last_updated": "2025-11-21",
+      "tested_wp": "6.6.12",
+      "rating_pct": 72,
+      "num_ratings": 36,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 74,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "user_satisfaction_gap",
+          "cat:crawling",
+          "cat:fast-indexing",
+          "cat:indexing-api"
+        ],
+        "alternative_seo_slug": "alternatives-to-fast-indexing-api",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/fast-indexing-api/"
+    },
+    {
+      "slug": "contact-form-7-add-confirm",
+      "name": "Contact Form 7 add confirm",
+      "version": "5.1",
+      "requires_wp": "3.8",
+      "requires_php": "",
+      "short_description": "\"Contact Form 7 add confirm\" can add confirm step to \"Contact Form 7\".",
+      "active_installs": 50000,
+      "days_since_update": 3222,
+      "last_updated": "2018-02-27",
+      "tested_wp": "4.9.36",
+      "rating_pct": 100,
+      "num_ratings": 4,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 68,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:contact",
+          "cat:contact-form",
+          "cat:form"
+        ],
+        "alternative_seo_slug": "alternatives-to-contact-form-7-add-confirm",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/contact-form-7-add-confirm/"
+    },
+    {
+      "slug": "sakura-rs-wp-ssl",
+      "name": "Easy SSL Plugin for SAKURA Rental Server",
+      "version": "1.4.0",
+      "requires_wp": "4.7.0",
+      "requires_php": "5.6",
+      "short_description": "このプラグインはさくらのレンタルサーバ上のWordPressで、常時SSL化を簡単に行えるプラグインです。さくらのレンタルサーバ以外では動作しません。",
+      "active_installs": 50000,
+      "days_since_update": 2586,
+      "last_updated": "2019-11-25",
+      "tested_wp": "5.3.28",
+      "rating_pct": 0,
+      "num_ratings": 0,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 68,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:ssl"
+        ],
+        "alternative_seo_slug": "alternatives-to-sakura-rs-wp-ssl",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/sakura-rs-wp-ssl/"
+    },
+    {
+      "slug": "granular-controls-for-elementor",
+      "name": "Granular Controls For Elementor",
+      "version": "1.0.5",
+      "requires_wp": "4.6",
+      "requires_php": "",
+      "short_description": "Custom controls for Elementor Page Builder.",
+      "active_installs": 10000,
+      "days_since_update": 3192,
+      "last_updated": "2018-03-29",
+      "tested_wp": "4.9.36",
+      "rating_pct": 84,
+      "num_ratings": 25,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 63,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:accordion-off",
+          "cat:custom-controls",
+          "cat:delayed-content"
+        ],
+        "alternative_seo_slug": "alternatives-to-granular-controls-for-elementor",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/granular-controls-for-elementor/"
+    },
+    {
+      "slug": "social-warfare",
+      "name": "Social Sharing Plugin – Social Warfare",
+      "version": "4.5.6",
+      "requires_wp": "4.5.0",
+      "requires_php": "5.6",
+      "short_description": "The most beautiful, responsive, lightning fast social share buttons built to boost shares and drive more traffic without slowing down your site.",
+      "active_installs": 10000,
+      "days_since_update": 646,
+      "last_updated": "2025-03-18",
+      "tested_wp": "6.7.12",
+      "rating_pct": 66,
+      "num_ratings": 186,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 62,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "user_satisfaction_gap",
+          "cat:floating-share-buttons",
+          "cat:share-buttons",
+          "cat:sharing-buttons"
+        ],
+        "alternative_seo_slug": "alternatives-to-social-warfare",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/social-warfare/"
+    },
+    {
+      "slug": "printful-shipping-for-woocommerce",
+      "name": "Printful Integration for WooCommerce",
+      "version": "2.2.12",
+      "requires_wp": "5.3",
+      "requires_php": "5.6",
+      "short_description": "Grow your store with the top print-on-demand dropshipping plugin",
+      "active_installs": 50000,
+      "days_since_update": 344,
+      "last_updated": "2026-01-14",
+      "tested_wp": "6.9.12",
+      "rating_pct": 52,
+      "num_ratings": 98,
+      "unresolved_ratio": 1.0,
+      "salvage_score": 57,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "support_backlog_gap",
+          "cat:drop-shipping",
+          "cat:printful",
+          "cat:shipping"
+        ],
+        "alternative_seo_slug": "alternatives-to-printful-shipping-for-woocommerce",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/printful-shipping-for-woocommerce/"
+    },
+    {
+      "slug": "disable-xml-rpc",
+      "name": "Disable XML-RPC",
+      "version": "1.0.1",
+      "requires_wp": "3.5",
+      "requires_php": "",
+      "short_description": "Disables the XML-RPC API in WordPress 3.5+, which is enabled by default.",
+      "active_installs": 200000,
+      "days_since_update": 211,
+      "last_updated": "2026-05-27",
+      "tested_wp": "7.0.9",
+      "rating_pct": 82,
+      "num_ratings": 34,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 57,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:xmlrpc"
+        ],
+        "alternative_seo_slug": "alternatives-to-disable-xml-rpc",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/disable-xml-rpc/"
+    },
+    {
+      "slug": "bulk-page-creator",
+      "name": "Bulk Page Creator",
+      "version": "1.1.4",
+      "requires_wp": "3.1",
+      "requires_php": "",
+      "short_description": "Allows you to create multiple pages in a batch/bulk manner saving time when initially setting up your WordPress site",
+      "active_installs": 10000,
+      "days_since_update": 1692,
+      "last_updated": "2022-05-07",
+      "tested_wp": "5.9.21",
+      "rating_pct": 96,
+      "num_ratings": 45,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 55,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "legacy_wp_compat_gap",
+          "cat:add-pages",
+          "cat:batch-action",
+          "cat:bulk-page-creator"
+        ],
+        "alternative_seo_slug": "alternatives-to-bulk-page-creator",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/bulk-page-creator/"
+    },
+    {
+      "slug": "disable-right-click-for-wp",
+      "name": "Disable Right Click For WP",
+      "version": "1.1.6",
+      "requires_wp": "3.1",
+      "requires_php": "",
+      "short_description": "This plugin is used to disable right click on website to prevent cut, copy, paste, save image, view source, inspect element etc.",
+      "active_installs": 10000,
+      "days_since_update": 1124,
+      "last_updated": "2023-11-26",
+      "tested_wp": "6.4.15",
+      "rating_pct": 86,
+      "num_ratings": 42,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 55,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "cat:copyright-protection",
+          "cat:disable-right-click",
+          "cat:prevent-right-click"
+        ],
+        "alternative_seo_slug": "alternatives-to-disable-right-click-for-wp",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/disable-right-click-for-wp/"
+    },
+    {
+      "slug": "gravity-forms-google-analytics-event-tracking",
+      "name": "Event Tracking for Gravity Forms",
+      "version": "2.5.0",
+      "requires_wp": "5.5",
+      "requires_php": "5.6",
+      "short_description": "Easily add event tracking using Gravity Forms and your Google Analytics or Google Tag Manager account. Supports Google Analytics v3 and Gravity Forms  …",
+      "active_installs": 10000,
+      "days_since_update": 781,
+      "last_updated": "2024-11-03",
+      "tested_wp": "6.7.12",
+      "rating_pct": 100,
+      "num_ratings": 37,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 55,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "cat:google-analytics",
+          "cat:google-tag-manager",
+          "cat:gravity-forms"
+        ],
+        "alternative_seo_slug": "alternatives-to-gravity-forms-google-analytics-event-tracking",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/gravity-forms-google-analytics-event-tracking/"
+    },
+    {
+      "slug": "shareaholic",
+      "name": "Professional Social Sharing Buttons, Icons & Related Posts – Shareaholic",
+      "version": "9.7.13",
+      "requires_wp": "3.7",
+      "requires_php": "5.3",
+      "short_description": "Boost Audience Engagement with Award Winning Speed Optimized Social Tools: Share Buttons, Related Posts, Monetization & Google Analytics.",
+      "active_installs": 10000,
+      "days_since_update": 779,
+      "last_updated": "2024-11-05",
+      "tested_wp": "6.7.12",
+      "rating_pct": 88,
+      "num_ratings": 1054,
+      "unresolved_ratio": 1.0,
+      "salvage_score": 55,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_2yr_plus",
+          "support_backlog_gap",
+          "cat:google-analytics",
+          "cat:pinterest",
+          "cat:social"
+        ],
+        "alternative_seo_slug": "alternatives-to-shareaholic",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/shareaholic/"
+    },
+    {
+      "slug": "re-add-underline-justify",
+      "name": "Re-add text underline and justify",
+      "version": "0.4.2",
+      "requires_wp": "4.7",
+      "requires_php": "5.5.12",
+      "short_description": "This tiny plugin re-adds the Editor text underline & text justify buttons in the WYSIWYG removed in WordPress 4.7.0",
+      "active_installs": 50000,
+      "days_since_update": 389,
+      "last_updated": "2025-11-30",
+      "tested_wp": "6.9.12",
+      "rating_pct": 94,
+      "num_ratings": 25,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 52,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "cat:editor",
+          "cat:gutenberg",
+          "cat:justify"
+        ],
+        "alternative_seo_slug": "alternatives-to-re-add-underline-justify",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/re-add-underline-justify/"
+    },
+    {
+      "slug": "wp-add-mime-types",
+      "name": "Add MIME Types",
+      "version": "3.2.0",
+      "requires_wp": "6.2",
+      "requires_php": "7.4",
+      "short_description": "The plugin additionally allows the mime types and file extensions to WordPress.",
+      "active_installs": 50000,
+      "days_since_update": 221,
+      "last_updated": "2026-05-17",
+      "tested_wp": "7.0.9",
+      "rating_pct": 84,
+      "num_ratings": 25,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 50,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:file-extention",
+          "cat:mime"
+        ],
+        "alternative_seo_slug": "alternatives-to-wp-add-mime-types",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/wp-add-mime-types/"
+    },
+    {
+      "slug": "seo-simple-pack",
+      "name": "SEO SIMPLE PACK",
+      "version": "3.7.0",
+      "requires_wp": "4.9",
+      "requires_php": "7.0",
+      "short_description": "This is a very simple SEO plugin. You can easily set and customize meta tags and OGP tags for each page.",
+      "active_installs": 100000,
+      "days_since_update": 216,
+      "last_updated": "2026-05-22",
+      "tested_wp": "7.0.9",
+      "rating_pct": 92,
+      "num_ratings": 14,
+      "unresolved_ratio": 1.0,
+      "salvage_score": 49,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:analytics",
+          "cat:meta",
+          "cat:meta-tag"
+        ],
+        "alternative_seo_slug": "alternatives-to-seo-simple-pack",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/seo-simple-pack/"
+    },
+    {
+      "slug": "adminimize",
+      "name": "Adminimize",
+      "version": "1.11.14",
+      "requires_wp": "4.0",
+      "requires_php": "",
+      "short_description": "Adminimize that lets you hide 'unnecessary' items from the WordPress backend",
+      "active_installs": 100000,
+      "days_since_update": 197,
+      "last_updated": "2026-06-10",
+      "tested_wp": "7.0.9",
+      "rating_pct": 94,
+      "num_ratings": 254,
+      "unresolved_ratio": 1.0,
+      "salvage_score": 49,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:administration",
+          "cat:customization"
+        ],
+        "alternative_seo_slug": "alternatives-to-adminimize",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/adminimize/"
+    },
+    {
+      "slug": "printify-for-woocommerce",
+      "name": "Printify for WooCommerce",
+      "version": "3.2",
+      "requires_wp": "3.8",
+      "requires_php": "",
+      "short_description": "Printify is a print on demand drop shipping platform for WordPress users.",
+      "active_installs": 10000,
+      "days_since_update": 211,
+      "last_updated": "2026-05-27",
+      "tested_wp": "7.0.9",
+      "rating_pct": 56,
+      "num_ratings": 38,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 44,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:drop-shipping",
+          "cat:print-on-demand",
+          "cat:printify"
+        ],
+        "alternative_seo_slug": "alternatives-to-printify-for-woocommerce",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/printify-for-woocommerce/"
+    },
+    {
+      "slug": "page-or-post-clone",
+      "name": "Fast Page & Post Duplicator",
+      "version": "9.3",
+      "requires_wp": "4.5",
+      "requires_php": "5.6",
+      "short_description": "Make a copy of posts and pages with just one click.",
+      "active_installs": 50000,
+      "days_since_update": 293,
+      "last_updated": "2026-03-06",
+      "tested_wp": "6.7.12",
+      "rating_pct": 94,
+      "num_ratings": 13,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 42,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:clone-page",
+          "cat:clone-post",
+          "cat:duplicate-post"
+        ],
+        "alternative_seo_slug": "alternatives-to-page-or-post-clone",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/page-or-post-clone/"
+    },
+    {
+      "slug": "theme-editor",
+      "name": "Theme Editor",
+      "version": "3.2",
+      "requires_wp": "3.4",
+      "requires_php": "5.2.4",
+      "short_description": "Theme Editor allows you to edit theme files, create folder, upload files and remove any file and folder in themes and plugins.",
+      "active_installs": 50000,
+      "days_since_update": 280,
+      "last_updated": "2026-03-19",
+      "tested_wp": "6.9.12",
+      "rating_pct": 92,
+      "num_ratings": 128,
+      "unresolved_ratio": 1.0,
+      "salvage_score": 42,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "support_backlog_gap",
+          "cat:editor",
+          "cat:file",
+          "cat:theme"
+        ],
+        "alternative_seo_slug": "alternatives-to-theme-editor",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/theme-editor/"
+    },
+    {
+      "slug": "login-recaptcha",
+      "name": "Login No Captcha reCAPTCHA",
+      "version": "1.8.1",
+      "requires_wp": "4.6",
+      "requires_php": "7.4",
+      "short_description": "Adds a Google No Captcha ReCaptcha checkbox to your Wordpress and Woocommerce login, forgot password, and user registration pages.",
+      "active_installs": 50000,
+      "days_since_update": 212,
+      "last_updated": "2026-05-26",
+      "tested_wp": "7.0.9",
+      "rating_pct": 90,
+      "num_ratings": 63,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 42,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:bots",
+          "cat:google",
+          "cat:nocaptcha"
+        ],
+        "alternative_seo_slug": "alternatives-to-login-recaptcha",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/login-recaptcha/"
+    },
+    {
+      "slug": "zoho-salesiq",
+      "name": "Zoho SalesIQ – Live chat, chatbots, and visitor tracking",
+      "version": "2.0.5",
+      "requires_wp": "2.8",
+      "requires_php": "",
+      "short_description": "Identify, engage and convert website visitors with live chat and visitor analytics.",
+      "active_installs": 10000,
+      "days_since_update": 384,
+      "last_updated": "2025-12-05",
+      "tested_wp": "6.8.13",
+      "rating_pct": 82,
+      "num_ratings": 7,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 39,
+      "status": "abandoned_gold",
+      "viability_card": {
+        "opportunity_tier": "high_signal",
+        "pain_clusters": [
+          "unmaintained_1yr_plus",
+          "cat:chatbot",
+          "cat:live-chat",
+          "cat:livechat"
+        ],
+        "alternative_seo_slug": "alternatives-to-zoho-salesiq",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/zoho-salesiq/"
+    },
+    {
+      "slug": "attachment-pages-redirect",
+      "name": "Attachment Pages Redirect",
+      "version": "1.1.2",
+      "requires_wp": "4.8",
+      "requires_php": "5.6",
+      "short_description": "Redirect attachment pages or return a 404 error for them based on the parent post status.",
+      "active_installs": 10000,
+      "days_since_update": 342,
+      "last_updated": "2026-01-16",
+      "tested_wp": "6.9.12",
+      "rating_pct": 98,
+      "num_ratings": 47,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 29,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:301",
+          "cat:302",
+          "cat:attachment"
+        ],
+        "alternative_seo_slug": "alternatives-to-attachment-pages-redirect",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/attachment-pages-redirect/"
+    },
+    {
+      "slug": "callrail-phone-call-tracking",
+      "name": "CallRail Phone Call Tracking",
+      "version": "0.5.3",
+      "requires_wp": "3.0",
+      "requires_php": "",
+      "short_description": "Dynamically swap CallRail tracking phone numbers based on the visitor's referring source.",
+      "active_installs": 10000,
+      "days_since_update": 316,
+      "last_updated": "2026-02-11",
+      "tested_wp": "6.9.12",
+      "rating_pct": 74,
+      "num_ratings": 6,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 29,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "user_satisfaction_gap",
+          "cat:adwords",
+          "cat:analytics",
+          "cat:call-tracking"
+        ],
+        "alternative_seo_slug": "alternatives-to-callrail-phone-call-tracking",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/callrail-phone-call-tracking/"
+    },
+    {
+      "slug": "unique-headers",
+      "name": "Unique Headers",
+      "version": "2.1.3",
+      "requires_wp": "4.3",
+      "requires_php": "",
+      "short_description": "Add unique custom header images to individual pages, posts, categories, or tags.",
+      "active_installs": 10000,
+      "days_since_update": 228,
+      "last_updated": "2026-05-10",
+      "tested_wp": "7.0.9",
+      "rating_pct": 98,
+      "num_ratings": 160,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 29,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:attachments",
+          "cat:custom-header",
+          "cat:header-images"
+        ],
+        "alternative_seo_slug": "alternatives-to-unique-headers",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/unique-headers/"
+    },
+    {
+      "slug": "custom-post-type-widgets",
+      "name": "Custom Post Type Widgets",
+      "version": "1.5.3",
+      "requires_wp": "5.9",
+      "requires_php": "7.4",
+      "short_description": "Custom Post Type Widgets plugin adds default custom post type widgets.",
+      "active_installs": 10000,
+      "days_since_update": 205,
+      "last_updated": "2026-06-02",
+      "tested_wp": "7.0.9",
+      "rating_pct": 96,
+      "num_ratings": 14,
+      "unresolved_ratio": 0.0,
+      "salvage_score": 29,
+      "status": "aging_opportunity",
+      "viability_card": {
+        "opportunity_tier": "watch",
+        "pain_clusters": [
+          "cat:custom-post-type",
+          "cat:taxonomy",
+          "cat:widget"
+        ],
+        "alternative_seo_slug": "alternatives-to-custom-post-type-widgets",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/custom-post-type-widgets/"
+    }
+  ]
+}
