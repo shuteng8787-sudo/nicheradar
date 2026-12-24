@@ -1,10 +1,10 @@
 {
   "schema_version": "nicheradar-c3-v2",
-  "generated_at": "2026-12-23T17:03:16Z",
+  "generated_at": "2026-12-24T17:03:09Z",
   "total_scanned": 100,
   "tech_match_count": 9,
-  "open_tech_match_count": 8,
-  "expired_tech_match_count": 1,
+  "open_tech_match_count": 7,
+  "expired_tech_match_count": 2,
   "tech_matches": [
     {
       "ocid": "ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36",
@@ -12,7 +12,7 @@
       "buyer": "Bedford College",
       "published_date": "2026-12-10",
       "deadline": "2027-01-11",
-      "days_remaining": 19,
+      "days_remaining": 18,
       "tender_status": "open",
       "value_amount": 800000.0,
       "currency": "GBP",
@@ -28,29 +28,12 @@
       "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36"
     },
     {
-      "ocid": "ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7",
-      "title": "Survey Data Processing",
-      "buyer": "Ferrovial BAM Rail Systems",
-      "published_date": "2026-12-09",
-      "deadline": "2026-12-23",
-      "days_remaining": 0,
-      "tender_status": "open",
-      "value_amount": 25000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "software"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7"
-    },
-    {
       "ocid": "ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c",
       "title": "Castle Dene Play Area Refurbishment Project",
       "buyer": "Northumberland County Council",
       "published_date": "2026-12-10",
       "deadline": "2027-01-14",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "tender_status": "open",
       "value_amount": 100000.0,
       "currency": "GBP",
@@ -67,7 +50,7 @@
       "buyer": "Northumberland County Council",
       "published_date": "2026-12-10",
       "deadline": "2027-01-14",
-      "days_remaining": 22,
+      "days_remaining": 21,
       "tender_status": "open",
       "value_amount": 100000.0,
       "currency": "GBP",
@@ -84,7 +67,7 @@
       "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
       "published_date": "2026-12-10",
       "deadline": "2027-01-18",
-      "days_remaining": 26,
+      "days_remaining": 25,
       "tender_status": "open",
       "value_amount": 241000.0,
       "currency": "GBP",
@@ -101,7 +84,7 @@
       "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
       "published_date": "2026-12-10",
       "deadline": "2027-01-18",
-      "days_remaining": 26,
+      "days_remaining": 25,
       "tender_status": "open",
       "value_amount": 241000.0,
       "currency": "GBP",
@@ -118,7 +101,7 @@
       "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
       "published_date": "2026-12-09",
       "deadline": "2027-01-18",
-      "days_remaining": 26,
+      "days_remaining": 25,
       "tender_status": "open",
       "value_amount": 241000.0,
       "currency": "GBP",
@@ -135,7 +118,7 @@
       "buyer": "Wigan and Leigh College",
       "published_date": "2026-12-21",
       "deadline": "2027-01-28",
-      "days_remaining": 36,
+      "days_remaining": 35,
       "tender_status": "open",
       "value_amount": 275000.0,
       "currency": "GBP",
@@ -152,7 +135,7 @@
       "buyer": "Food Standards Agency",
       "published_date": "2026-12-09",
       "deadline": "2026-12-21",
-      "days_remaining": -2,
+      "days_remaining": -3,
       "tender_status": "expired",
       "value_amount": 250000.0,
       "currency": "GBP",
@@ -162,6 +145,23 @@
       "smb_tech_score": 60,
       "is_tech_match": true,
       "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e0c028a0-17a9-4dc3-8da7-b8f095b56aca"
+    },
+    {
+      "ocid": "ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7",
+      "title": "Survey Data Processing",
+      "buyer": "Ferrovial BAM Rail Systems",
+      "published_date": "2026-12-09",
+      "deadline": "2026-12-23",
+      "days_remaining": -1,
+      "tender_status": "expired",
+      "value_amount": 25000.0,
+      "currency": "GBP",
+      "tech_keywords": [
+        "software"
+      ],
+      "smb_tech_score": 60,
+      "is_tech_match": true,
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7"
     }
   ]
 }

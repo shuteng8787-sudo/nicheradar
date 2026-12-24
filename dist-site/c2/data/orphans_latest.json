@@ -1,6 +1,6 @@
 {
   "schema_version": "nicheradar-c2-v1",
-  "generated_at": "2026-12-24T09:36:40Z",
+  "generated_at": "2026-12-24T17:02:51Z",
   "total_scanned": 150,
   "abandoned_gold_count": 12,
   "aging_count": 13,
@@ -899,35 +899,6 @@
         "telemetry_only": true
       },
       "url": "https://wordpress.org/plugins/zoho-salesiq/"
-    },
-    {
-      "slug": "woo-product-filter",
-      "name": "Product Filter for WooCommerce by WBW",
-      "version": "4.1.3",
-      "requires_wp": "6.0",
-      "requires_php": "7.4",
-      "short_description": "The highest-rated WooCommerce product filter: one click setup, AJAX filters, swatches, a phone drawer, and ready for AI shoppers.",
-      "active_installs": 50000,
-      "days_since_update": 4,
-      "last_updated": "2026-12-20",
-      "tested_wp": "7.1.5",
-      "rating_pct": 94,
-      "num_ratings": 327,
-      "unresolved_ratio": 0.78,
-      "salvage_score": 38,
-      "status": "active",
-      "viability_card": {
-        "opportunity_tier": "active",
-        "pain_clusters": [
-          "support_backlog_gap",
-          "cat:ajax-filter",
-          "cat:product-filter",
-          "cat:swatches"
-        ],
-        "alternative_seo_slug": "alternatives-to-woo-product-filter",
-        "telemetry_only": true
-      },
-      "url": "https://wordpress.org/plugins/woo-product-filter/"
     },
     {
       "slug": "contact-form-7-multi-step-module",
@@ -3243,6 +3214,34 @@
         "telemetry_only": true
       },
       "url": "https://wordpress.org/plugins/persian-elementor/"
+    },
+    {
+      "slug": "woo-product-filter",
+      "name": "Product Filter for WooCommerce by WBW",
+      "version": "4.1.4",
+      "requires_wp": "6.0",
+      "requires_php": "7.4",
+      "short_description": "The highest-rated WooCommerce product filter: one click setup, fast AJAX filters, clean links, and ready for AI shoppers.",
+      "active_installs": 50000,
+      "days_since_update": 0,
+      "last_updated": "2026-12-24",
+      "tested_wp": "7.1.5",
+      "rating_pct": 94,
+      "num_ratings": 328,
+      "unresolved_ratio": 0.11,
+      "salvage_score": 28,
+      "status": "active",
+      "viability_card": {
+        "opportunity_tier": "active",
+        "pain_clusters": [
+          "cat:ajax-filter",
+          "cat:product-filter",
+          "cat:swatches"
+        ],
+        "alternative_seo_slug": "alternatives-to-woo-product-filter",
+        "telemetry_only": true
+      },
+      "url": "https://wordpress.org/plugins/woo-product-filter/"
     },
     {
       "slug": "sumome",
