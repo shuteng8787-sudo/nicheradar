@@ -40,7 +40,7 @@ def main() -> int:
         f"- **C2 弃坑插件**：扫描 `{latest.get('c2_scanned', 0)}` 个（金矿 `{latest.get('c2_gold', 0)}`）",
         f"- **C3 科技标讯**：扫描 `{latest.get('c3_scanned', 0)}` 条（匹配 `{latest.get('c3_matches', 0)}`）",
         "",
-        "> 变现配置见 `private/PlanC上线与变现清单.md`（与 A1/B2 共用同一个 Apify Creator 账号）。",
+        "> 合宪说明：当前维持零本金免费公开积累；未达 G2 门禁且未获董事长批准前，绝不开启收费或催办 KYC。",
     ]
     out = WEEKLY_DIR / f"{week_id}.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
