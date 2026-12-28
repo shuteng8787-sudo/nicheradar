@@ -1,167 +1,166 @@
 {
   "schema_version": "nicheradar-c3-v2",
-  "generated_at": "2026-12-27T17:03:45Z",
+  "generated_at": "2026-12-28T17:04:27Z",
   "total_scanned": 100,
   "tech_match_count": 9,
-  "open_tech_match_count": 7,
-  "expired_tech_match_count": 2,
+  "open_tech_match_count": 0,
+  "expired_tech_match_count": 9,
   "tech_matches": [
     {
-      "ocid": "ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36",
-      "title": "CA18812 - Customer Relationship Management Platform (CRM)",
-      "buyer": "Bedford College",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-11",
-      "days_remaining": 15,
-      "tender_status": "open",
-      "value_amount": 800000.0,
+      "ocid": "ocds-b5fd17-510fddf5-0c13-49f5-86cd-637e0b012adb",
+      "title": "IT Managed service procurement award",
+      "buyer": "ENGINEERING CONSTRUCTION INDUSTRY TRAINING BOARD",
+      "published_date": "2026-12-23",
+      "deadline": "2025-10-03",
+      "days_remaining": -451,
+      "tender_status": "expired",
+      "value_amount": 783000.0,
       "currency": "GBP",
       "tech_keywords": [
-        "ai",
-        "analytics",
-        "automation",
-        "crm",
+        "cloud",
+        "saas",
         "software"
       ],
       "smb_tech_score": 85,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-510fddf5-0c13-49f5-86cd-637e0b012adb"
     },
     {
-      "ocid": "ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c",
-      "title": "Castle Dene Play Area Refurbishment Project",
-      "buyer": "Northumberland County Council",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-14",
-      "days_remaining": 18,
-      "tender_status": "open",
-      "value_amount": 100000.0,
+      "ocid": "ocds-b5fd17-6766bd4b-aa0a-4c5b-91b5-3db4671f748d",
+      "title": "Cyber Security E-Learning",
+      "buyer": "National Highways Limited",
+      "published_date": "2026-12-22",
+      "deadline": "2026-09-11",
+      "days_remaining": -108,
+      "tender_status": "expired",
+      "value_amount": 49575.0,
       "currency": "GBP",
       "tech_keywords": [
-        "api"
+        "cyber",
+        "cyber security"
       ],
-      "smb_tech_score": 60,
+      "smb_tech_score": 80,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-6766bd4b-aa0a-4c5b-91b5-3db4671f748d"
     },
     {
-      "ocid": "ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c",
-      "title": "Castle Dene Play Area Refurbishment Project",
-      "buyer": "Northumberland County Council",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-14",
-      "days_remaining": 18,
-      "tender_status": "open",
-      "value_amount": 100000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "api"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c"
-    },
-    {
-      "ocid": "ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75",
-      "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of ",
-      "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-18",
-      "days_remaining": 22,
-      "tender_status": "open",
-      "value_amount": 241000.0,
+      "ocid": "ocds-b5fd17-9d7564a9-ca64-47a2-ba15-8fe11d9081cb",
+      "title": "Contract for the Provision of of SolarWinds Licence Renewal 2026/27",
+      "buyer": "NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",
+      "published_date": "2026-12-24",
+      "deadline": "2026-10-12",
+      "days_remaining": -77,
+      "tender_status": "expired",
+      "value_amount": 136345.0,
       "currency": "GBP",
       "tech_keywords": [
         "software"
       ],
       "smb_tech_score": 60,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-9d7564a9-ca64-47a2-ba15-8fe11d9081cb"
     },
     {
-      "ocid": "ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75",
-      "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of ",
-      "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-18",
-      "days_remaining": 22,
-      "tender_status": "open",
-      "value_amount": 241000.0,
+      "ocid": "ocds-b5fd17-ba1ea93a-b0ff-4890-bcbb-774513787855",
+      "title": "Citrix Virtual App Advanced",
+      "buyer": "Office for National Statistics",
+      "published_date": "2026-12-24",
+      "deadline": "2026-11-03",
+      "days_remaining": -55,
+      "tender_status": "expired",
+      "value_amount": 42300.0,
+      "currency": "GBP",
+      "tech_keywords": [
+        "cloud"
+      ],
+      "smb_tech_score": 60,
+      "is_tech_match": true,
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-ba1ea93a-b0ff-4890-bcbb-774513787855"
+    },
+    {
+      "ocid": "ocds-b5fd17-070635d3-2f9f-4240-84f7-67e0a6cb632b",
+      "title": "CW111628",
+      "buyer": "H M REVENUE & CUSTOMS",
+      "published_date": "2026-12-23",
+      "deadline": "2026-11-03",
+      "days_remaining": -55,
+      "tender_status": "expired",
+      "value_amount": 85370.0,
+      "currency": "GBP",
+      "tech_keywords": [
+        "analytics"
+      ],
+      "smb_tech_score": 60,
+      "is_tech_match": true,
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-070635d3-2f9f-4240-84f7-67e0a6cb632b"
+    },
+    {
+      "ocid": "ocds-b5fd17-eaa97e8c-c92a-4481-9fef-30eb5048713d",
+      "title": "OARS Software",
+      "buyer": "Lancashire Fire & Rescue Service",
+      "published_date": "2026-12-23",
+      "deadline": "2026-11-29",
+      "days_remaining": -29,
+      "tender_status": "expired",
+      "value_amount": 19200.0,
       "currency": "GBP",
       "tech_keywords": [
         "software"
       ],
       "smb_tech_score": 60,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-eaa97e8c-c92a-4481-9fef-30eb5048713d"
     },
     {
-      "ocid": "ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75",
-      "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of ",
-      "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
-      "published_date": "2026-12-09",
-      "deadline": "2027-01-18",
-      "days_remaining": 22,
-      "tender_status": "open",
-      "value_amount": 241000.0,
+      "ocid": "ocds-b5fd17-aec48998-519f-4fc7-a1d3-61fe8a81776d",
+      "title": "Mindset Advantage Training",
+      "buyer": "Cabinet Office",
+      "published_date": "2026-12-23",
+      "deadline": "2026-12-04",
+      "days_remaining": -24,
+      "tender_status": "expired",
+      "value_amount": 23448.0,
       "currency": "GBP",
       "tech_keywords": [
-        "software"
+        "analytics"
       ],
       "smb_tech_score": 60,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-aec48998-519f-4fc7-a1d3-61fe8a81776d"
     },
     {
-      "ocid": "ocds-b5fd17-b7174dfc-6c8e-44af-9497-99d895e53b88",
-      "title": "CA18816 - Wigan & Leigh College HR & Payroll Software",
-      "buyer": "Wigan and Leigh College",
-      "published_date": "2026-12-21",
-      "deadline": "2027-01-28",
-      "days_remaining": 32,
-      "tender_status": "open",
-      "value_amount": 275000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "software"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b7174dfc-6c8e-44af-9497-99d895e53b88"
-    },
-    {
-      "ocid": "ocds-b5fd17-e0c028a0-17a9-4dc3-8da7-b8f095b56aca",
-      "title": "Reprocurement - ServiceNow Licenses",
-      "buyer": "Food Standards Agency",
-      "published_date": "2026-12-09",
-      "deadline": "2026-12-21",
+      "ocid": "ocds-b5fd17-03c6c572-67a1-42a4-9846-081c357f9d13",
+      "title": "Software package and information systems.",
+      "buyer": "Construction Industry Training Board",
+      "published_date": "2026-12-24",
+      "deadline": "2026-12-22",
       "days_remaining": -6,
       "tender_status": "expired",
-      "value_amount": 250000.0,
+      "value_amount": 144363.57,
       "currency": "GBP",
       "tech_keywords": [
         "software"
       ],
       "smb_tech_score": 60,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e0c028a0-17a9-4dc3-8da7-b8f095b56aca"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-03c6c572-67a1-42a4-9846-081c357f9d13"
     },
     {
-      "ocid": "ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7",
-      "title": "Survey Data Processing",
-      "buyer": "Ferrovial BAM Rail Systems",
-      "published_date": "2026-12-09",
+      "ocid": "ocds-b5fd17-b1ec7e67-3594-4866-9920-d676f38f69b2",
+      "title": "Firewall Replacement Solution",
+      "buyer": "Lancashire Fire & Rescue Service",
+      "published_date": "2026-12-23",
       "deadline": "2026-12-23",
-      "days_remaining": -4,
+      "days_remaining": -5,
       "tender_status": "expired",
-      "value_amount": 25000.0,
+      "value_amount": 261569.51,
       "currency": "GBP",
       "tech_keywords": [
-        "software"
+        "cyber security"
       ],
       "smb_tech_score": 60,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7"
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b1ec7e67-3594-4866-9920-d676f38f69b2"
     }
   ]
 }
