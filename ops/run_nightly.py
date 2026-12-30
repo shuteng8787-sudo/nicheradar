@@ -123,6 +123,7 @@ def main() -> int:
 
     all_ok = (stop_reason is None) and all(r.get("ok") for r in results)
     status = stop_reason if stop_reason else ("OK" if all_ok else "PARTIAL_OR_FAILED")
+    c1_errors = c1.get("errors") or []
     row = {
         "date": date_str,
         "batch_id": batch_id,
@@ -136,6 +137,8 @@ def main() -> int:
         "steps_total": len(results),
         "c1_recalls": c1.get("total_recalls", 0),
         "c1_high": c1.get("high_severity_count", 0),
+        "c1_source_errors": c1_errors,
+        "c1_source_errors_count": len(c1_errors),
         "c2_scanned": c2.get("total_scanned", 0),
         "c2_gold": c2.get("abandoned_gold", 0),
         "c3_scanned": c3.get("total_scanned", 0),
@@ -152,7 +155,8 @@ def main() -> int:
         "",
         "## 三路径核心指标",
         "",
-        f"- **C1（RecallRadar 召回避雷）**：共 **{row['c1_recalls']}** 条｜高风险 `{row['c1_high']}` 条",
+        f"- **C1（RecallRadar 召回避雷）**：共 **{row['c1_recalls']}** 条｜高风险 `{row['c1_high']}` 条"
+        + (f"｜部分源报错 `{len(c1_errors)}` 项" if c1_errors else ""),
         f"- **C2（OrphanRadar 弃坑插件）**：扫描 **{row['c2_scanned']}** 个｜弃坑金矿 `{row['c2_gold']}` 个",
         f"- **C3（TenderRadar 科技标讯）**：扫描 **{row['c3_scanned']}** 条｜科技匹配 `{row['c3_matches']}` 条",
         "",

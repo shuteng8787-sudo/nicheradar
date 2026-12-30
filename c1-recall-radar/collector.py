@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -115,16 +116,32 @@ def normalize_cpsc_results(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return out
 
 
-def _fetch_json(url: str, timeout: int = 18) -> Any:
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode("utf-8"))
-        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(f"Failed to fetch {url}")
+def _build_openers() -> list[urllib.request.OpenerDirector]:
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("HTTP_PROXY")
+    openers: list[urllib.request.OpenerDirector] = []
+    if proxy:
+        openers.append(urllib.request.build_opener(urllib.request.ProxyHandler({"http": proxy, "https": proxy})))
+    openers.append(urllib.request.build_opener(urllib.request.ProxyHandler({})))
+    return openers
+
+
+def _fetch_json(url: str, timeout: int = 24, max_retries: int = 3) -> Any:
+    openers = _build_openers()
+    last_err: Exception | None = None
+    for attempt in range(max_retries):
+        for opener in openers:
+            try:
+                req = urllib.request.Request(
+                    url,
+                    headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+                )
+                with opener.open(req, timeout=timeout) as resp:
+                    return json.loads(resp.read().decode("utf-8"))
+            except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as exc:
+                last_err = exc
+        if attempt < max_retries - 1:
+            time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"Failed to fetch {url}: {last_err}")
 
 
 def render_html(snapshot: dict[str, Any]) -> str:
@@ -211,7 +228,13 @@ def run_collector() -> dict[str, Any]:
     with (DATA_DIR / "recall_history.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps({"date": now_iso[:10], "total": len(recalls), "high": high_count}, ensure_ascii=False) + "\n")
 
-    return {"ok": True, "total_recalls": len(recalls), "high_severity_count": high_count, "errors": errors}
+    return {
+        "ok": True,
+        "total_recalls": len(recalls),
+        "high_severity_count": high_count,
+        "errors": errors,
+        "source_errors_count": len(errors),
+    }
 
 
 if __name__ == "__main__":
