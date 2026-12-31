@@ -1,12 +1,31 @@
 # NicheRadar
 
 [![NicheRadar CI](https://github.com/shuteng8787-sudo/nicheradar/actions/workflows/ci.yml/badge.svg)](https://github.com/shuteng8787-sudo/nicheradar/actions/workflows/ci.yml)
+[![Live Portal](https://img.shields.io/badge/Live_Portal-GitHub_Pages-0f766e)](https://shuteng8787-sudo.github.io/nicheradar/)
+[![Release](https://img.shields.io/github/v/release/shuteng8787-sudo/nicheradar)](https://github.com/shuteng8787-sudo/nicheradar/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Structured, public-data-backed niche intelligence feeds for e-commerce operators, indie software builders, boutique agencies, and autonomous AI agents.
 
-**Live Site:** https://shuteng8787-sudo.github.io/nicheradar/  
-**Live Edge API (`x402`-ready):** https://nicheradar-api.veritylab.workers.dev/v1/health
+- **Live Portal:** <https://shuteng8787-sudo.github.io/nicheradar/>
+- **Edge API Template (`x402`-ready):** `edge-worker/` (`https://nicheradar-api.veritylab.workers.dev/v1/health`)
+
+## What It Answers
+
+- **Which consumer products were just recalled by openFDA or US CPSC?** → Normalized, severity-graded recall feeds with SHA-256 provenance ([`/c1/`](https://shuteng8787-sudo.github.io/nicheradar/c1/)).
+- **Which WordPress.org plugins have ≥10,000 active installs yet haven't been updated in ≥365 days?** → Deterministic salvage-opportunity scores across 150 scanned plugins ([`/c2/`](https://shuteng8787-sudo.github.io/nicheradar/c2/)).
+- **Which UK OCDS / Find a Tender public procurement notices match SMB software, AI, and cloud keywords?** → Filtered public tender feed ([`/c3/`](https://shuteng8787-sudo.github.io/nicheradar/c3/)).
+
+## 30-Second Local Check (Zero External Dependencies)
+
+```bash
+# Inspect the latest live recall or orphan-plugin JSON feed
+curl -s https://shuteng8787-sudo.github.io/nicheradar/c2/data/orphans_latest.json | python -m json.tool
+
+# Or clone and run deterministic unit tests locally
+git clone --depth 1 https://github.com/shuteng8787-sudo/nicheradar.git && cd nicheradar
+python -m unittest discover -s c1-recall-radar/tests -v
+```
 
 ## Three Open-Data Feeds
 
@@ -33,6 +52,10 @@ node --test edge-worker/test/worker.test.js
 
 python ops/build_site.py
 ```
+
+## Disclaimer
+
+Independent Layer-1 open-data sandbox publishing objective technical aggregations from public APIs (openFDA, US CPSC, WordPress.org, UK Contracts Finder / Find a Tender). Informational telemetry only — not legal, compliance, procurement, or commercial advice.
 
 ## License
 
