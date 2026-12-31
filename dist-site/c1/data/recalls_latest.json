@@ -1,10 +1,54 @@
 {
   "schema_version": "nicheradar-c1-v1",
-  "generated_at": "2026-12-30T17:05:39Z",
+  "generated_at": "2026-12-31T17:06:16Z",
   "total_recalls": 100,
-  "high_severity_count": 41,
+  "high_severity_count": 42,
   "errors": [],
   "recalls": [
+    {
+      "id": "US_CPSC-27165",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "CHAOZI0 Undertale Flower Plush Toys",
+      "company": "Yiwu KuRong E-Commerce Trading Co. Ltd., of China",
+      "hazard": "The suction cup in the recalled toys contains a regulated phthalate which violates the federal phthalates ban. Phthalates are toxic if ingested by young children and can cause adve",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Dongguan-Shi-Baodun-Recalls-CHAOZI0-Undertale-Flower-Plush-Toys-Due-to-Risk-of-Serious-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban",
+      "sha256": "c4068e32e02843ee"
+    },
+    {
+      "id": "US_CPSC-27164",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s S",
+      "company": "Sold Online At:\nAmazon.com from May 2026 through November 2026 for about $15.",
+      "hazard": "The recalled pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious injury or death to children from burns.",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+      "sha256": "fe8f81876c9c220b"
+    },
+    {
+      "id": "US_CPSC-27167",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Siebenschläfer Adult Portable Bed Rails, model HC033",
+      "company": "Zhongshan Yungu Daily Products Co., Ltd., of China",
+      "hazard": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail ",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Sailer-Tech-Recalls-Siebenschlafer-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "sha256": "3005be20bdeab1a3"
+    },
+    {
+      "id": "US_CPSC-27166",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Vevor Kid’s Wiggle Car Ride-on Toys",
+      "company": "Sold Online At:\nVevor.com and Amazon.com from December 2024 through June 2026 for about $4",
+      "hazard": "The recalled toys contain levels of lead that exceed the standard set in the federal lead paint ban. Lead is toxic if ingested by young children and can cause adverse health issues",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-Childrens-Ride-on-Toys-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban",
+      "sha256": "e9d6510bda23dacb"
+    },
     {
       "id": "US_CPSC-27138",
       "agency": "US_CPSC",
@@ -1060,50 +1104,6 @@
       "recall_date": "2026-12-03",
       "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
       "sha256": "5ef7cbac246b6a27"
-    },
-    {
-      "id": "US_CPSC-27102",
-      "agency": "US_CPSC",
-      "severity": "high",
-      "title": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
-      "company": "Teton Outfitters LLC, dba 509, a Polaris subsidiary, of Rigby, Idaho",
-      "hazard": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
-      "recall_date": "2026-12-03",
-      "url": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
-      "sha256": "6696bd166158d2b8"
-    },
-    {
-      "id": "US_CPSC-27113",
-      "agency": "US_CPSC",
-      "severity": "high",
-      "title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Haird",
-      "company": "Sold Online At:\nAmazon.com from September 2026 to October 2026 for about $30.",
-      "hazard": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product",
-      "recall_date": "2026-12-03",
-      "url": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
-      "sha256": "b50f8fceb2ec2d61"
-    },
-    {
-      "id": "US_CPSC-27115",
-      "agency": "US_CPSC",
-      "severity": "medium",
-      "title": "LeMieux Junior Vector Balance Stirrups",
-      "company": "LeMieux, of the United Kingdom",
-      "hazard": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the f",
-      "recall_date": "2026-12-03",
-      "url": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
-      "sha256": "77a4f53877c64f4b"
-    },
-    {
-      "id": "US_CPSC-27104",
-      "agency": "US_CPSC",
-      "severity": "high",
-      "title": "HOMEAL Adult Portable Bed Rails",
-      "company": "Foshan Yuekangkanghu Equipment Co., Ltd., of China",
-      "hazard": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail ",
-      "recall_date": "2026-11-25",
-      "url": "https://cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
-      "sha256": "de3457fc2ccdb336"
     }
   ]
 }

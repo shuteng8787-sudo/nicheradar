@@ -15,7 +15,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -35,7 +35,7 @@ TECH_KEYWORDS_RE = re.compile(
     re.I,
 )
 NOISE_RE = re.compile(
-    r"\b(?:roofing|cleaning\s+services|janitorial|catering|grass\s+cutting|tarmac|asbestos|plumbing|scaffolding)\b",
+    r"\b(?:roofing|cleaning\s+services|janitorial|catering|grass\s+cutting|tarmac|asbestos|plumbing|scaffolding|play\s+area|playground)\b",
     re.I,
 )
 
@@ -82,6 +82,13 @@ def parse_ocds_release(release: dict[str, Any], today_str: str | None = None) ->
         tender_status = "unspecified"
         days_remaining = None
 
+    notice_url = "https://www.contractsfinder.service.gov.uk/"
+    if ocid:
+        if ocid.startswith("ocds-h6vhtk-"):
+            notice_url = f"https://www.find-tender.service.gov.uk/Notice/{ocid}"
+        else:
+            notice_url = f"https://www.contractsfinder.service.gov.uk/Notice/{ocid}"
+
     return {
         "ocid": ocid,
         "title": title[:140],
@@ -95,16 +102,23 @@ def parse_ocds_release(release: dict[str, Any], today_str: str | None = None) ->
         "tech_keywords": hits[:6],
         "smb_tech_score": score,
         "is_tech_match": score >= 20,
-        "url": f"https://www.contractsfinder.service.gov.uk/Notice/{ocid}" if ocid else "https://www.contractsfinder.service.gov.uk/",
+        "url": notice_url,
     }
 
 
-def fetch_uk_ocds(size: int = 100) -> list[dict[str, Any]]:
-    urls = [
+def fetch_uk_ocds(size: int = 100, days_back: int = 21) -> list[dict[str, Any]]:
+    """Fetch recent UK Contracts Finder + UK Find a Tender OCDS releases, deduplicated by ocid."""
+    pub_from = (datetime.now(timezone.utc) - timedelta(days=days_back)).strftime("%Y-%m-%dT00:00:00Z")
+    cf_urls = [
+        f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?stages=tender&publishedFrom={pub_from}&size={size}",
         f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?stages=tender&size={size}",
-        f"https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?size={size}",
     ]
-    for url in urls:
+    fts_url = f"https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit={min(100, max(50, size))}&stages=tender"
+
+    merged: dict[str, dict[str, Any]] = {}
+    fallback_list: list[dict[str, Any]] = []
+
+    def _get_releases(url: str) -> list[dict[str, Any]]:
         for attempt in range(2):
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
@@ -116,7 +130,31 @@ def fetch_uk_ocds(size: int = 100) -> list[dict[str, Any]]:
             except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
                 if attempt < 1:
                     time.sleep(1.5)
-    raise RuntimeError("Failed to fetch UK Contracts Finder OCDS API")
+        return []
+
+    for url in cf_urls:
+        rels = _get_releases(url)
+        if rels:
+            for rel in rels:
+                ocid = str(rel.get("ocid") or "").strip()
+                if ocid:
+                    merged.setdefault(ocid, rel)
+                else:
+                    fallback_list.append(rel)
+            break
+
+    for rel in _get_releases(fts_url):
+        ocid = str(rel.get("ocid") or "").strip()
+        if ocid:
+            merged.setdefault(ocid, rel)
+        else:
+            fallback_list.append(rel)
+
+    if merged or fallback_list:
+        out = list(merged.values()) + fallback_list
+        out.sort(key=lambda r: str(r.get("date") or ""), reverse=True)
+        return out
+    raise RuntimeError("Failed to fetch UK Contracts Finder / Find a Tender OCDS API")
 
 
 def render_html(snapshot: dict[str, Any]) -> str:

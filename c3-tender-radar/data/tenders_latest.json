@@ -1,10 +1,10 @@
 {
   "schema_version": "nicheradar-c3-v2",
-  "generated_at": "2026-12-30T17:06:05Z",
-  "total_scanned": 100,
-  "tech_match_count": 9,
+  "generated_at": "2026-12-31T17:06:30Z",
+  "total_scanned": 159,
+  "tech_match_count": 7,
   "open_tech_match_count": 7,
-  "expired_tech_match_count": 2,
+  "expired_tech_match_count": 0,
   "tech_matches": [
     {
       "ocid": "ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36",
@@ -12,7 +12,7 @@
       "buyer": "Bedford College",
       "published_date": "2026-12-10",
       "deadline": "2027-01-11",
-      "days_remaining": 12,
+      "days_remaining": 11,
       "tender_status": "open",
       "value_amount": 800000.0,
       "currency": "GBP",
@@ -28,80 +28,12 @@
       "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b7092576-b6a0-417d-9601-c8bb7a73bc36"
     },
     {
-      "ocid": "ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c",
-      "title": "Castle Dene Play Area Refurbishment Project",
-      "buyer": "Northumberland County Council",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-14",
-      "days_remaining": 15,
-      "tender_status": "open",
-      "value_amount": 100000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "api"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c"
-    },
-    {
-      "ocid": "ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c",
-      "title": "Castle Dene Play Area Refurbishment Project",
-      "buyer": "Northumberland County Council",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-14",
-      "days_remaining": 15,
-      "tender_status": "open",
-      "value_amount": 100000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "api"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-67d0e483-ee77-42a8-972d-06c6c195198c"
-    },
-    {
       "ocid": "ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75",
       "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of ",
       "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
       "published_date": "2026-12-10",
       "deadline": "2027-01-18",
-      "days_remaining": 19,
-      "tender_status": "open",
-      "value_amount": 241000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "software"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75"
-    },
-    {
-      "ocid": "ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75",
-      "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of ",
-      "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
-      "published_date": "2026-12-10",
-      "deadline": "2027-01-18",
-      "days_remaining": 19,
-      "tender_status": "open",
-      "value_amount": 241000.0,
-      "currency": "GBP",
-      "tech_keywords": [
-        "software"
-      ],
-      "smb_tech_score": 60,
-      "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75"
-    },
-    {
-      "ocid": "ocds-b5fd17-938bb03e-62d6-4a1d-bfc8-51c175394c75",
-      "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of ",
-      "buyer": "YOUTH FUTURES FOUNDATION LIMITED",
-      "published_date": "2026-12-09",
-      "deadline": "2027-01-18",
-      "days_remaining": 19,
+      "days_remaining": 18,
       "tender_status": "open",
       "value_amount": 241000.0,
       "currency": "GBP",
@@ -118,7 +50,7 @@
       "buyer": "Wigan and Leigh College",
       "published_date": "2026-12-21",
       "deadline": "2027-01-28",
-      "days_remaining": 29,
+      "days_remaining": 28,
       "tender_status": "open",
       "value_amount": 275000.0,
       "currency": "GBP",
@@ -130,38 +62,73 @@
       "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-b7174dfc-6c8e-44af-9497-99d895e53b88"
     },
     {
-      "ocid": "ocds-b5fd17-e0c028a0-17a9-4dc3-8da7-b8f095b56aca",
-      "title": "Reprocurement - ServiceNow Licenses",
-      "buyer": "Food Standards Agency",
-      "published_date": "2026-12-09",
-      "deadline": "2026-12-21",
-      "days_remaining": -9,
-      "tender_status": "expired",
-      "value_amount": 250000.0,
+      "ocid": "ocds-h6vhtk-07d59f",
+      "title": "2135 - RTPI Cloud Hosted System (Multi-lot)",
+      "buyer": "Aberdeenshire Council",
+      "published_date": "2026-12-17",
+      "deadline": "2027-01-29",
+      "days_remaining": 29,
+      "tender_status": "open",
+      "value_amount": null,
       "currency": "GBP",
       "tech_keywords": [
+        "cloud",
         "software"
       ],
-      "smb_tech_score": 60,
+      "smb_tech_score": 50,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e0c028a0-17a9-4dc3-8da7-b8f095b56aca"
+      "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d59f"
     },
     {
-      "ocid": "ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7",
-      "title": "Survey Data Processing",
-      "buyer": "Ferrovial BAM Rail Systems",
-      "published_date": "2026-12-09",
-      "deadline": "2026-12-23",
-      "days_remaining": -7,
-      "tender_status": "expired",
-      "value_amount": 25000.0,
+      "ocid": "ocds-h6vhtk-07cf11",
+      "title": "Provision of Hosted Human Resources (HR) Management Software",
+      "buyer": "ng homes",
+      "published_date": "2026-12-10",
+      "deadline": "2027-01-15",
+      "days_remaining": 15,
+      "tender_status": "open",
+      "value_amount": null,
       "currency": "GBP",
       "tech_keywords": [
         "software"
       ],
-      "smb_tech_score": 60,
+      "smb_tech_score": 30,
       "is_tech_match": true,
-      "url": "https://www.contractsfinder.service.gov.uk/Notice/ocds-b5fd17-e27262d2-55c7-47cb-acb2-8296955a3ec7"
+      "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07cf11"
+    },
+    {
+      "ocid": "ocds-h6vhtk-07d6d4",
+      "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
+      "buyer": "CalMac Ferries Limited",
+      "published_date": "2026-12-18",
+      "deadline": "2027-01-29",
+      "days_remaining": 29,
+      "tender_status": "open",
+      "value_amount": 1798000.0,
+      "currency": "GBP",
+      "tech_keywords": [
+        "data platform"
+      ],
+      "smb_tech_score": 30,
+      "is_tech_match": true,
+      "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d6d4"
+    },
+    {
+      "ocid": "ocds-h6vhtk-07d5a3",
+      "title": "Supply and Delivery of Laser Scanners and Maintenance",
+      "buyer": "Scottish Police Authority",
+      "published_date": "2026-12-17",
+      "deadline": "2027-02-01",
+      "days_remaining": 32,
+      "tender_status": "open",
+      "value_amount": null,
+      "currency": "GBP",
+      "tech_keywords": [
+        "software"
+      ],
+      "smb_tech_score": 30,
+      "is_tech_match": true,
+      "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d5a3"
     }
   ]
 }

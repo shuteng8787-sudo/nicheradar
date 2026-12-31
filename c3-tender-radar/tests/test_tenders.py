@@ -51,6 +51,22 @@ class TestTenderRadar(unittest.TestCase):
         self.assertEqual(collector.parse_ocds_release(expired, today_str="2026-12-23")["tender_status"], "expired")
         self.assertEqual(collector.parse_ocds_release(open_t, today_str="2026-12-23")["tender_status"], "open")
 
+    def test_find_a_tender_url_and_play_area_noise(self):
+        fts_rel = {
+            "ocid": "ocds-h6vhtk-077b05",
+            "date": "2026-12-30T00:00:00Z",
+            "tender": {"title": "Cloud Hosted Data Platform", "description": "Software and analytics"},
+        }
+        out = collector.parse_ocds_release(fts_rel, today_str="2027-01-01")
+        self.assertTrue(out["is_tech_match"])
+        self.assertEqual(out["url"], "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-077b05")
+
+        play_rel = {
+            "ocid": "ocds-b5fd17-play",
+            "tender": {"title": "Castle Dene Play Area Refurbishment Project", "description": "Includes API standard equipment"},
+        }
+        self.assertFalse(collector.parse_ocds_release(play_rel, today_str="2027-01-01")["is_tech_match"])
+
 
 if __name__ == "__main__":
     unittest.main()
