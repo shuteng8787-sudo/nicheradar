@@ -39,6 +39,7 @@ def _render_home(c1: dict[str, Any], c2: dict[str, Any], c3: dict[str, Any], bui
 <meta property="og:description" content="Daily-updated public JSON feeds for e-commerce compliance, Micro-SaaS plugin acquisition, and SMB tech tenders." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://shuteng8787-sudo.github.io/nicheradar/" />
+<script type="application/ld+json">{json.dumps([{"@context": "https://schema.org", "@type": "Organization", "name": "NicheRadar", "url": "https://shuteng8787-sudo.github.io/nicheradar/", "description": "Open-data niche intelligence built on official public JSON APIs (informational only; not legal or commercial advice)."}, {"@context": "https://schema.org", "@type": "Dataset", "name": "NicheRadar Public-API Recall, Orphan Plugin & Tech Tender Telemetry", "description": "Daily openFDA and US CPSC product recalls, abandoned WordPress plugins, and UK OCDS tech tenders. Informational telemetry only.", "url": "https://shuteng8787-sudo.github.io/nicheradar/", "license": "https://opensource.org/licenses/MIT", "dateModified": built_at, "creator": {"@type": "Organization", "name": "NicheRadar"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/nicheradar/c1/data/recalls_latest.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/nicheradar/c2/data/orphans_latest.json"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://shuteng8787-sudo.github.io/nicheradar/c3/data/tenders_latest.json"}]}], ensure_ascii=False)}</script>
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 1060px; margin: 2.5rem auto; padding: 0 1.25rem; color: #111827; background: #f9fafb; line-height: 1.55; }}
   h1 {{ font-size: 1.9rem; margin-bottom: .3rem; }}
@@ -86,10 +87,13 @@ def _render_home(c1: dict[str, Any], c2: dict[str, Any], c3: dict[str, Any], bui
 
 
 def build_all() -> dict[str, Any]:
+    meta_bak = (DIST_DIR / ".build_meta.json").read_text(encoding="utf-8") if (DIST_DIR / ".build_meta.json").exists() else None
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
+    if meta_bak is not None:
+        (DIST_DIR / ".build_meta.json").write_text(meta_bak, encoding="utf-8")
 
     c1 = _read_json(ROOT_DIR / "c1-recall-radar" / "data" / "recalls_latest.json")
     c2 = _read_json(ROOT_DIR / "c2-orphan-radar" / "data" / "orphans_latest.json")
