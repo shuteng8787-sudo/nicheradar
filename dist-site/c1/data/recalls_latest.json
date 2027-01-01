@@ -1,10 +1,32 @@
 {
   "schema_version": "nicheradar-c1-v1",
-  "generated_at": "2026-12-31T17:06:16Z",
+  "generated_at": "2027-01-01T17:04:20Z",
   "total_recalls": 100,
-  "high_severity_count": 42,
+  "high_severity_count": 43,
   "errors": [],
   "recalls": [
+    {
+      "id": "US_CPSC-27162",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Amazon Essentials Unisex Kids’ Garden Clogs",
+      "company": "Amazon.com Services LLC, of Seattle, Washington",
+      "hazard": "The clogs’ strap rivets can detach, posing a risk of serious injury or death from a choking hazard.",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "sha256": "e86ee1faea0d2017"
+    },
+    {
+      "id": "US_CPSC-27163",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Panta Adult Portable Bed Rails",
+      "company": "Sold Online At:\nAmazon.com from July 2025 through June 2026 for between $39 and $43.",
+      "hazard": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail ",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Autex-Direct-Recalls-Panta-Adult-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "sha256": "e86e89cb33bcce55"
+    },
     {
       "id": "US_CPSC-27165",
       "agency": "US_CPSC",
@@ -20,12 +42,34 @@
       "id": "US_CPSC-27164",
       "agency": "US_CPSC",
       "severity": "high",
-      "title": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s S",
+      "title": "Jimonda Children’s Pajama Sets",
       "company": "Sold Online At:\nAmazon.com from May 2026 through November 2026 for about $15.",
       "hazard": "The recalled pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious injury or death to children from burns.",
       "recall_date": "2026-12-31",
       "url": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
       "sha256": "fe8f81876c9c220b"
+    },
+    {
+      "id": "US_CPSC-27161",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40",
+      "company": "Jieyang Sanxuanyuan Trading Co. Ltd. (Jieyangshisanxuanyuanshangmaoyouxiangongsi), dba Maj",
+      "hazard": "The recalled baby toy sets contain a pull string teething toy that violates the mandatory standard for toys because the silicone strings are narrower and longer than permitted. The",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Majabike-Recalls-Montessori-Baby-Teething-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys",
+      "sha256": "bce30fa2b276fe28"
+    },
+    {
+      "id": "US_CPSC-27159",
+      "agency": "US_CPSC",
+      "severity": "high",
+      "title": "Pearhead Reindeer and Santa Plush Teether Toys",
+      "company": "Pearhead, Inc., of Brooklyn, New York",
+      "hazard": "The white pom-pom attached to the hat of the teethers can detach, posing a risk of serious injury or death from a choking hazard to infants and young children.",
+      "recall_date": "2026-12-31",
+      "url": "https://www.cpsc.gov/Recalls/2027/Pearhead-Recalls-Christmas-Themed-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "sha256": "c89227af7d7075ed"
     },
     {
       "id": "US_CPSC-27167",
@@ -1060,50 +1104,6 @@
       "recall_date": "2026-12-10",
       "url": "https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
       "sha256": "b10c73529b4053cb"
-    },
-    {
-      "id": "US_CPSC-27126",
-      "agency": "US_CPSC",
-      "severity": "medium",
-      "title": "2026 and 2027 Trek-branded Marlin 4, 5, 6, and 7 Bicycles",
-      "company": "Trek Bicycle Corporation, of Waterloo, Wisconsin",
-      "hazard": "A crack can form in the head tube of the recalled bicycles, which can allow the fork to separate from the bicycle frame, posing a risk of serious injury from a fall hazard.",
-      "recall_date": "2026-12-10",
-      "url": "https://cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
-      "sha256": "5d38bd136274dff2"
-    },
-    {
-      "id": "US_CPSC-27116",
-      "agency": "US_CPSC",
-      "severity": "high",
-      "title": "AnkerWork S500 Portable Conference Speakers",
-      "company": "Fantasia Trading LLC, of Ontario, Canada",
-      "hazard": "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
-      "recall_date": "2026-12-03",
-      "url": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
-      "sha256": "3eb9bc4b24c3981a"
-    },
-    {
-      "id": "US_CPSC-27112",
-      "agency": "US_CPSC",
-      "severity": "high",
-      "title": "Harppa 4-in-1 Convertible High Chairs",
-      "company": "Shanghaiyizhenwenhuayishuyouxiangongsi dba Harppa, of China",
-      "hazard": "The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs. Specifically, the high chairs were sold without the ",
-      "recall_date": "2026-12-03",
-      "url": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
-      "sha256": "c6c289b305509ea4"
-    },
-    {
-      "id": "US_CPSC-27117",
-      "agency": "US_CPSC",
-      "severity": "high",
-      "title": "MAXX STEP Double and Triple Climbing Stick Aiders",
-      "company": "Hunt Arsenal, LLC, of Frankenmuth, Michigan",
-      "hazard": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
-      "recall_date": "2026-12-03",
-      "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
-      "sha256": "5ef7cbac246b6a27"
     }
   ]
 }
